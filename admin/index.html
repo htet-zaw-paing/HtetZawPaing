@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Studio — Htet Zaw Paing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans Myanmar', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        canvas: {
+                            dark: '#0f1117',
+                            light: '#f6f7f9',
+                        },
+                        surface: {
+                            dark: '#161922',
+                            light: '#ffffff',
+                        },
+                        subtle: {
+                            dark: '#1e2230',
+                            light: '#f1f3f6',
+                        },
+                        accent: {
+                            DEFAULT: '#a3e635',
+                            hover: '#bef264',
+                            dark: '#65a30d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Custom sleek scrollbars */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(148, 163, 184, 0.25);
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(148, 163, 184, 0.45);
+        }
+
+        /* Smooth form inputs */
+        .studio-input {
+            width: 100%;
+            border-radius: 0.75rem;
+            padding: 0.7rem 0.95rem;
+            font-size: 0.875rem;
+            line-height: 1.5;
+            transition: all 0.18s ease;
+            outline: none;
+        }
+        .dark .studio-input {
+            background-color: #1b1f2b;
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            color: #e2e8f0;
+        }
+        .dark .studio-input::placeholder {
+            color: #64748b;
+        }
+        .dark .studio-input:focus {
+            background-color: #202534;
+            border-color: rgba(163, 230, 53, 0.65);
+            box-shadow: 0 0 0 3px rgba(163, 230, 53, 0.12);
+        }
+
+        html:not(.dark) .studio-input {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            color: #0f172a;
+        }
+        html:not(.dark) .studio-input::placeholder {
+            color: #94a3b8;
+        }
+        html:not(.dark) .studio-input:focus {
+            background-color: #ffffff;
+            border-color: #65a30d;
+            box-shadow: 0 0 0 3px rgba(101, 163, 13, 0.14);
+        }
+
+        /* Toast animation */
+        @keyframes toastIn {
+            from { opacity: 0; transform: translateY(-10px) scale(0.97); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .toast-enter {
+            animation: toastIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-canvas-light dark:bg-canvas-dark text-slate-800 dark:text-slate-200 transition-colors duration-200">
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed top-5 right-5 z-50 flex flex-col gap-2.5 max-w-sm w-full pointer-events-none"></div>
+
+    <!-- Custom Delete Confirmation Modal -->
+    <div id="delete-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
+        <div class="bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-white/10 rounded-2xl max-w-md w-full p-6 shadow-2xl space-y-5">
+            <div class="flex items-start gap-4">
+                <div class="w-11 h-11 rounded-xl bg-red-500/10 text-red-500 flex items-center justify-center shrink-0">
+                    <i data-lucide="trash-2" class="w-5 h-5"></i>
+                </div>
+                <div class="space-y-1">
+                    <h3 class="text-base font-semibold text-slate-900 dark:text-white">Delete Project</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                        Are you sure you want to permanently remove <span id="delete-project-name" class="font-semibold text-slate-800 dark:text-slate-200"></span>? This action cannot be undone.
+                    </p>
+                </div>
+            </div>
+            <div class="flex items-center justify-end gap-3 pt-2">
+                <button id="cancel-delete-btn" type="button" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5 transition-colors">
+                    Cancel
+                </button>
+                <button id="confirm-delete-btn" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold bg-red-600 hover:bg-red-500 text-white shadow-sm transition-colors flex items-center gap-2">
+                    <span>Delete Project</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== LOGIN VIEW ==================== -->
+    <section id="login-view" class="min-h-screen flex items-center justify-center p-6">
+        <div class="w-full max-w-md bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-white/10 rounded-3xl p-8 md:p-10 shadow-xl space-y-7">
+            <div class="space-y-2 text-center">
+                <div class="w-12 h-12 rounded-2xl bg-accent/15 text-accent-dark dark:text-accent flex items-center justify-center mx-auto mb-4">
+                    <i data-lucide="layers" class="w-6 h-6"></i>
+                </div>
+                <h1 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">Portfolio Studio</h1>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Sign in to manage your dynamic project showcase</p>
+            </div>
+
+            <form id="email-login-form" class="space-y-4">
+                <div class="space-y-1.5">
+                    <label for="login-email" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Email Address</label>
+                    <input type="email" id="login-email" required placeholder="admin@htetzawpaing.site" class="studio-input">
+                </div>
+                <div class="space-y-1.5">
+                    <label for="login-password" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Password</label>
+                    <input type="password" id="login-password" required placeholder="••••••••" class="studio-input">
+                </div>
+                <button type="submit" id="email-login-btn" class="w-full py-3 rounded-xl bg-accent-dark dark:bg-accent text-white dark:text-slate-950 font-semibold text-sm hover:opacity-90 transition-all shadow-sm mt-2">
+                    Sign In
+                </button>
+            </form>
+
+            <div class="relative flex items-center py-1">
+                <div class="flex-grow border-t border-slate-200 dark:border-white/10"></div>
+                <span class="shrink-0 mx-4 text-xs text-slate-400">or continue with</span>
+                <div class="flex-grow border-t border-slate-200 dark:border-white/10"></div>
+            </div>
+
+            <button id="google-login-btn" type="button" class="w-full py-2.5 px-4 rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-subtle-dark hover:bg-slate-50 dark:hover:bg-white/5 text-slate-700 dark:text-slate-200 font-medium text-sm flex items-center justify-center gap-2.5 transition-all">
+                <i data-lucide="chrome" class="w-4 h-4"></i>
+                <span>Google Account</span>
+            </button>
+
+            <div id="login-error" class="hidden rounded-xl bg-red-500/10 border border-red-500/20 px-4 py-3 text-xs text-red-500 dark:text-red-400"></div>
+        </div>
+    </section>
+
+    <!-- ==================== DASHBOARD VIEW ==================== -->
+    <div id="dashboard-view" class="hidden min-h-screen flex flex-col">
+
+        <!-- Sticky Top Navigation -->
+        <header class="sticky top-0 z-30 bg-surface-light/85 dark:bg-surface-dark/85 backdrop-blur-md border-b border-slate-200 dark:border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-accent/15 text-accent-dark dark:text-accent flex items-center justify-center">
+                        <i data-lucide="layout-grid" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white leading-tight">Project Showcase Studio</h1>
+                        <p class="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:block">Firebase CMS • Htet Zaw Paing</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button id="theme-toggle" type="button" title="Toggle Light / Dark Mode" class="w-9 h-9 rounded-xl border border-slate-200 dark:border-white/10 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-white/5 transition-colors">
+                        <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+                        <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
+                    </button>
+
+                    <a href="../projects/" target="_blank" class="px-3.5 py-2 rounded-xl border border-slate-200 dark:border-white/10 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/5 transition-colors flex items-center gap-2">
+                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                        <span class="hidden sm:inline">Live Showcase</span>
+                    </a>
+
+                    <button id="logout-btn" type="button" class="px-3.5 py-2 rounded-xl bg-slate-900 dark:bg-white/10 hover:bg-slate-800 dark:hover:bg-white/15 text-white text-xs sm:text-sm font-medium transition-colors flex items-center gap-2">
+                        <i data-lucide="log-out" class="w-3.5 h-3.5"></i>
+                        <span class="hidden sm:inline">Logout</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Workspace -->
+        <main class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+                <!-- LEFT: Project Editor Form (7 cols) -->
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- Form Header Bar -->
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h2 id="form-heading" class="text-xl font-bold text-slate-900 dark:text-white">Create New Project</h2>
+                            <p id="form-subheading" class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Fill in the details below to publish directly to your portfolio.</p>
+                        </div>
+                        <button id="reset-form-btn" type="button" class="hidden px-3 py-1.5 rounded-lg text-xs font-medium text-amber-600 dark:text-amber-400 bg-amber-500/10 hover:bg-amber-500/20 transition-colors flex items-center gap-1.5">
+                            <i data-lucide="x" class="w-3.5 h-3.5"></i>
+                            <span>Cancel Edit</span>
+                        </button>
+                    </div>
+
+                    <form id="project-form" novalidate class="space-y-6">
+                        <input type="hidden" id="project-id">
+
+                        <!-- Card 1: Core Identity & Layout -->
+                        <div class="bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-white/10 rounded-2xl p-6 space-y-5 shadow-sm">
+                            <div class="flex items-center gap-2.5 pb-3 border-b border-slate-100 dark:border-white/5">
+                                <span class="w-6 h-6 rounded-lg bg-accent/15 text-accent-dark dark:text-accent text-xs font-bold flex items-center justify-center">1</span>
+                                <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Basic Details & Layout</h3>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                <div class="sm:col-span-1 space-y-1.5">
+                                    <label for="titleMain" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Project Name *</label>
+                                    <input type="text" id="titleMain" required placeholder="e.g. Secora" class="studio-input">
+                                </div>
+                                <div class="sm:col-span-1 space-y-1.5">
+                                    <label for="order" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Display Order *</label>
+                                    <input type="number" id="order" required min="1" value="1" class="studio-input">
+                                </div>
+                                <div class="sm:col-span-1 space-y-1.5">
+                                    <label for="layout" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Layout Style</label>
+                                    <select id="layout" class="studio-input cursor-pointer">
+                                        <option value="standard">Standard (2-Column)</option>
+                                        <option value="flagship">Flagship (Wide Hero)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Bilingual Tabs for Copy -->
+                            <div class="pt-2 space-y-4">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-xs font-medium text-slate-600 dark:text-slate-400">Bilingual Content</span>
+                                    <div class="inline-flex rounded-xl p-1 bg-slate-100 dark:bg-subtle-dark border border-slate-200 dark:border-white/5">
+                                        <button type="button" data-lang-tab="en" class="lang-tab-btn px-3 py-1 rounded-lg text-xs font-semibold transition-all bg-white dark:bg-surface-dark text-slate-900 dark:text-white shadow-sm">
+                                            English (EN)
+                                        </button>
+                                        <button type="button" data-lang-tab="mm" class="lang-tab-btn px-3 py-1 rounded-lg text-xs font-semibold transition-all text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200">
+                                            Myanmar (MM)
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- EN Fields -->
+                                <div id="lang-panel-en" class="space-y-4">
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                        <div class="space-y-1.5">
+                                            <label for="badgeEn" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Category Badge (EN) *</label>
+                                            <input type="text" id="badgeEn" required placeholder="01 • Enterprise Platform" class="studio-input">
+                                        </div>
+                                        <div class="space-y-1.5">
+                                            <label for="titleSubEn" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Subtitle (EN) *</label>
+                                            <input type="text" id="titleSubEn" required placeholder="Cyber Marketplace" class="studio-input">
+                                        </div>
+                                    </div>
+                                    <div class="space-y-1.5">
+                                        <label for="descEn" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Description (EN) *</label>
+                                        <textarea id="descEn" rows="4" required placeholder="Write a clear overview of the architecture, problem solved, and impact..." class="studio-input resize-y"></textarea>
+                                    </div>
+                                </div>
+
+                                <!-- MM Fields -->
+                                <div id="lang-panel-mm" class="hidden space-y-4">
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                        <div class="space-y-1.5">
+                                            <label for="badgeMm" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Category Badge (MM)</label>
+                                            <input type="text" id="badgeMm" placeholder="၀၁ • လုပ်ငန်းသုံး ပလက်ဖောင်း" class="studio-input">
+                                        </div>
+                                        <div class="space-y-1.5">
+                                            <label for="titleSubMm" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Subtitle (MM)</label>
+                                            <input type="text" id="titleSubMm" placeholder="ဆိုက်ဘာ စျေးကွက်" class="studio-input">
+                                        </div>
+                                    </div>
+                                    <div class="space-y-1.5">
+                                        <label for="descMm" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Description (MM)</label>
+                                        <textarea id="descMm" rows="4" placeholder="ပရောဂျက်အကြောင်း မြန်မာဘာသာဖြင့် ဖော်ပြချက်..." class="studio-input resize-y"></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Key Features & Tech Tags -->
+                        <div class="bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-white/10 rounded-2xl p-6 space-y-5 shadow-sm">
+                            <div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-white/5">
+                                <div class="flex items-center gap-2.5">
+                                    <span class="w-6 h-6 rounded-lg bg-accent/15 text-accent-dark dark:text-accent text-xs font-bold flex items-center justify-center">2</span>
+                                    <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Highlights & Tech Stack</h3>
+                                </div>
+                                <button type="button" id="add-feature-btn" class="text-xs font-semibold text-accent-dark dark:text-accent hover:underline flex items-center gap-1">
+                                    <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                                    <span>Add Feature</span>
+                                </button>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div class="space-y-1.5">
+                                    <label for="featuresTitleEn" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Section Heading (EN)</label>
+                                    <input type="text" id="featuresTitleEn" value="Key Features" class="studio-input">
+                                </div>
+                                <div class="space-y-1.5">
+                                    <label for="featuresTitleMm" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Section Heading (MM)</label>
+                                    <input type="text" id="featuresTitleMm" value="အဓိကအင်္ဂါရပ်များ" class="studio-input">
+                                </div>
+                            </div>
+
+                            <!-- Dynamic Feature Rows -->
+                            <div id="features-container" class="space-y-2.5"></div>
+
+                            <!-- Interactive Tag Builder -->
+                            <div class="pt-3 border-t border-slate-100 dark:border-white/5 space-y-2.5">
+                                <label for="tag-input" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Technology Tags</label>
+                                <div class="flex gap-2">
+                                    <input type="text" id="tag-input" placeholder="Type a tag (e.g. React, Firebase) and press Enter" class="studio-input">
+                                    <button type="button" id="add-tag-btn" class="px-4 rounded-xl bg-slate-100 dark:bg-subtle-dark border border-slate-200 dark:border-white/10 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-white/10 transition-colors shrink-0">
+                                        Add
+                                    </button>
+                                </div>
+                                <div id="tags-list" class="flex flex-wrap gap-2 pt-1"></div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: Media Gallery -->
+                        <div class="bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-white/10 rounded-2xl p-6 space-y-5 shadow-sm">
+                            <div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-white/5">
+                                <div class="flex items-center gap-2.5">
+                                    <span class="w-6 h-6 rounded-lg bg-accent/15 text-accent-dark dark:text-accent text-xs font-bold flex items-center justify-center">3</span>
+                                    <h3 class="text-sm font-semibold text-slate-900 dark:text-white">Screenshots & Media</h3>
+                                </div>
+                                <button type="button" id="toggle-bulk-images" class="text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors">
+                                    Bulk Paste URLs
+                                </button>
+                            </div>
+
+                            <!-- Direct ImageKit Drag & Drop Uploader -->
+                            <div id="imagekit-dropzone" class="group relative rounded-2xl border-2 border-dashed border-slate-300 dark:border-white/15 hover:border-accent-dark dark:hover:border-accent bg-slate-50/70 dark:bg-subtle-dark/50 p-6 text-center cursor-pointer transition-all">
+                                <input type="file" id="imagekit-file-input" accept="image/*" multiple class="hidden">
+                                <div class="flex flex-col items-center gap-2 pointer-events-none">
+                                    <div class="w-11 h-11 rounded-xl bg-accent/15 text-accent-dark dark:text-accent flex items-center justify-center group-hover:scale-105 transition-transform">
+                                        <i data-lucide="cloud-upload" class="w-5 h-5"></i>
+                                    </div>
+                                    <p class="text-sm font-semibold text-slate-800 dark:text-slate-200">
+                                        Click to upload or drag & drop screenshots
+                                    </p>
+                                    <p class="text-xs text-slate-500 dark:text-slate-400">
+                                        Auto-uploads to ImageKit & saves the CDN link (PNG, JPG, WebP • Multiple files supported)
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Upload Progress Bar -->
+                            <div id="upload-progress-wrap" class="hidden space-y-2 p-3.5 rounded-xl bg-slate-50 dark:bg-subtle-dark border border-slate-200 dark:border-white/10">
+                                <div class="flex items-center justify-between text-xs">
+                                    <span id="upload-status-text" class="font-medium text-slate-700 dark:text-slate-200">Uploading to ImageKit...</span>
+                                    <span id="upload-progress-pct" class="font-mono text-accent-dark dark:text-accent font-semibold">0%</span>
+                                </div>
+                                <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-white/10 overflow-hidden">
+                                    <div id="upload-progress-bar" class="h-full bg-accent-dark dark:bg-accent rounded-full transition-all duration-300" style="width: 0%"></div>
+                                </div>
+                            </div>
+
+                            <!-- Single Image Adder (Optional URL Fallback) -->
+                            <div class="flex gap-2">
+                                <input type="text" id="image-url-input" placeholder="Or paste an image URL / path manually..." class="studio-input font-mono text-xs">
+                                <button type="button" id="add-image-btn" class="px-4 rounded-xl bg-slate-100 dark:bg-subtle-dark border border-slate-200 dark:border-white/10 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-white/10 transition-colors shrink-0 flex items-center gap-1.5">
+                                    <i data-lucide="image-plus" class="w-4 h-4"></i>
+                                    <span>Add</span>
+                                </button>
+                            </div>
+
+                            <!-- Optional Bulk Paste Box -->
+                            <div id="bulk-images-box" class="hidden space-y-2 p-3.5 rounded-xl bg-slate-50 dark:bg-subtle-dark border border-slate-200 dark:border-white/5">
+                                <textarea id="bulk-images-textarea" rows="3" placeholder="Paste multiple image URLs or paths (one per line)..." class="studio-input font-mono text-xs"></textarea>
+                                <div class="flex justify-end gap-2">
+                                    <button type="button" id="apply-bulk-images" class="px-3.5 py-1.5 rounded-lg bg-accent-dark dark:bg-accent text-white dark:text-slate-950 text-xs font-semibold">
+                                        Import Lines
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Live Image Preview Grid -->
+                            <div id="images-preview-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3"></div>
+                            <p id="images-empty-hint" class="text-xs text-slate-400 dark:text-slate-500 text-center py-4 border border-dashed border-slate-200 dark:border-white/10 rounded-xl">
+                                No images added yet. Add at least 1 screenshot URL above.
+                            </p>
+                        </div>
+
+                        <!-- Submit Bar -->
+                        <div class="flex items-center justify-end gap-3 pt-2">
+                            <button type="submit" id="save-btn" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-accent-dark dark:bg-accent hover:opacity-90 text-white dark:text-slate-950 font-semibold text-sm shadow-lg shadow-accent/10 transition-all flex items-center justify-center gap-2">
+                                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                                <span id="save-btn-text">Publish Project</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- RIGHT: Published Projects Sidebar (5 cols) -->
+                <aside class="lg:col-span-5 lg:sticky lg:top-24 space-y-5">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-2.5">
+                            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Published Projects</h2>
+                            <span id="project-count" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-accent/15 text-accent-dark dark:text-accent">0</span>
+                        </div>
+                        <button id="refresh-btn" type="button" title="Refresh list" class="p-2 rounded-lg text-slate-500 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/5 transition-colors">
+                            <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+
+                    <!-- Search Filter -->
+                    <div class="relative">
+                        <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                        <input type="text" id="search-projects" placeholder="Search projects by title or tag..." class="studio-input !pl-10">
+                    </div>
+
+                    <!-- Projects List -->
+                    <div id="projects-admin-list" class="space-y-3 max-h-[calc(100vh-14rem)] overflow-y-auto pr-1">
+                        <div class="p-8 text-center rounded-2xl border border-dashed border-slate-200 dark:border-white/10">
+                            <p class="text-sm text-slate-400">Loading projects...</p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+        import {
+            getAuth,
+            signInWithEmailAndPassword,
+            signInWithPopup,
+            GoogleAuthProvider,
+            signOut,
+            onAuthStateChanged
+        } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+        import {
+            getFirestore,
+            collection,
+            addDoc,
+            updateDoc,
+            deleteDoc,
+            doc,
+            getDocs,
+            query,
+            orderBy,
+            serverTimestamp
+        } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+
+        // ============================================================
+        // 1. PASTE YOUR FIREBASE CONFIG HERE
+        // ============================================================
+        const ADMIN_UID = "QSlwbPdXjORXqrVh2Cvx7Gtc2Hx2";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyCUYZP2oBcxza006dRbO4CJobJghmGCeDI",
+            authDomain: "htetzawpaing-c1b70.firebaseapp.com",
+            projectId: "htetzawpaing-c1b70",
+            storageBucket: "htetzawpaing-c1b70.firebasestorage.app",
+            messagingSenderId: "430537056588",
+            appId: "1:430537056588:web:5a35366b87356f6fe56fe9"
+        };
+        
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+        const googleProvider = new GoogleAuthProvider();
+
+        // ============================================================
+        // 1B. PASTE YOUR IMAGEKIT CONFIG HERE
+        // ============================================================
+        const IMAGEKIT_CONFIG = {
+            publicKey: "public_O9gzj8QOi4WKNTlYS05e2Ib4DRs=",
+            authEndpoint: "https://hzp-imagekit-auth.zotophia327.workers.dev/",
+            folder: "/portfolio-projects"
+        };
+
+        // ============================================================
+        // 2. UI STATE & DOM REFERENCES
+        // ============================================================
+        let cachedProjects = [];
+        let formTags = [];
+        let formImages = [];
+        let pendingDeleteId = null;
+
+        const loginView = document.getElementById("login-view");
+        const dashboardView = document.getElementById("dashboard-view");
+        const loginError = document.getElementById("login-error");
+        const projectForm = document.getElementById("project-form");
+        const formHeading = document.getElementById("form-heading");
+        const formSubheading = document.getElementById("form-subheading");
+        const saveBtnText = document.getElementById("save-btn-text");
+        const saveBtn = document.getElementById("save-btn");
+        const resetFormBtn = document.getElementById("reset-form-btn");
+        const projectsList = document.getElementById("projects-admin-list");
+        const projectCount = document.getElementById("project-count");
+        const searchInput = document.getElementById("search-projects");
+
+        const featuresContainer = document.getElementById("features-container");
+        const tagInput = document.getElementById("tag-input");
+        const tagsList = document.getElementById("tags-list");
+        const imageUrlInput = document.getElementById("image-url-input");
+        const imagesPreviewGrid = document.getElementById("images-preview-grid");
+        const imagesEmptyHint = document.getElementById("images-empty-hint");
+
+        const deleteModal = document.getElementById("delete-modal");
+        const deleteProjectName = document.getElementById("delete-project-name");
+
+        lucide.createIcons();
+
+        // ============================================================
+        // 3. THEME TOGGLE (Light / Dark Eye Comfort)
+        // ============================================================
+        const savedTheme = localStorage.getItem("hzp_admin_theme") || "dark";
+        document.documentElement.classList.toggle("dark", savedTheme === "dark");
+
+        document.getElementById("theme-toggle").addEventListener("click", () => {
+            const isDark = document.documentElement.classList.toggle("dark");
+            localStorage.setItem("hzp_admin_theme", isDark ? "dark" : "light");
+        });
+
+        // ============================================================
+        // 4. TOAST NOTIFICATIONS
+        // ============================================================
+        function showToast(message, type = "success") {
+            const container = document.getElementById("toast-container");
+            const toast = document.createElement("div");
+            const colors = type === "error"
+                ? "bg-red-600 text-white border-red-500"
+                : "bg-surface-light dark:bg-surface-dark text-slate-900 dark:text-white border-slate-200 dark:border-white/15";
+            const icon = type === "error" ? "alert-circle" : "check-circle-2";
+            const iconColor = type === "error" ? "text-white" : "text-accent-dark dark:text-accent";
+
+            toast.className = `toast-enter pointer-events-auto flex items-center gap-3 px-4 py-3 rounded-2xl border shadow-xl text-sm font-medium ${colors}`;
+            toast.innerHTML = `<i data-lucide="${icon}" class="w-4 h-4 shrink-0 ${iconColor}"></i><span>${message}</span>`;
+            container.appendChild(toast);
+            lucide.createIcons({ nodes: [toast] });
+
+            setTimeout(() => {
+                toast.style.opacity = "0";
+                toast.style.transform = "translateY(-8px)";
+                toast.style.transition = "all 0.25s ease";
+                setTimeout(() => toast.remove(), 250);
+            }, 3200);
+        }
+
+        // ============================================================
+        // 5. BILINGUAL FORM TABS (EN / MM)
+        // ============================================================
+        function switchLangTab(target) {
+            document.querySelectorAll(".lang-tab-btn").forEach(b => {
+                const active = b.dataset.langTab === target;
+                b.className = active
+                    ? "lang-tab-btn px-3 py-1 rounded-lg text-xs font-semibold transition-all bg-white dark:bg-surface-dark text-slate-900 dark:text-white shadow-sm"
+                    : "lang-tab-btn px-3 py-1 rounded-lg text-xs font-semibold transition-all text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200";
+            });
+            document.getElementById("lang-panel-en").classList.toggle("hidden", target !== "en");
+            document.getElementById("lang-panel-mm").classList.toggle("hidden", target !== "mm");
+        }
+
+        document.querySelectorAll(".lang-tab-btn").forEach(btn => {
+            btn.addEventListener("click", () => switchLangTab(btn.dataset.langTab));
+        });
+
+        // ============================================================
+        // 6. INTERACTIVE FEATURE BUILDER
+        // ============================================================
+        function addFeatureRow(enVal = "", mmVal = "") {
+            const row = document.createElement("div");
+            row.className = "feature-row grid grid-cols-1 sm:grid-cols-11 gap-2 items-center p-2.5 rounded-xl bg-slate-50 dark:bg-subtle-dark/70 border border-slate-200/70 dark:border-white/5";
+            row.innerHTML = `
+                <input type="text" class="feature-en studio-input !py-2 !text-xs sm:col-span-5" placeholder="Feature in English" value="${escapeHtml(enVal)}">
+                <input type="text" class="feature-mm studio-input !py-2 !text-xs sm:col-span-5" placeholder="မြန်မာဘာသာ (Optional)" value="${escapeHtml(mmVal)}">
+                <button type="button" class="remove-feature-btn sm:col-span-1 h-9 rounded-lg text-slate-400 hover:text-red-500 hover:bg-red-500/10 flex items-center justify-center transition-colors" title="Remove feature">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            `;
+            row.querySelector(".remove-feature-btn").addEventListener("click", () => row.remove());
+            featuresContainer.appendChild(row);
+            lucide.createIcons({ nodes: [row] });
+        }
+
+        document.getElementById("add-feature-btn").addEventListener("click", () => addFeatureRow());
+
+        // Start with 2 blank feature rows
+        addFeatureRow();
+        addFeatureRow();
+
+        // ============================================================
+        // 7. INTERACTIVE TAG CHIPS
+        // ============================================================
+        function renderTags() {
+            tagsList.innerHTML = formTags.map((tag, idx) => `
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-accent/15 text-accent-dark dark:text-accent border border-accent/20">
+                    <span>${escapeHtml(tag)}</span>
+                    <button type="button" data-remove-tag="${idx}" class="hover:text-red-500 transition-colors">
+                        <i data-lucide="x" class="w-3 h-3"></i>
+                    </button>
+                </span>
+            `).join("");
+            lucide.createIcons({ nodes: [tagsList] });
+
+            tagsList.querySelectorAll("[data-remove-tag]").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    formTags.splice(Number(btn.dataset.removeTag), 1);
+                    renderTags();
+                });
+            });
+        }
+
+        function addTagFromInput() {
+            const raw = tagInput.value.trim();
+            if (!raw) return;
+            raw.split(",").map(t => t.trim()).filter(Boolean).forEach(t => {
+                if (!formTags.includes(t)) formTags.push(t);
+            });
+            tagInput.value = "";
+            renderTags();
+        }
+
+        document.getElementById("add-tag-btn").addEventListener("click", addTagFromInput);
+        tagInput.addEventListener("keydown", (e) => {
+            if (e.key === "Enter") {
+                e.preventDefault();
+                addTagFromInput();
+            }
+        });
+
+        // ============================================================
+        // 8. INTERACTIVE IMAGE GALLERY WITH PREVIEWS
+        // ============================================================
+        function renderImages() {
+            imagesEmptyHint.classList.toggle("hidden", formImages.length > 0);
+            imagesPreviewGrid.innerHTML = formImages.map((url, idx) => `
+                <div class="group relative aspect-[4/3] rounded-xl overflow-hidden bg-slate-100 dark:bg-subtle-dark border border-slate-200 dark:border-white/10">
+                    <img src="${escapeHtml(url)}" alt="Preview ${idx + 1}" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/400x300/1e2230/94a3b8?text=Invalid+Path'">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
+                        <button type="button" data-remove-img="${idx}" class="w-8 h-8 rounded-lg bg-red-600 text-white flex items-center justify-center hover:bg-red-500 transition-colors" title="Remove image">
+                            <i data-lucide="trash-2" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                    <span class="absolute bottom-1.5 left-1.5 px-1.5 py-0.5 rounded bg-black/70 text-[10px] font-mono text-white">#${idx + 1}</span>
+                </div>
+            `).join("");
+            lucide.createIcons({ nodes: [imagesPreviewGrid] });
+
+            imagesPreviewGrid.querySelectorAll("[data-remove-img]").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    formImages.splice(Number(btn.dataset.removeImg), 1);
+                    renderImages();
+                });
+            });
+        }
+
+        function addSingleImage() {
+            const url = imageUrlInput.value.trim();
+            if (!url) return;
+            formImages.push(url);
+            imageUrlInput.value = "";
+            renderImages();
+        }
+
+        document.getElementById("add-image-btn").addEventListener("click", addSingleImage);
+        imageUrlInput.addEventListener("keydown", (e) => {
+            if (e.key === "Enter") {
+                e.preventDefault();
+                addSingleImage();
+            }
+        });
+
+        const bulkBox = document.getElementById("bulk-images-box");
+        const bulkTextarea = document.getElementById("bulk-images-textarea");
+        document.getElementById("toggle-bulk-images").addEventListener("click", () => {
+            bulkBox.classList.toggle("hidden");
+        });
+        document.getElementById("apply-bulk-images").addEventListener("click", () => {
+            const urls = bulkTextarea.value.split("\n").map(u => u.trim()).filter(Boolean);
+            if (urls.length) {
+                formImages.push(...urls);
+                bulkTextarea.value = "";
+                bulkBox.classList.add("hidden");
+                renderImages();
+                showToast(`Added ${urls.length} image(s) to gallery.`);
+            }
+        });
+
+        // ============================================================
+        // 8B. DIRECT IMAGEKIT UPLOADER (Multi-file + Drag & Drop)
+        // ============================================================
+        const dropzone = document.getElementById("imagekit-dropzone");
+        const fileInput = document.getElementById("imagekit-file-input");
+        const progressWrap = document.getElementById("upload-progress-wrap");
+        const progressBar = document.getElementById("upload-progress-bar");
+        const progressPct = document.getElementById("upload-progress-pct");
+        const uploadStatusText = document.getElementById("upload-status-text");
+
+        dropzone.addEventListener("click", () => fileInput.click());
+
+        dropzone.addEventListener("dragover", (e) => {
+            e.preventDefault();
+            dropzone.classList.add("border-accent-dark", "dark:border-accent", "bg-accent/5");
+        });
+
+        ["dragleave", "drop"].forEach(evt => {
+            dropzone.addEventListener(evt, (e) => {
+                e.preventDefault();
+                dropzone.classList.remove("border-accent-dark", "dark:border-accent", "bg-accent/5");
+            });
+        });
+
+        dropzone.addEventListener("drop", (e) => {
+            const files = Array.from(e.dataTransfer.files || []).filter(f => f.type.startsWith("image/"));
+            if (files.length) handleImageKitUploads(files);
+        });
+
+        fileInput.addEventListener("change", () => {
+            const files = Array.from(fileInput.files || []).filter(f => f.type.startsWith("image/"));
+            if (files.length) handleImageKitUploads(files);
+            fileInput.value = "";
+        });
+
+        async function handleImageKitUploads(files) {
+            if (
+                IMAGEKIT_CONFIG.publicKey.includes("PASTE_YOUR_") ||
+                IMAGEKIT_CONFIG.authEndpoint.includes("YOUR_WORKER_NAME")
+            ) {
+                showToast("Configure IMAGEKIT_CONFIG in admin/index.html first.", "error");
+                return;
+            }
+
+            const currentUser = auth.currentUser;
+            if (!currentUser) {
+                showToast("Please sign in again before uploading.", "error");
+                return;
+            }
+
+            progressWrap.classList.remove("hidden");
+            saveBtn.disabled = true;
+            let uploadedCount = 0;
+
+            try {
+                // Get fresh Firebase ID token to prove admin identity to the Worker
+                const idToken = await currentUser.getIdToken();
+
+                for (let i = 0; i < files.length; i++) {
+                    const file = files[i];
+                    const pct = Math.round((i / files.length) * 100);
+                    uploadStatusText.textContent = `Uploading ${i + 1} of ${files.length}: ${file.name}`;
+                    progressBar.style.width = `${Math.max(8, pct)}%`;
+                    progressPct.textContent = `${pct}%`;
+
+                    // 1. Request a fresh one-time ImageKit signature for each file
+                    const authRes = await fetch(IMAGEKIT_CONFIG.authEndpoint, {
+                        method: "GET",
+                        headers: { Authorization: `Bearer ${idToken}` }
+                    });
+
+                    if (!authRes.ok) {
+                        const errText = await authRes.text();
+                        throw new Error(`Auth failed (${authRes.status}): ${errText}`);
+                    }
+
+                    const { token, expire, signature } = await authRes.json();
+
+                    // 2. Upload directly from browser to ImageKit
+                    const formData = new FormData();
+                    formData.append("file", file);
+                    formData.append("fileName", file.name);
+                    formData.append("publicKey", IMAGEKIT_CONFIG.publicKey);
+                    formData.append("signature", signature);
+                    formData.append("expire", String(expire));
+                    formData.append("token", token);
+                    formData.append("folder", IMAGEKIT_CONFIG.folder);
+                    formData.append("useUniqueFileName", "true");
+
+                    const uploadRes = await fetch("https://upload.imagekit.io/api/v1/files/upload", {
+                        method: "POST",
+                        body: formData
+                    });
+
+                    const uploadData = await uploadRes.json();
+                    if (!uploadRes.ok || !uploadData.url) {
+                        throw new Error(uploadData.message || "ImageKit upload failed");
+                    }
+
+                    formImages.push(uploadData.url);
+                    uploadedCount++;
+                    renderImages();
+                }
+
+                progressBar.style.width = "100%";
+                progressPct.textContent = "100%";
+                uploadStatusText.textContent = `Uploaded ${uploadedCount} image(s) successfully!`;
+                showToast(`Uploaded ${uploadedCount} screenshot(s) to ImageKit.`);
+            } catch (err) {
+                showToast("Upload error: " + err.message, "error");
+            } finally {
+                saveBtn.disabled = false;
+                setTimeout(() => {
+                    progressWrap.classList.add("hidden");
+                    progressBar.style.width = "0%";
+                }, 1400);
+            }
+        }
+
+        // ============================================================
+        // 9. AUTHENTICATION
+        // ============================================================
+        onAuthStateChanged(auth, async (user) => {
+            if (user && user.uid === ADMIN_UID) {
+                loginView.classList.add("hidden");
+                dashboardView.classList.remove("hidden");
+                loadProjects();
+            } else {
+                if (user) {
+                    await signOut(auth);
+                    loginError.textContent = "Unauthorized account. Access denied.";
+                    loginError.classList.remove("hidden");
+                }
+                loginView.classList.remove("hidden");
+                dashboardView.classList.add("hidden");
+            }
+        });
+
+        document.getElementById("email-login-form").addEventListener("submit", async (e) => {
+            e.preventDefault();
+            loginError.classList.add("hidden");
+            try {
+                await signInWithEmailAndPassword(
+                    auth,
+                    document.getElementById("login-email").value.trim(),
+                    document.getElementById("login-password").value
+                );
+            } catch (err) {
+                loginError.textContent = err.message;
+                loginError.classList.remove("hidden");
+            }
+        });
+
+        document.getElementById("google-login-btn").addEventListener("click", async () => {
+            loginError.classList.add("hidden");
+            try {
+                await signInWithPopup(auth, googleProvider);
+            } catch (err) {
+                loginError.textContent = err.message;
+                loginError.classList.remove("hidden");
+            }
+        });
+
+        document.getElementById("logout-btn").addEventListener("click", () => signOut(auth));
+
+        // ============================================================
+        // 10. FIRESTORE CRUD
+        // ============================================================
+        async function loadProjects() {
+            try {
+                const q = query(collection(db, "projects"), orderBy("order", "asc"));
+                const snapshot = await getDocs(q);
+                cachedProjects = snapshot.docs.map(d => ({ id: d.id, ...d.data() }));
+                projectCount.textContent = cachedProjects.length;
+                if (!document.getElementById("project-id").value) {
+                    document.getElementById("order").value = cachedProjects.length + 1;
+                }
+                renderProjectsList(searchInput.value);
+            } catch (err) {
+                showToast("Failed to load projects: " + err.message, "error");
+            }
+        }
+
+        function renderProjectsList(filterText = "") {
+            const term = filterText.trim().toLowerCase();
+            const filtered = cachedProjects.filter(p => {
+                if (!term) return true;
+                const haystack = `${p.titleMain} ${p.titleSubEn} ${(p.tags || []).join(" ")}`.toLowerCase();
+                return haystack.includes(term);
+            });
+
+            if (!filtered.length) {
+                projectsList.innerHTML = `
+                    <div class="p-8 text-center rounded-2xl border border-dashed border-slate-200 dark:border-white/10 space-y-2">
+                        <i data-lucide="folder-open" class="w-8 h-8 text-slate-400 mx-auto"></i>
+                        <p class="text-sm font-medium text-slate-600 dark:text-slate-300">No projects found</p>
+                        <p class="text-xs text-slate-400">Create your first project using the editor on the left.</p>
+                    </div>`;
+                lucide.createIcons({ nodes: [projectsList] });
+                return;
+            }
+
+            projectsList.innerHTML = filtered.map(p => {
+                const thumb = (p.images && p.images[0]) ? p.images[0] : "";
+                return `
+                <div class="group bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-white/10 hover:border-accent-dark/40 dark:hover:border-accent/40 rounded-2xl p-3.5 flex items-center gap-3.5 transition-all shadow-sm">
+                    <div class="w-16 h-14 rounded-xl overflow-hidden bg-slate-100 dark:bg-subtle-dark shrink-0 border border-slate-200/70 dark:border-white/5">
+                        ${thumb
+                            ? `<img src="${escapeHtml(thumb)}" alt="" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/160x140/1e2230/94a3b8?text=IMG'">`
+                            : `<div class="w-full h-full flex items-center justify-center text-slate-400"><i data-lucide="image" class="w-5 h-5"></i></div>`}
+                    </div>
+                    <div class="min-w-0 flex-1 space-y-1">
+                        <div class="flex items-center gap-2">
+                            <span class="px-1.5 py-0.5 rounded-md bg-slate-100 dark:bg-subtle-dark text-[10px] font-mono font-semibold text-slate-600 dark:text-slate-300">#${p.order}</span>
+                            <span class="text-[10px] font-medium uppercase tracking-wider text-slate-400">${p.layout || "standard"}</span>
+                        </div>
+                        <h3 class="text-sm font-semibold text-slate-900 dark:text-white truncate">${escapeHtml(p.titleMain)} <span class="font-normal text-slate-400">— ${escapeHtml(p.titleSubEn)}</span></h3>
+                        <p class="text-[11px] text-slate-400">${(p.images || []).length} screenshot(s) • ${(p.tags || []).length} tag(s)</p>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <button type="button" data-edit="${p.id}" title="Edit Project" class="p-2 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/10 transition-colors">
+                            <i data-lucide="pencil" class="w-4 h-4"></i>
+                        </button>
+                        <button type="button" data-delete="${p.id}" data-name="${escapeHtml(p.titleMain)}" title="Delete Project" class="p-2 rounded-xl text-slate-500 dark:text-slate-400 hover:text-red-500 hover:bg-red-500/10 transition-colors">
+                            <i data-lucide="trash-2" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>`;
+            }).join("");
+
+            lucide.createIcons({ nodes: [projectsList] });
+
+            projectsList.querySelectorAll("[data-edit]").forEach(btn => {
+                btn.addEventListener("click", () => populateForm(btn.dataset.edit));
+            });
+
+            projectsList.querySelectorAll("[data-delete]").forEach(btn => {
+                btn.addEventListener("click", () => openDeleteModal(btn.dataset.delete, btn.dataset.name));
+            });
+        }
+
+        searchInput.addEventListener("input", () => renderProjectsList(searchInput.value));
+        document.getElementById("refresh-btn").addEventListener("click", loadProjects);
+
+        // Delete Modal Handlers
+        function openDeleteModal(id, name) {
+            pendingDeleteId = id;
+            deleteProjectName.textContent = name || "this project";
+            deleteModal.classList.remove("hidden");
+            deleteModal.classList.add("flex");
+        }
+
+        function closeDeleteModal() {
+            pendingDeleteId = null;
+            deleteModal.classList.add("hidden");
+            deleteModal.classList.remove("flex");
+        }
+
+        document.getElementById("cancel-delete-btn").addEventListener("click", closeDeleteModal);
+        document.getElementById("confirm-delete-btn").addEventListener("click", async () => {
+            if (!pendingDeleteId) return;
+            try {
+                await deleteDoc(doc(db, "projects", pendingDeleteId));
+                showToast("Project deleted successfully.");
+                if (document.getElementById("project-id").value === pendingDeleteId) resetForm();
+                closeDeleteModal();
+                loadProjects();
+            } catch (err) {
+                showToast("Delete failed: " + err.message, "error");
+            }
+        });
+
+        // Populate Form for Editing
+        function populateForm(id) {
+            const p = cachedProjects.find(item => item.id === id);
+            if (!p) return;
+
+            document.getElementById("project-id").value = p.id;
+            document.getElementById("order").value = p.order || 1;
+            document.getElementById("layout").value = p.layout || "standard";
+            document.getElementById("badgeEn").value = p.badgeEn || "";
+            document.getElementById("badgeMm").value = p.badgeMm || "";
+            document.getElementById("titleMain").value = p.titleMain || "";
+            document.getElementById("titleSubEn").value = p.titleSubEn || "";
+            document.getElementById("titleSubMm").value = p.titleSubMm || "";
+            document.getElementById("descEn").value = p.descEn || "";
+            document.getElementById("descMm").value = p.descMm || "";
+            document.getElementById("featuresTitleEn").value = p.featuresTitleEn || "Key Features";
+            document.getElementById("featuresTitleMm").value = p.featuresTitleMm || "အဓိကအင်္ဂါရပ်များ";
+
+            featuresContainer.innerHTML = "";
+            if (p.features && p.features.length) {
+                p.features.forEach(f => addFeatureRow(f.en || "", f.mm || ""));
+            } else {
+                addFeatureRow();
+            }
+
+            formTags = [...(p.tags || [])];
+            renderTags();
+
+            formImages = [...(p.images || [])];
+            renderImages();
+
+            formHeading.textContent = `Editing "${p.titleMain}"`;
+            formSubheading.textContent = "Make your changes and click Update Project.";
+            saveBtnText.textContent = "Update Project";
+            resetFormBtn.classList.remove("hidden");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        function resetForm() {
+            projectForm.reset();
+            document.getElementById("project-id").value = "";
+            document.getElementById("order").value = cachedProjects.length + 1;
+            featuresContainer.innerHTML = "";
+            addFeatureRow();
+            addFeatureRow();
+            formTags = [];
+            renderTags();
+            formImages = [];
+            renderImages();
+            formHeading.textContent = "Create New Project";
+            formSubheading.textContent = "Fill in the details below to publish directly to your portfolio.";
+            saveBtnText.textContent = "Publish Project";
+            resetFormBtn.classList.add("hidden");
+        }
+
+        resetFormBtn.addEventListener("click", resetForm);
+
+        // Save / Update Project
+        projectForm.addEventListener("submit", async (e) => {
+            e.preventDefault();
+
+            // Commit any pending tag or manual image URL the user typed but didn't click "Add" on
+            if (tagInput.value.trim()) addTagFromInput();
+            if (imageUrlInput.value.trim()) addSingleImage();
+
+            // Custom validation so hidden tabs never silently block submission
+            const requiredChecks = [
+                { id: "titleMain", label: "Project Name", tab: null },
+                { id: "badgeEn", label: "Category Badge (EN)", tab: "en" },
+                { id: "titleSubEn", label: "Subtitle (EN)", tab: "en" },
+                { id: "descEn", label: "Description (EN)", tab: "en" }
+            ];
+
+            for (const field of requiredChecks) {
+                const el = document.getElementById(field.id);
+                if (!el || !el.value.trim()) {
+                    if (field.tab) switchLangTab(field.tab);
+                    showToast(`Please fill in "${field.label}" before publishing.`, "error");
+                    el?.scrollIntoView({ behavior: "smooth", block: "center" });
+                    setTimeout(() => el?.focus(), 250);
+                    return;
+                }
+            }
+
+            if (formImages.length === 0) {
+                showToast("Please upload or add at least one screenshot.", "error");
+                dropzone.scrollIntoView({ behavior: "smooth", block: "center" });
+                return;
+            }
+
+            saveBtn.disabled = true;
+            saveBtnText.textContent = "Saving...";
+
+            const features = Array.from(featuresContainer.querySelectorAll(".feature-row"))
+                .map(row => ({
+                    en: row.querySelector(".feature-en").value.trim(),
+                    mm: row.querySelector(".feature-mm").value.trim()
+                }))
+                .filter(f => f.en || f.mm)
+                .map(f => ({ en: f.en || f.mm, mm: f.mm || f.en }));
+
+            const payload = {
+                order: Number(document.getElementById("order").value) || 1,
+                layout: document.getElementById("layout").value,
+                badgeEn: document.getElementById("badgeEn").value.trim(),
+                badgeMm: document.getElementById("badgeMm").value.trim(),
+                titleMain: document.getElementById("titleMain").value.trim(),
+                titleSubEn: document.getElementById("titleSubEn").value.trim(),
+                titleSubMm: document.getElementById("titleSubMm").value.trim(),
+                descEn: document.getElementById("descEn").value.trim(),
+                descMm: document.getElementById("descMm").value.trim(),
+                featuresTitleEn: document.getElementById("featuresTitleEn").value.trim() || "Key Features",
+                featuresTitleMm: document.getElementById("featuresTitleMm").value.trim() || "အဓိကအင်္ဂါရပ်များ",
+                features,
+                tags: [...formTags],
+                images: [...formImages],
+                updatedAt: serverTimestamp()
+            };
+
+            try {
+                const existingId = document.getElementById("project-id").value;
+                if (existingId) {
+                    await updateDoc(doc(db, "projects", existingId), payload);
+                    showToast("Project updated successfully!");
+                } else {
+                    await addDoc(collection(db, "projects"), { ...payload, createdAt: serverTimestamp() });
+                    showToast("Project published to Firestore!");
+                }
+                resetForm();
+                await loadProjects();
+            } catch (err) {
+                showToast("Error saving project: " + err.message, "error");
+            } finally {
+                saveBtn.disabled = false;
+                if (!document.getElementById("project-id").value) {
+                    saveBtnText.textContent = "Publish Project";
+                } else {
+                    saveBtnText.textContent = "Update Project";
+                }
+            }
+        });
+
+        function escapeHtml(str) {
+            return String(str || "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;");
+        }
+    </script>
+</body>
+</html>

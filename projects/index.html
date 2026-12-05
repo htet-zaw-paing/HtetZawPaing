@@ -11,8 +11,8 @@ Wishing you a great day and happy coding!
 If you'd like to collaborate or discuss a project,
 I'd be happy to hear from you.
 
-Portfolio: https://htetzawpaing.site
-Company:   https://myancode.com
+Portfolio: https://www.htetzawpaing.site
+Company:   https://www.myancode.com
 Email:     contact@htetzawpaing.site | hello@myancode.com
 Phone:     +95 9 4567 5188 | +95 9 944 861000
 
@@ -343,15 +343,14 @@ Happy coding!
         }
 
         #home .hero-heading-mm .hero-heading-static,
-        #home .hero-heading-mm .hero-heading-dynamic,
-        #home .hero-typewriter-caption-mm {
+        #home .hero-heading-mm .hero-heading-dynamic {
             font-family: 'Noto Sans Myanmar', 'Myanmar Text', 'Padauk', sans-serif;
             text-transform: none;
             letter-spacing: 0;
         }
 
         #home .hero-heading-mm .hero-heading-static {
-            font-size: clamp(2rem, 4.4vw, 4.2rem);
+            font-size: clamp(2.1rem, 4.4vw, 4.2rem);
             font-weight: 700;
             line-height: 1.5;
             word-spacing: 0.06em;
@@ -368,30 +367,15 @@ Happy coding!
             white-space: nowrap;
         }
 
-        #home .hero-typewriter-caption-mm {
-            max-width: 92%;
-            font-size: clamp(0.78rem, 1.3vw, 1.1rem);
-            font-weight: 600;
-            line-height: 1.8;
-            letter-spacing: 0.02em;
-            text-align: center;
-        }
-
         @media (max-width: 768px) {
             #home .hero-heading-mm .hero-heading-static {
-                font-size: clamp(1.75rem, 8.5vw, 3.1rem);
+                font-size: clamp(1.85rem, 8vw, 3.1rem);
                 line-height: 1.55;
             }
 
             #home .hero-heading-mm .hero-heading-dynamic {
-                font-size: clamp(1.8rem, 8.8vw, 3.2rem);
+                font-size: clamp(1.9rem, 8.2vw, 3.2rem);
                 line-height: 1.5;
-            }
-
-            #home .hero-typewriter-caption-mm {
-                max-width: 96%;
-                font-size: clamp(0.72rem, 3.2vw, 0.95rem);
-                line-height: 2;
             }
         }
 
@@ -2335,6 +2319,718 @@ Happy coding!
             to { opacity: 1; }
         }
 
+        .project-section-cv {
+            content-visibility: auto;
+            contain-intrinsic-size: 1px 780px;
+        }
+
+        .skeleton-block {
+            background: linear-gradient(
+                110deg,
+                rgba(255, 255, 255, 0.05) 8%,
+                rgba(255, 255, 255, 0.14) 18%,
+                rgba(255, 255, 255, 0.05) 33%
+            );
+            background-size: 220% 100%;
+            animation: image-shimmer 1.3s linear infinite;
+            border-radius: 10px;
+        }
+
+        html[data-theme="panycandy"] .skeleton-block,
+        html[data-theme="offoto"] .skeleton-block,
+        html[data-theme="arancia"] .skeleton-block {
+            background: linear-gradient(
+                110deg,
+                rgba(0, 0, 0, 0.06) 8%,
+                rgba(0, 0, 0, 0.14) 18%,
+                rgba(0, 0, 0, 0.06) 33%
+            );
+            background-size: 220% 100%;
+        }
+
+        /* ============================================================
+           EDITORIAL PROJECT SHOWCASE (Standard 2-Column & Flagship)
+           Scoped exclusively to #projects-list for all 6 themes
+           ============================================================ */
+        #projects-list .ps-section {
+            position: relative;
+            padding: 4.5rem 1.25rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            z-index: 10;
+        }
+        @media (min-width: 768px) {
+            #projects-list .ps-section {
+                padding: 6rem 3rem;
+            }
+        }
+
+        #projects-list .ps-shell {
+            max-width: 80rem;
+            margin: 0 auto;
+        }
+
+        #projects-list .ps-grid-standard {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.25rem;
+            align-items: center;
+        }
+        @media (min-width: 1024px) {
+            #projects-list .ps-grid-standard {
+                grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+                gap: 4rem;
+            }
+            #projects-list .ps-grid-standard.is-reversed {
+                grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+            }
+            #projects-list .ps-grid-standard.is-reversed .ps-col-media {
+                order: 1;
+            }
+            #projects-list .ps-grid-standard.is-reversed .ps-col-details {
+                order: 2;
+            }
+        }
+        #projects-list .ps-col-details {
+            order: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        #projects-list .ps-col-media {
+            order: 1;
+        }
+        @media (min-width: 1024px) {
+            #projects-list .ps-grid-standard:not(.is-reversed) .ps-col-details {
+                order: 1;
+            }
+            #projects-list .ps-grid-standard:not(.is-reversed) .ps-col-media {
+                order: 2;
+            }
+        }
+
+        #projects-list .ps-meta-row {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.65rem;
+            flex-wrap: wrap;
+        }
+        #projects-list .ps-index-num {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            color: var(--accent);
+        }
+        #projects-list .ps-meta-sep {
+            width: 1.5rem;
+            height: 1px;
+            background: currentColor;
+            opacity: 0.28;
+        }
+        #projects-list .ps-badge-text {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+        }
+        #projects-list .ps-flagship-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+        #projects-list .ps-flagship-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 9999px;
+            background: var(--accent);
+        }
+
+        #projects-list .ps-title,
+        #projects-list .ps-flagship-title {
+            font-family: 'Inter', 'Noto Sans Myanmar', sans-serif !important;
+            text-transform: none !important;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            color: #ffffff;
+            text-shadow: none !important;
+            margin: 0;
+        }
+        #projects-list .ps-title {
+            font-size: clamp(2rem, 3.4vw, 3rem);
+        }
+        #projects-list .ps-flagship-title {
+            font-size: clamp(2.25rem, 4.2vw, 3.75rem);
+        }
+
+        #projects-list .ps-subtitle {
+            font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
+            font-size: clamp(1rem, 1.3vw, 1.2rem);
+            font-weight: 500;
+            line-height: 1.45;
+            color: var(--accent);
+            margin-top: 0.4rem;
+        }
+
+        #projects-list .ps-desc {
+            font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
+            font-size: 0.96rem;
+            line-height: 1.78;
+            color: #c9cec2;
+            font-weight: 400;
+            max-width: 58ch;
+        }
+        @media (min-width: 768px) {
+            #projects-list .ps-desc {
+                font-size: 1.02rem;
+            }
+        }
+
+        /* Clean, icon-free Key Features */
+        #projects-list .ps-features-wrap {
+            padding-top: 1.25rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            flex-direction: column;
+            gap: 1.1rem;
+        }
+        #projects-list .ps-features-heading {
+            font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
+            font-size: clamp(1.2rem, 1.6vw, 1.5rem);
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            color: #ffffff;
+            margin: 0;
+        }
+        #projects-list .ps-features-columns {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem 2rem;
+        }
+        @media (min-width: 640px) {
+            #projects-list .ps-features-columns.cols-2,
+            #projects-list .ps-features-columns.cols-3,
+            #projects-list .ps-features-columns.cols-4 {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        @media (min-width: 1024px) {
+            #projects-list .ps-features-columns.cols-3 {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+            #projects-list .ps-features-columns.cols-4 {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+        }
+        #projects-list .ps-features-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        #projects-list .ps-feature-item {
+            position: relative;
+            padding-left: 0.9rem;
+            border-left: 2px solid var(--accent);
+            font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            color: #eef1ea;
+            font-weight: 500;
+        }
+
+        /* Flagship Layout — Full-Width Hero Banner with Dark Bottom Gradient */
+        #projects-list .ps-flagship-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 2.25rem;
+        }
+        #projects-list .ps-flagship-hero {
+            position: relative;
+            width: 100%;
+            min-height: clamp(460px, 64vh, 680px);
+            border-radius: 20px;
+            overflow: hidden;
+            background: #0a0a0a;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 28px 65px -24px rgba(0, 0, 0, 0.65);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+        }
+        #projects-list .ps-flagship-hero-media {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+        #projects-list .ps-flagship-hero-media .slide-main-img {
+            filter: none !important;
+            transition: transform 0.7s var(--ease-cinematic);
+        }
+        #projects-list .ps-flagship-hero:hover .ps-flagship-hero-media .slide-main-img {
+            transform: scale(1.02);
+        }
+        #projects-list .ps-flagship-hero-scrim {
+            position: absolute;
+            inset: 0;
+            z-index: 5;
+            pointer-events: none;
+            background: linear-gradient(
+                to top,
+                rgba(0, 0, 0, 0.94) 0%,
+                rgba(0, 0, 0, 0.74) 38%,
+                rgba(0, 0, 0, 0.24) 70%,
+                rgba(0, 0, 0, 0.06) 100%
+            );
+        }
+        #projects-list .ps-flagship-hero .carousel-btn {
+            top: 34%;
+            z-index: 18;
+        }
+        #projects-list .ps-flagship-hero .view-btn {
+            top: 18px;
+            right: 18px;
+            bottom: auto;
+            left: auto;
+            transform: none;
+            opacity: 0.92;
+            padding: 8px 15px;
+            border-radius: 9999px;
+            font-size: 10px;
+            z-index: 20;
+        }
+        #projects-list .ps-flagship-hero .view-btn:hover {
+            transform: translateY(-2px);
+        }
+        #projects-list .ps-flagship-hero-content {
+            position: relative;
+            z-index: 12;
+            width: 100%;
+            padding: 6rem 1.5rem 1.75rem;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        @media (min-width: 768px) {
+            #projects-list .ps-flagship-hero-content {
+                padding: 7rem 3rem 2.75rem;
+                gap: 1.25rem;
+            }
+        }
+        #projects-list .ps-flagship-hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.25rem;
+            align-items: end;
+        }
+        @media (min-width: 1024px) {
+            #projects-list .ps-flagship-hero-grid {
+                grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+                gap: 3rem;
+            }
+        }
+        #projects-list .ps-flagship-hero-content .ps-flagship-label,
+        #projects-list .ps-flagship-hero-content .ps-flagship-label span {
+            color: #e4e4e7 !important;
+        }
+        #projects-list .ps-flagship-hero-content .ps-flagship-dot {
+            background: var(--accent) !important;
+        }
+        #projects-list .ps-flagship-hero-content .ps-flagship-title {
+            color: #ffffff !important;
+            text-shadow: 0 2px 16px rgba(0, 0, 0, 0.45) !important;
+        }
+        #projects-list .ps-flagship-hero-content .ps-subtitle {
+            color: #d4d4d8 !important;
+        }
+        #projects-list .ps-flagship-hero-content .ps-desc {
+            color: #e4e4e7 !important;
+            max-width: 62ch;
+        }
+        #projects-list .ps-flagship-hero-content .ps-tag {
+            background: rgba(255, 255, 255, 0.1) !important;
+            border: 1px solid rgba(255, 255, 255, 0.24) !important;
+            color: #ffffff !important;
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            box-shadow: none !important;
+        }
+
+        /* Tech Stack Tags */
+        #projects-list .ps-tags-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            padding-top: 0.25rem;
+        }
+        #projects-list .ps-tag {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.32rem 0.78rem;
+            border-radius: 9999px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            color: #d8ddd1;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        /* Clean, Frameless-Feel Media Viewport */
+        #projects-list .ps-media-viewport {
+            width: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+            background: #111111;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 24px 55px -24px rgba(0, 0, 0, 0.6);
+            transition: transform 0.4s var(--ease-cinematic), border-color 0.3s ease;
+        }
+        #projects-list .ps-media-viewport:hover {
+            border-color: rgba(210, 252, 42, 0.35);
+        }
+        #projects-list .ps-aspect-standard {
+            aspect-ratio: 16 / 10;
+        }
+        #projects-list .ps-aspect-flagship {
+            aspect-ratio: 16 / 9;
+        }
+        @media (min-width: 768px) {
+            #projects-list .ps-aspect-flagship {
+                aspect-ratio: 21 / 10;
+            }
+        }
+        #projects-list .ps-media-viewport .slide-main-img {
+            filter: none !important;
+            transition: transform 0.6s var(--ease-cinematic);
+        }
+        #projects-list .ps-media-viewport:hover .slide-main-img {
+            transform: scale(1.02);
+        }
+        #projects-list .ps-media-viewport .view-btn {
+            left: auto;
+            right: 14px;
+            bottom: 14px;
+            transform: none;
+            opacity: 0.9;
+            padding: 7px 13px;
+            border-radius: 9999px;
+            font-size: 10px;
+        }
+        #projects-list .ps-media-viewport .view-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        /* --- Theme: GOTHAM (Minimalist Monochrome Editorial) --- */
+        html[data-theme="gotham"] #projects-list .ps-section {
+            border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-index-num,
+        html[data-theme="gotham"] #projects-list .ps-flagship-label {
+            color: #ffffff !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-flagship-dot {
+            background: #ffffff !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-badge-text {
+            color: #a1a1aa !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-features-heading {
+            color: #ffffff !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-subtitle {
+            color: #a1a1aa !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-desc {
+            color: #d4d4d8 !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-features-wrap {
+            border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-feature-item {
+            color: #f4f4f5 !important;
+            border-left: 2px solid #ffffff !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-flagship-feature {
+            border-top: 1px solid rgba(255, 255, 255, 0.18) !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-flagship-feature-title {
+            color: #f4f4f5 !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-tag {
+            background: #0d0d0d !important;
+            color: #e4e4e7 !important;
+            border: 1px solid rgba(255, 255, 255, 0.2) !important;
+            border-radius: 6px !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-media-viewport {
+            background: #0a0a0a !important;
+            border: 1px solid rgba(255, 255, 255, 0.2) !important;
+            border-radius: 12px !important;
+            box-shadow: none !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-media-viewport:hover {
+            border-color: rgba(255, 255, 255, 0.45) !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-media-viewport .view-btn {
+            background: #ffffff !important;
+            color: #000000 !important;
+            border: 1px solid #ffffff !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-media-viewport .view-btn * {
+            color: #000000 !important;
+            stroke: #000000 !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-media-viewport .view-btn:hover {
+            background: #000000 !important;
+            color: #ffffff !important;
+            border: 1px solid #ffffff !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-media-viewport .view-btn:hover * {
+            color: #ffffff !important;
+            stroke: #ffffff !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-flagship-hero {
+            border: 1px solid rgba(255, 255, 255, 0.22) !important;
+            border-radius: 12px !important;
+            box-shadow: none !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-flagship-hero .view-btn {
+            background: #ffffff !important;
+            color: #000000 !important;
+            border: 1px solid #ffffff !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-flagship-hero .view-btn * {
+            color: #000000 !important;
+            stroke: #000000 !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-flagship-hero .view-btn:hover {
+            background: #000000 !important;
+            color: #ffffff !important;
+            border: 1px solid #ffffff !important;
+        }
+        html[data-theme="gotham"] #projects-list .ps-flagship-hero .view-btn:hover * {
+            color: #ffffff !important;
+            stroke: #ffffff !important;
+        }
+
+        /* --- Theme: PANYCANDY (Clean High-Contrast Editorial) --- */
+        html[data-theme="panycandy"] #projects-list .ps-section {
+            border-top: 3px solid #000000 !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-title,
+        html[data-theme="panycandy"] #projects-list .ps-flagship-title {
+            color: #000000 !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-index-num,
+        html[data-theme="panycandy"] #projects-list .ps-flagship-label,
+        html[data-theme="panycandy"] #projects-list .ps-subtitle {
+            color: #d9045a !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-flagship-dot {
+            background: #d9045a !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-badge-text {
+            color: #111111 !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-features-heading {
+            color: #000000 !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-desc {
+            color: #1f2937 !important;
+            font-weight: 500 !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-features-wrap {
+            border-top: 2px solid #000000 !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-feature-item {
+            color: #111111 !important;
+            font-weight: 600 !important;
+            border-left: 3px solid #ffb703 !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-flagship-feature {
+            border-top: 2px solid #000000 !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-flagship-feature-title {
+            color: #111111 !important;
+            font-weight: 600 !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-tag {
+            background: #ffffff !important;
+            color: #000000 !important;
+            border: 2px solid #000000 !important;
+            border-radius: 0 !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-media-viewport {
+            border: 3px solid #000000 !important;
+            border-radius: 0 !important;
+            box-shadow: 7px 7px 0 #000000 !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-flagship-hero {
+            border: 3px solid #000000 !important;
+            border-radius: 0 !important;
+            box-shadow: 8px 8px 0 #000000 !important;
+        }
+
+        /* --- Theme: GLASSORTCELE (Sleek Frosted Glass) --- */
+        html[data-theme="glassortcele"] #projects-list .ps-section {
+            border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+        }
+        html[data-theme="glassortcele"] #projects-list .ps-index-num,
+        html[data-theme="glassortcele"] #projects-list .ps-flagship-label,
+        html[data-theme="glassortcele"] #projects-list .ps-subtitle {
+            color: #00f2fe !important;
+        }
+        html[data-theme="glassortcele"] #projects-list .ps-flagship-dot {
+            background: #00f2fe !important;
+        }
+        html[data-theme="glassortcele"] #projects-list .ps-features-heading {
+            color: #f8fafc !important;
+        }
+        html[data-theme="glassortcele"] #projects-list .ps-desc {
+            color: #cbd5e1 !important;
+        }
+        html[data-theme="glassortcele"] #projects-list .ps-feature-item {
+            color: #f1f5f9 !important;
+            border-left-color: #00f2fe !important;
+        }
+        html[data-theme="glassortcele"] #projects-list .ps-flagship-feature {
+            border-top-color: rgba(255, 255, 255, 0.14) !important;
+        }
+        html[data-theme="glassortcele"] #projects-list .ps-flagship-feature-title {
+            color: #f1f5f9 !important;
+        }
+        html[data-theme="glassortcele"] #projects-list .ps-tag {
+            background: rgba(255, 255, 255, 0.06) !important;
+            border-color: rgba(255, 255, 255, 0.16) !important;
+            color: #f1f5f9 !important;
+        }
+        html[data-theme="glassortcele"] #projects-list .ps-media-viewport {
+            border: 1px solid rgba(255, 255, 255, 0.16) !important;
+            box-shadow: 0 24px 55px -20px rgba(0, 0, 0, 0.6) !important;
+        }
+
+        /* --- Theme: OFFOTO (Clean Soft Neumorphic) --- */
+        html[data-theme="offoto"] #projects-list .ps-section {
+            border-top: 1px solid rgba(163, 177, 198, 0.35) !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-title,
+        html[data-theme="offoto"] #projects-list .ps-flagship-title {
+            color: #1e293b !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-index-num,
+        html[data-theme="offoto"] #projects-list .ps-flagship-label,
+        html[data-theme="offoto"] #projects-list .ps-subtitle {
+            color: #007aff !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-flagship-dot {
+            background: #007aff !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-badge-text {
+            color: #64748b !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-features-heading {
+            color: #0f172a !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-desc {
+            color: #475569 !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-features-wrap {
+            border-top: 1px solid rgba(163, 177, 198, 0.45) !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-feature-item {
+            color: #1e293b !important;
+            border-left-color: #007aff !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-flagship-feature {
+            border-top: 1px solid rgba(163, 177, 198, 0.5) !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-flagship-feature-title {
+            color: #1e293b !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-tag {
+            background: #e0e5ec !important;
+            color: #334155 !important;
+            border: none !important;
+            box-shadow: 3px 3px 6px rgba(163, 177, 198, 0.55), -3px -3px 6px rgba(255, 255, 255, 0.85) !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-media-viewport {
+            border: none !important;
+            box-shadow: 12px 12px 24px rgba(163, 177, 198, 0.6), -12px -12px 24px rgba(255, 255, 255, 0.85) !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-flagship-hero {
+            border: none !important;
+            box-shadow: 14px 14px 28px rgba(163, 177, 198, 0.65), -12px -12px 24px rgba(255, 255, 255, 0.85) !important;
+        }
+
+        /* --- Theme: ARANCIA (Clean Soft Light Editorial) --- */
+        html[data-theme="arancia"] #projects-list .ps-section {
+            border-top: 1px solid rgba(166, 180, 200, 0.35) !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-title,
+        html[data-theme="arancia"] #projects-list .ps-flagship-title {
+            color: #1e293b !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-index-num,
+        html[data-theme="arancia"] #projects-list .ps-flagship-label,
+        html[data-theme="arancia"] #projects-list .ps-subtitle {
+            color: #ea580c !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-flagship-dot {
+            background: #ea580c !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-badge-text {
+            color: #64748b !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-features-heading {
+            color: #0f172a !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-desc {
+            color: #475569 !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-features-wrap {
+            border-top: 1px solid rgba(166, 180, 200, 0.35) !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-feature-item {
+            color: #1e293b !important;
+            border-left-color: #ff9f43 !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-flagship-feature {
+            border-top: 1px solid rgba(166, 180, 200, 0.45) !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-flagship-feature-title {
+            color: #1e293b !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-tag {
+            background: #ffffff !important;
+            color: #334155 !important;
+            border: 1px solid rgba(166, 180, 200, 0.35) !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-media-viewport {
+            border: 1px solid rgba(166, 180, 200, 0.35) !important;
+            box-shadow: 12px 12px 26px rgba(166, 180, 200, 0.35), -8px -8px 20px rgba(255, 255, 255, 0.9) !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-flagship-hero {
+            border: 1px solid rgba(166, 180, 200, 0.35) !important;
+            box-shadow: 14px 14px 30px rgba(166, 180, 200, 0.4), -8px -8px 20px rgba(255, 255, 255, 0.9) !important;
+        }
+
     </style>
 <style>
 
@@ -3308,19 +4004,19 @@ Happy coding!
         #home .hero-heading {
             position: relative;
             z-index: 2;
-            width: clamp(320px, 40vw, 590px);
+            width: 100%;
             max-width: 100%;
-            margin-top: clamp(-12rem, -13vw, -7rem) !important;
+            margin-top: 0 !important;
             padding: 0;
-            font-size: clamp(1rem, 1.75vw, 1.85rem);
-            line-height: 0.96;
-            letter-spacing: -0.045em;
+            font-size: clamp(2.4rem, 4.4vw, 4.75rem);
+            line-height: 1;
+            letter-spacing: -0.04em;
             text-shadow: 0 4px 22px rgba(0, 0, 0, 0.84), 0 1px 3px rgba(0, 0, 0, 0.98);
         }
 
         #home .hero-heading.hero-heading-mm {
-            width: clamp(320px, 40vw, 590px);
-            font-size: clamp(0.95rem, 1.45vw, 1.65rem);
+            width: 100%;
+            font-size: clamp(2rem, 4vw, 4.2rem);
         }
 
         #home .hero-heading-dynamic {
@@ -3356,16 +4052,12 @@ Happy coding!
         #home .hero-heading-dynamic {
             display: flex;
         }
-        #home .hero-heading + div {
-            bottom: clamp(-6.5rem, -22vw, -5.5rem) !important;
-        }
-        @media (max-width: 1023px) {
-            #home .hero-heading + div {
-                position: relative !important;
-                inset: auto !important;
+        @media (max-width: 768px) {
+            #home .hero-heading {
                 width: 100%;
-                margin-top: clamp(2rem, 6vw, 3rem);
-                flex: 0 0 auto;
+                font-size: clamp(2.1rem, 7.2vw, 3.8rem) !important;
+                line-height: 1.02 !important;
+                letter-spacing: -0.04em !important;
             }
         }
         @media (max-width: 768px) {
@@ -3441,6 +4133,126 @@ Happy coding!
                 width: 100%;
                 min-height: 46px;
             }
+        }
+
+        /* Hover visibility & contrast safeguards across all themes */
+        html:not([data-theme]) #menu-toggle:hover .menu-line-1,
+        html:not([data-theme]) #menu-toggle:hover .menu-line-2,
+        html:not([data-theme]) #menu-toggle:hover .menu-line-3 {
+            background-color: #111111 !important;
+        }
+
+        html[data-theme="gotham"] .btn-solid-lime:hover,
+        html[data-theme="gotham"] .btn-solid-white:hover,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white:hover,
+        html[data-theme="gotham"] #nav-inner #theme-toggle-btn:hover,
+        html[data-theme="gotham"] #nav-inner #lang-toggle:hover,
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #theme-toggle-btn:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #lang-toggle:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover,
+        html[data-theme="gotham"] #menu-close:hover,
+        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover,
+        html[data-theme="gotham"] #mobile-lang-toggle:hover {
+            background: #000000 !important;
+            color: #ffffff !important;
+            border: 1px solid #ffffff !important;
+        }
+
+        html[data-theme="gotham"] .btn-solid-lime:hover span,
+        html[data-theme="gotham"] .btn-solid-lime:hover i,
+        html[data-theme="gotham"] .btn-solid-lime:hover svg,
+        html[data-theme="gotham"] .btn-solid-white:hover span,
+        html[data-theme="gotham"] .btn-solid-white:hover i,
+        html[data-theme="gotham"] .btn-solid-white:hover svg,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover span,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover i,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover svg,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover span,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover i,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime:hover span,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white:hover span,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white:hover svg,
+        html[data-theme="gotham"] #nav-inner #theme-toggle-btn:hover svg,
+        html[data-theme="gotham"] #nav-inner #lang-toggle:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #theme-toggle-btn:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #lang-toggle:hover svg,
+        html[data-theme="gotham"] #menu-close:hover svg,
+        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover span,
+        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover svg,
+        html[data-theme="gotham"] #mobile-lang-toggle:hover span,
+        html[data-theme="gotham"] #mobile-lang-toggle:hover svg {
+            color: #ffffff !important;
+            stroke: #ffffff !important;
+        }
+
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-1,
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-2,
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-3,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-1,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-2,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-3,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover .menu-line-1,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover .menu-line-2,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover .menu-line-3,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover .menu-line-1,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover .menu-line-2,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover .menu-line-3 {
+            background-color: #ffffff !important;
+        }
+
+        html[data-theme="gotham"] .theme-option:hover,
+        html[data-theme="gotham"] .theme-option.active,
+        html[data-theme="gotham"] .mobile-theme-option:hover,
+        html[data-theme="gotham"] .mobile-theme-option.active,
+        html[data-theme="gotham"] .carousel-btn:hover,
+        html[data-theme="gotham"] .view-btn:hover,
+        html[data-theme="gotham"] .zoom-btn:hover,
+        html[data-theme="gotham"] #lightbox-modal button:hover,
+        html[data-theme="gotham"] footer a.group:hover > div:first-child {
+            background: #ffffff !important;
+            color: #000000 !important;
+        }
+
+        html[data-theme="gotham"] .theme-option:hover *,
+        html[data-theme="gotham"] .theme-option.active *,
+        html[data-theme="gotham"] .carousel-btn:hover *,
+        html[data-theme="gotham"] .view-btn:hover *,
+        html[data-theme="gotham"] .zoom-btn:hover *,
+        html[data-theme="gotham"] #lightbox-modal button:hover *,
+        html[data-theme="gotham"] footer a.group:hover > div:first-child * {
+            color: #000000 !important;
+            stroke: #000000 !important;
+        }
+
+        html[data-theme="panycandy"] .btn-solid-lime:hover,
+        html[data-theme="panycandy"] .btn-solid-white:hover,
+        html[data-theme="panycandy"] .carousel-btn:hover,
+        html[data-theme="panycandy"] .view-btn:hover {
+            color: #000000 !important;
+        }
+
+        html[data-theme="panycandy"] .btn-solid-lime:hover *,
+        html[data-theme="panycandy"] .btn-solid-white:hover *,
+        html[data-theme="panycandy"] .carousel-btn:hover *,
+        html[data-theme="panycandy"] .view-btn:hover * {
+            color: #000000 !important;
+            stroke: #000000 !important;
+        }
+
+        html[data-theme="arancia"] .btn-solid-lime:hover span,
+        html[data-theme="arancia"] .btn-solid-white:hover span,
+        html[data-theme="arancia"] .btn-solid-lime:hover svg,
+        html[data-theme="arancia"] .btn-solid-white:hover svg {
+            color: #ffffff !important;
+            stroke: #ffffff !important;
         }
 </style>
     </head>
@@ -3608,7 +4420,7 @@ Happy coding!
         </div>
     </div>
 
-    <div id="main-content-wrapper"t-wrapper"
+    <div id="main-content-wrapper"
         class="mx-3 md:mx-6 mb-3 md:mb-6 mt-20 md:mt-24 rounded-[2.5rem] md:rounded-[3rem] bg-[#272a21] relative z-10 overflow-clip shadow-2xl flex-grow flex flex-col">
 
         <div class="wrapper-svg-container absolute top-[-1px] left-1/2 -translate-x-1/2 w-[260px] md:w-[340px] z-20 text-[#e8fb7a]"
@@ -3665,21 +4477,16 @@ Happy coding!
                     </div>
 
                     <h1
-                        class="text-[clamp(3.2rem,8vw,7.5rem)] font-black uppercase leading-[0.9] tracking-tighter reveal-element reveal-scale w-full relative z-10 mb-2 md:mb-4 hero-heading">
+                        class="font-black uppercase leading-[0.98] tracking-tighter reveal-element reveal-scale w-full relative z-10 mb-6 md:mb-8 hero-heading">
                         <span class="block text-white hero-heading-static" data-en="I BUILD" data-mm="ကျွန်တော် ဖန်တီးထားပါတယ်">I BUILD</span>
                         <span
-                            class="flex justify-center items-center text-outline-accent font-serif-display font-black tracking-normal min-h-[1.1em] hero-heading-dynamic">
+                            class="flex justify-center items-center text-outline-accent font-serif-display font-black tracking-normal min-h-[1.15em] hero-heading-dynamic">
                             <span id="hero-typewriter">REAL PRODUCTS</span><span
                                 class="text-[var(--accent)] font-sans font-light animate-[blink_1s_step-end_infinite] ml-1 md:ml-3">|</span>
                         </span>
                     </h1>
 
-                    <div class="mb-10 md:mb-16 text-[#d2fc2a] font-mono text-sm md:text-xl font-bold uppercase tracking-widest reveal-element reveal-up hero-typewriter-caption"
-                        style="transition-delay: 0.1s; min-height: 28px;">
-                        &gt; <span id="typewriter-text"></span><span class="animate-pulse">_</span>
-                    </div>
-
-                    <p class="text-[#888d81] font-mono leading-relaxed text-sm md:text-lg max-w-2xl mx-auto mt-4 reveal-element reveal-up"
+                    <p class="text-[#888d81] font-mono leading-relaxed text-sm md:text-lg max-w-2xl mx-auto mt-2 reveal-element reveal-up"
                         style="transition-delay: 0.1s;"
                         data-en="> Here, I showcase a curation of advanced software architectures, AI-driven systems, and secure enterprise solutions that I've engineered for the future."
                         data-mm="> ဤနေရာတွင် ကျွန်တော်သည် အနာဂတ်အတွက် ရည်ရွယ်၍ တည်ဆောက်ထားသော အဆင့်မြင့် ဆော့ဖ်ဝဲလ်ဗိသုကာများ၊ AI စနစ်များနှင့် လုံခြုံသော လုပ်ငန်းသုံး ဖြေရှင်းချက်များကို ပြသထားပါသည်။">
@@ -3711,8 +4518,9 @@ Happy coding!
 
             <div class="w-full flex justify-between items-center relative z-40 border-t border-[rgba(210,252,42,0.1)] pt-6 md:pt-8 px-2 md:px-6 reveal-element reveal-up"
                 style="transition-delay: 0.2s;">
-                <div class="hidden md:flex gap-6 opacity-40 font-mono text-xs uppercase tracking-widest font-bold">
-                    <span data-en="16+ PROJECTS" data-mm="ပရောဂျက် ၁၆ ခုကျော်">16+ PROJECTS</span> <span data-en="20+ SYSTEMS" data-mm="စနစ် ၂၀ ကျော်">20+ SYSTEMS</span>
+                <div class="hidden md:flex gap-6 opacity-60 font-mono text-xs uppercase tracking-widest font-bold">
+                    <span id="hero-stat-projects" data-en="SYNCING PROJECTS..." data-mm="ပရောဂျက်များ ချိတ်ဆက်နေသည်...">SYNCING PROJECTS...</span>
+                    <span id="hero-stat-tech" data-en="LIVE STACK" data-mm="နည်းပညာများ">LIVE STACK</span>
                 </div>
 
                 <a href="#projects-list"
@@ -3720,8 +4528,9 @@ Happy coding!
                     <span data-en="Explore Deployments" data-mm="တည်ဆောက်ထားသည့် စနစ်များကို ကြည့်ရှုရန်">Explore Deployments</span> <i data-lucide="arrow-down" class="w-3.5 h-3.5 ml-2"></i>
                 </a>
 
-                <div class="hidden md:flex gap-6 opacity-40 font-mono text-xs uppercase tracking-widest font-bold">
-                    <span data-en="ENTERPRISE" data-mm="လုပ်ငန်းသုံး">ENTERPRISE</span> <span data-en="RESEARCH" data-mm="သုတေသန">RESEARCH</span>
+                <div class="hidden md:flex gap-6 opacity-60 font-mono text-xs uppercase tracking-widest font-bold">
+                    <span id="hero-stat-flagship" data-en="FIREBASE LIVE" data-mm="တိုက်ရိုက်ဒေတာ">FIREBASE LIVE</span>
+                    <span id="hero-stat-media" data-en="GALLERY" data-mm="ပုံပြခန်း">GALLERY</span>
                 </div>
             </div>
 
@@ -3743,1110 +4552,55 @@ Happy coding!
         </section>
 
 
-        <section id="projects-list"
-            class="py-24 md:py-36 px-6 md:px-12 relative overflow-hidden border-t border-[rgba(210,252,42,0.05)] z-10">
-            <div class="absolute inset-0 scroll-bg bg-pattern-dots opacity-40 pointer-events-none" data-speed="-0.3">
-            </div>
+        <div id="projects-list" aria-live="polite" aria-busy="true">
+            <section class="py-24 md:py-36 px-6 md:px-12 relative overflow-hidden border-t border-[rgba(210,252,42,0.05)] z-10">
+                <div class="max-w-7xl mx-auto space-y-24">
+                    <div id="projects-slow-notice" class="hidden max-w-xl mx-auto glass-card px-5 py-3 text-center font-mono text-xs text-[#888d81]">
+                        <span data-en="> Taking a bit longer than usual... still syncing with database." data-mm="> ပုံမှန်ထက် အနည်းငယ်ကြာနေပါသည်... ဒေတာဘေ့စ်နှင့် ချိတ်ဆက်နေဆဲဖြစ်ပါသည်။">&gt; Taking a bit longer than usual... still syncing with database.</span>
+                    </div>
 
-            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-24 items-center relative z-10">
-                <div class="space-y-10 order-2 lg:order-1">
-                    <div class="space-y-6">
-                        <div class="flex items-center gap-4 reveal-element reveal-left">
-                            <span class="w-8 h-[2px] bg-[#d2fc2a]"></span>
-                            <span class="text-[10px] font-mono text-[#d2fc2a] tracking-[0.2em] uppercase font-bold"
-                                data-en="01 • Enterprise Platform" data-mm="၀၁ • လုပ်ငန်းသုံး ပလက်ဖောင်း">01 •
-                                Enterprise Platform</span>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-24 items-center">
+                        <div class="space-y-6 order-2 lg:order-1">
+                            <div class="skeleton-block h-3 w-40"></div>
+                            <div class="skeleton-block h-14 w-3/4"></div>
+                            <div class="skeleton-block h-8 w-1/2"></div>
+                            <div class="space-y-3 pt-4">
+                                <div class="skeleton-block h-4 w-full"></div>
+                                <div class="skeleton-block h-4 w-11/12"></div>
+                                <div class="skeleton-block h-4 w-4/5"></div>
+                            </div>
+                            <div class="flex gap-2 pt-4">
+                                <div class="skeleton-block h-6 w-20"></div>
+                                <div class="skeleton-block h-6 w-24"></div>
+                                <div class="skeleton-block h-6 w-20"></div>
+                            </div>
                         </div>
-                        <h2
-                            class="text-4xl sm:text-5xl md:text-[4.5rem] font-black tracking-tighter leading-[0.9] reveal-element reveal-left uppercase">
-                            <span class="block text-white">Secora</span>
-                            <span
-                                class="block text-[#d2fc2a] font-serif-display italic tracking-normal text-3xl md:text-5xl mt-2"
-                                data-en="Cyber Marketplace" data-mm="ဆိုက်ဘာ စျေးကွက်">Cyber Marketplace</span>
-                        </h2>
-                        <p class="text-[#888d81] leading-relaxed text-sm md:text-base font-mono mt-6 reveal-element reveal-up"
-                            style="transition-delay: 0.1s;"
-                            data-en="> Secora is my most ambitious architectural feat. It's a massive, enterprise-grade e-commerce ecosystem dedicated entirely to cyber intelligence. I built it to unify software sales, hardware distribution, and elite security services into one seamless platform. Every line of code and database schema was crafted to create a robust environment for digital security."
-                            data-mm="> Secora သည် ဆိုက်ဘာထောက်လှမ်းရေးအတွက် သီးသန့်ရည်ရွယ်ထားသော ကြီးမားကျယ်ပြန့်သည့် လုပ်ငန်းသုံး e-commerce ဂေဟစနစ်ကြီးတစ်ခုဖြစ်ပါသည်။ ဆော့ဖ်ဝဲရောင်းချခြင်း၊ ဟာ့ဒ်ဝဲဖြန့်ဖြူးခြင်းနှင့် အဆင့်မြင့် လုံခြုံရေးဝန်ဆောင်မှုများအားလုံးကို တစ်နေရာတည်းတွင် ရရှိနိုင်ရန် ကျွန်တော် ဗိသုကာပုံစံချ တည်ဆောက်ထားပါသည်။">
-                            > Secora is my most ambitious architectural feat. It's a massive, enterprise-grade
-                            e-commerce ecosystem dedicated entirely to cyber intelligence. I built it to unify software
-                            sales, hardware distribution, and elite security services into one seamless platform. Every
-                            line of code and database schema was crafted to create a robust environment for digital
-                            security.
-                        </p>
+                        <div class="order-1 lg:order-2">
+                            <div class="glass-card p-3 rounded-[2rem]">
+                                <div class="skeleton-block w-full aspect-[4/3] rounded-[1.5rem]"></div>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="space-y-4 border-t border-[rgba(210,252,42,0.1)] pt-10 reveal-element reveal-up"
-                        style="transition-delay: 0.2s;">
-                        <h4 class="text-white font-black text-sm uppercase tracking-widest" data-en="Key Features"
-                            data-mm="အဓိကအင်္ဂါရပ်များ">Key Features</h4>
-                        <ul class="space-y-3 text-[#888d81] font-mono text-sm">
-                            <li class="flex items-center gap-3"><i data-lucide="check-circle-2"
-                                    class="w-4 h-4 text-[#d2fc2a]"></i> <span data-en="Dual-Core Admin Dashboard"
-                                    data-mm="ပြည့်စုံသော Admin စနစ်">Dual-Core Admin Dashboard</span></li>
-                            <li class="flex items-center gap-3"><i data-lucide="check-circle-2"
-                                    class="w-4 h-4 text-[#d2fc2a]"></i> <span data-en="S-Points Digital Currency"
-                                    data-mm="S-Points ဒစ်ဂျစ်တယ် ငွေကြေး">S-Points Digital Currency</span></li>
-                            <li class="flex items-center gap-3"><i data-lucide="check-circle-2"
-                                    class="w-4 h-4 text-[#d2fc2a]"></i> <span data-en="Hybrid Intelligence Support"
-                                    data-mm="ဉာဏ်ရည်တု အကူအညီပေးစနစ်">Hybrid Intelligence Support</span></li>
-                        </ul>
-                    </div>
-
-                    <div class="flex flex-wrap gap-2 pt-2 reveal-element reveal-up" style="transition-delay: 0.3s;">
-                        <span class="project-tag" data-en="Full Stack" data-mm="အပြည့်အစုံ ဖွံ့ဖြိုးရေး">Full Stack</span>
-                        <span class="project-tag" data-en="E-Commerce" data-mm="အွန်လိုင်းကုန်သွယ်ရေး">E-Commerce</span>
-                        <span class="project-tag" data-en="Architecture" data-mm="စနစ်ဗိသုကာ">Architecture</span>
-                    </div>
-                </div>
-
-                <div class="relative reveal-element reveal-scale order-1 lg:order-2" style="transition-delay: 0.1s;">
-                    <div class="glass-card p-3 rounded-[2rem]">
-                        <div class="w-full aspect-[4/3] rounded-[1.5rem] overflow-hidden relative group bg-[#111]">
-                            <div class="carousel-container" id="carousel-1" data-index="0">
-                                <div class="carousel-track">
-                                    <div class="carousel-slide">
-                                        <img src="../project5/secora-home-mm.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/secora-home-mm.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/secora-home-eng.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/secora-home-eng.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/exchange-global.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/exchange-global.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/user-dashboard.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/user-dashboard.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/admin-order.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/admin-order.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                
-                                    <div class="carousel-slide">
-                                        <img src="../project5/addPost.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/addPost.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/admin-feed.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/admin-feed.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/admin-membership.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/admin-membership.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/admin-promotion.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/admin-promotion.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/admin-service.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/admin-service.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/cart.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/cart.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/cartbar.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/cartbar.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/checkout.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/checkout.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/deletePost.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/deletePost.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/exchange-local.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/exchange-local.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/filter.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/filter.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/membership.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/membership.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/order-confirmation-email.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/order-confirmation-email.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/order-confirmation.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/order-confirmation.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/orders.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/orders.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/promotion.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/promotion.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/rate-calculate.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/rate-calculate.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/rate-global.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/rate-global.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/report.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/report.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/secora-home-jp.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/secora-home-jp.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/secora-home-mm.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/secora-home-mm.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/serafeed.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/serafeed.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/service-manage.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/service-manage.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/service-status-dander.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/service-status-dander.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/service-status-good.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/service-status-good.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/services.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/services.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/setting.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/setting.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/spoints.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/spoints.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/user-dashboard-mm.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/user-dashboard-mm.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project5/wishlist.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project5/wishlist.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                </div>
-                                <button class="carousel-btn carousel-prev" onclick="moveCarousel('carousel-1', -1)"><i
-                                        data-lucide="chevron-left" class="w-5 h-5"></i></button>
-                                <button class="carousel-btn carousel-next" onclick="moveCarousel('carousel-1', 1)"><i
-                                        data-lucide="chevron-right" class="w-5 h-5"></i></button>
-                                <button class="view-btn" onclick="openFullscreen('carousel-1')" title="View Fullscreen">
-                                    <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> <span data-en="View"
-                                        data-mm="ကြည့်ရန်">View</span>
-                                </button>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-24 items-center opacity-70">
+                        <div>
+                            <div class="glass-card p-3 rounded-[2rem]">
+                                <div class="skeleton-block w-full aspect-[4/3] rounded-[1.5rem]"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-6">
+                            <div class="skeleton-block h-3 w-36"></div>
+                            <div class="skeleton-block h-14 w-2/3"></div>
+                            <div class="skeleton-block h-8 w-1/2"></div>
+                            <div class="space-y-3 pt-4">
+                                <div class="skeleton-block h-4 w-full"></div>
+                                <div class="skeleton-block h-4 w-5/6"></div>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-        </section>
-
-
-        <section
-            class="py-24 md:py-36 px-6 md:px-12 relative overflow-hidden border-t border-[rgba(210,252,42,0.05)] z-10">
-            <div class="absolute inset-0 scroll-bg bg-pattern-wave opacity-30 pointer-events-none" data-speed="0.25">
-            </div>
-
-            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-24 items-center relative z-10">
-                <div class="relative reveal-element reveal-scale" style="transition-delay: 0.1s;">
-                    <div class="glass-card p-3 rounded-[2rem]">
-                        <div class="w-full aspect-[4/3] rounded-[1.5rem] overflow-hidden relative group bg-[#111]">
-                            <div class="carousel-container" id="carousel-2" data-index="0">
-                                <div class="carousel-track">
-                                    <div class="carousel-slide">
-                                        <img src="../project1/secora-voicecontrol1.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project1/secora-voicecontrol1.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project1/secora-voicecontrol3.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project1/secora-voicecontrol3.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project1/secora-voicecontrol2.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project1/secora-voicecontrol2.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project1/secora-voicecontrol4.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project1/secora-voicecontrol4.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                </div>
-                                <button class="carousel-btn carousel-prev" onclick="moveCarousel('carousel-2', -1)"><i
-                                        data-lucide="chevron-left" class="w-5 h-5"></i></button>
-                                <button class="carousel-btn carousel-next" onclick="moveCarousel('carousel-2', 1)"><i
-                                        data-lucide="chevron-right" class="w-5 h-5"></i></button>
-                                <button class="view-btn" onclick="openFullscreen('carousel-2')" title="View Fullscreen">
-                                    <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> <span data-en="View"
-                                        data-mm="ကြည့်ရန်">View</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="space-y-10">
-                    <div class="space-y-6">
-                        <div class="flex items-center gap-4 reveal-element reveal-right">
-                            <span class="w-8 h-[2px] bg-[#d2fc2a]"></span>
-                            <span class="text-[10px] font-mono text-[#d2fc2a] tracking-[0.2em] uppercase font-bold"
-                                data-en="02 • Voice AI" data-mm="၀၂ • အသံနည်းပညာ (Voice AI)">02 • Voice AI</span>
-                        </div>
-                        <h2
-                            class="text-4xl sm:text-5xl md:text-[4.5rem] font-black tracking-tighter leading-[0.9] reveal-element reveal-right uppercase">
-                            <span class="block text-white">Secora</span>
-                            <span
-                                class="block text-[#d2fc2a] font-serif-display italic tracking-normal text-3xl md:text-5xl mt-2"
-                                data-en="Voice Command Assistant" data-mm="အသံဖြင့် စေခိုင်းနိုင်သော လက်ထောက်စနစ်">Voice
-                                Command</span>
-                        </h2>
-                        <p class="text-[#888d81] leading-relaxed text-sm md:text-base font-mono mt-6 reveal-element reveal-up"
-                            style="transition-delay: 0.1s;"
-                            data-en="> I built Secora Voice to fundamentally change how users interact with complex systems. Instead of navigating endless menus, you can just speak. It's an advanced voice-activated protocol I designed to cut down interaction time and make technology feel more natural. By leveraging Natural Language Processing (NLP), I ensured it doesn't just hear you—it understands your intent and executes even complex commands effortlessly."
-                            data-mm="> Secora Voice ကို ဖန်တီးခဲ့တာက အသုံးပြုသူတွေအနေနဲ့ ရှုပ်ထွေးတဲ့ စနစ်တွေကို အသုံးပြုတဲ့အခါ ပိုမိုလွယ်ကူပြီး သဘာဝကျကျ အသုံးပြုနိုင်စေဖို့ ဖြစ်ပါတယ်။ မဆုံးနိုင်တဲ့ မီနူးတွေကို လိုက်ရှာနေမယ့်အစား စကားပြောလိုက်ရုံပါပဲ။။ နည်းပညာနဲ့ လူကြားက ဆက်ဆံပုံကို ပိုပြီး သဘာဝကျစေပြီး အချိန်နဲ့ အားထုတ်မှုကိုလည်း လျှော့ချပေးနိုင်ဖို့ ဒီစနစ်ကို ဒီဇိုင်းဆွဲထားပါတယ်။ NLP နည်းပညာကို အသုံးပြုထားတာကြောင့် Secora Voice က သင့်အသံကို စာအဖြစ်ပြောင်းပေးရုံတင်မကဘဲ သင်ဘာလုပ်ချင်တာလဲဆိုတဲ့ ရည်ရွယ်ချက်ကိုပါ နားလည်ပေးနိုင်ပါတယ်။ ဒါကြောင့် ရိုးရှင်းတဲ့ အမိန့်တွေကနေ ရှုပ်ထွေးတဲ့ လုပ်ဆောင်ချက်တွေအထိ စကားပြောရုံနဲ့ လွယ်လွယ်ကူကူ လုပ်ဆောင်နိုင်ပါတယ်။">
-                            > I built Secora Voice to fundamentally change how users interact with complex systems.
-                            Instead of navigating endless menus, you can just speak. It's an advanced voice-activated
-                            protocol I designed to cut down interaction time and make technology feel more natural. By
-                            leveraging Natural Language Processing (NLP), I ensured it doesn't just hear you—it
-                            understands your intent and executes even complex commands effortlessly.
-                        </p>
-                    </div>
-
-                    <div class="space-y-4 border-t border-[rgba(210,252,42,0.1)] pt-10 reveal-element reveal-up"
-                        style="transition-delay: 0.2s;">
-                        <h4 class="text-white font-black text-sm uppercase tracking-widest" data-en="Key Features"
-                            data-mm="အဓိကအင်္ဂါရပ်များ">Key Features</h4>
-                        <ul class="space-y-3 text-[#888d81] font-mono text-sm">
-                            <li class="flex items-center gap-3"><i data-lucide="check-circle-2"
-                                    class="w-4 h-4 text-[#d2fc2a]"></i> <span data-en="Hands-free System Navigation"
-                                    data-mm="လက်မလိုဘဲ အသံနဲ့ ထိန်းချုပ်နိုင်ခြင်း">Hands-free System Navigation</span></li>
-                            <li class="flex items-center gap-3"><i data-lucide="check-circle-2"
-                                    class="w-4 h-4 text-[#d2fc2a]"></i> <span data-en="Context-Aware Command Execution"
-                                    data-mm="အမိန့်ရဲ့ ရည်ရွယ်ချက်ကို နားလည်နိုင်ခြင်း">Context-Aware
-                                    Command Execution</span></li>
-                            <li class="flex items-center gap-3"><i data-lucide="check-circle-2"
-                                    class="w-4 h-4 text-[#d2fc2a]"></i> <span data-en="Multi-dialect Support"
-                                    data-mm="ဒေသသုံး စကားသံမျိုးစုံကို အထောက်အပံ့ပေးခြင်း">Multi-dialect Support</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="flex flex-wrap gap-2 pt-2 reveal-element reveal-up" style="transition-delay: 0.3s;">
-                        <span class="project-tag">Python</span>
-                        <span class="project-tag">NLP</span>
-                        <span class="project-tag" data-en="Speech Recog" data-mm="အသံမှတ်သားမှု">Speech Recog</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <section
-            class="py-24 md:py-36 px-6 md:px-12 relative overflow-hidden border-t border-[rgba(210,252,42,0.05)] z-10">
-            <div class="absolute inset-0 scroll-bg bg-pattern-grid opacity-30 pointer-events-none" data-speed="-0.35">
-            </div>
-
-            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-24 items-center relative z-10">
-                <div class="space-y-10 order-2 lg:order-1">
-                    <div class="space-y-6">
-                        <div class="flex items-center gap-4 reveal-element reveal-left">
-                            <span class="w-8 h-[2px] bg-[#d2fc2a]"></span>
-                            <span class="text-[10px] font-mono text-[#d2fc2a] tracking-[0.2em] uppercase font-bold"
-                                data-en="03 • Automated Support" data-mm="၀၃ • အလိုအလျောက် ပံ့ပိုးမှုစနစ်">03 •
-                                Automated Support</span>
-                        </div>
-                        <h2
-                            class="text-4xl sm:text-5xl md:text-[4.5rem] font-black tracking-tighter leading-[0.9] reveal-element reveal-left uppercase">
-                            <span class="block text-white">Sia</span>
-                            <span
-                                class="block text-[#d2fc2a] font-serif-display italic tracking-normal text-3xl md:text-5xl mt-2"
-                                data-en="Chatbot" data-mm="ချက်ဘော့">Chatbot</span>
-                        </h2>
-                        <p class="text-[#888d81] leading-relaxed text-sm md:text-base font-mono mt-6 reveal-element reveal-up"
-                            style="transition-delay: 0.1s;"
-                            data-en="> I developed Sia because I realized businesses need to be there for their customers 24/7, without burning out human teams. Sia isn't just a script; it's an intelligent agent I engineered to handle everything from order tracking to explaining complex policies. My goal was reliability—ensuring users get accurate, instant answers anytime, day or night."
-                            data-mm="> Sia ကို ဖန်တီးခဲ့တာက စီးပွားရေးလုပ်ငန်းတွေအနေနဲ့ လူသားဝန်ထမ်းတွေကို အမြဲတမ်း အားကိုးနေစရာမလိုဘဲ ဖောက်သည်တွေအတွက် ၂၄ နာရီ အချိန်မရွေး ဝန်ဆောင်မှုပေးနိုင်စေဖို့ပါ။ Sia က ရိုးရိုး Chatbot တစ်ခုမဟုတ်ပါဘူး။ မှာယူမှုအခြေအနေတွေကို စစ်ဆေးပေးတာကနေ စနစ်နဲ့ မူဝါဒဆိုင်ရာ အချက်အလက်တွေကို ရှင်းပြပေးတာအထိ လိုအပ်တဲ့အရာတွေကို နားလည်ပြီး ကူညီပေးနိုင်တဲ့ ဉာဏ်ရည်ထက်မြက်တဲ့ AI Assistant တစ်ခုအဖြစ် ဖန်တီးထားပါတယ်။ ကျွန်တော့်ရဲ့ ရည်ရွယ်ချက်ကတော့ အသုံးပြုသူတွေအနေနဲ့ နေ့ဖြစ်ဖြစ် ညဖြစ်ဖြစ်၊ အချိန်မရွေး ယုံကြည်စိတ်ချရပြီး မြန်ဆန်တိကျတဲ့ အကူအညီနဲ့ အဖြေတွေကို ရရှိနိုင်စေဖို့ပါ။">
-                            > I developed Sia because I realized businesses need to be there for their customers 24/7,
-                            without burning out human teams. Sia isn't just a script; it's an intelligent agent I
-                            engineered to handle everything from order tracking to explaining complex policies. My goal
-                            was reliability—ensuring users get accurate, instant answers anytime, day or night.
-                        </p>
-                    </div>
-
-                    <div class="space-y-4 border-t border-[rgba(210,252,42,0.1)] pt-10 reveal-element reveal-up"
-                        style="transition-delay: 0.2s;">
-                        <h4 class="text-white font-black text-sm uppercase tracking-widest" data-en="Business Value"
-                            data-mm="စီးပွားရေးတန်ဖိုး">Business Value</h4>
-                        <ul class="space-y-3 text-[#888d81] font-mono text-sm">
-                            <li class="flex items-center gap-3"><i data-lucide="check-circle-2"
-                                    class="w-4 h-4 text-[#d2fc2a]"></i> <span data-en="Zero Wait Time for Customers"
-                                    data-mm="ဖောက်သည်များအတွက် စောင့်ဆိုင်းချိန် လုံးဝမရှိခြင်း">Zero Wait Time for
-                                    Customers</span></li>
-                            <li class="flex items-center gap-3"><i data-lucide="check-circle-2"
-                                    class="w-4 h-4 text-[#d2fc2a]"></i> <span
-                                    data-en="Consistent & Accurate Policy Info"
-                                    data-mm="တိကျမှန်ကန်သော မူဝါဒအချက်အလက်များကို ဖြေကြားခြင်း">Consistent & Accurate
-                                    Policy Info</span></li>
-                            <li class="flex items-center gap-3"><i data-lucide="check-circle-2"
-                                    class="w-4 h-4 text-[#d2fc2a]"></i> <span
-                                    data-en="Seamless Handover to Human Agents"
-                                    data-mm="လူသားဝန်ထမ်းများထံ အဆင်ပြေချောမွေ့စွာ လွှဲပြောင်းပေးခြင်း">Seamless
-                                    Handover to Human Agents</span></li>
-                        </ul>
-                    </div>
-
-                    <div class="flex flex-wrap gap-2 pt-2 reveal-element reveal-up" style="transition-delay: 0.3s;">
-                        <span class="project-tag">Node.js</span>
-                        <span class="project-tag">WebSocket</span>
-                        <span class="project-tag" data-en="AI Logic" data-mm="AI လုပ်ဆောင်ချက်">AI Logic</span>
-                    </div>
-                </div>
-
-                <div class="relative reveal-element reveal-scale order-1 lg:order-2" style="transition-delay: 0.1s;">
-                    <div class="glass-card p-3 rounded-[2rem]">
-                        <div class="w-full aspect-[4/3] rounded-[1.5rem] overflow-hidden relative group bg-[#111]">
-                            <div class="carousel-container" id="carousel-3" data-index="0">
-                                <div class="carousel-track">
-                                    <div class="carousel-slide">
-                                        <img src="../project2/siachat1.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project2/siachat1.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project2/siachat2.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project2/siachat2.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project2/siachat3.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project2/siachat3.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project2/siachat4.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project2/siachat4.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                </div>
-                                <button class="carousel-btn carousel-prev" onclick="moveCarousel('carousel-3', -1)"><i
-                                        data-lucide="chevron-left" class="w-5 h-5"></i></button>
-                                <button class="carousel-btn carousel-next" onclick="moveCarousel('carousel-3', 1)"><i
-                                        data-lucide="chevron-right" class="w-5 h-5"></i></button>
-                                <button class="view-btn" onclick="openFullscreen('carousel-3')" title="View Fullscreen">
-                                    <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> <span data-en="View"
-                                        data-mm="ကြည့်ရန်">View</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <section
-            class="py-24 md:py-36 px-6 md:px-12 relative overflow-hidden border-t border-[rgba(210,252,42,0.05)] z-10">
-            <div class="absolute inset-0 scroll-bg bg-pattern-wave opacity-30 pointer-events-none" data-speed="0.3">
-            </div>
-
-            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-24 items-center relative z-10">
-                <div class="relative reveal-element reveal-scale" style="transition-delay: 0.1s;">
-                    <div class="glass-card p-3 rounded-[2rem]">
-                        <div class="w-full aspect-[4/3] rounded-[1.5rem] overflow-hidden relative group bg-[#111]">
-                            <div class="carousel-container" id="carousel-4" data-index="0">
-                                <div class="carousel-track">
-                                    <div class="carousel-slide">
-                                        <img src="../project3/sensori-13.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project3/sensori-13.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project3/sensori-12.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project3/sensori-12.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project3/sensori-1.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project3/sensori-1.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project3/sensori-2.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project3/sensori-2.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project3/sensori-3.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project3/sensori-3.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project3/sensori-4.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project3/sensori-4.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project3/sensori-5.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project3/sensori-5.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project3/sensori-6.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project3/sensori-6.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project3/sensori-7.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project3/sensori-7.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project3/sensori-8.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project3/sensori-8.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project3/sensori-9.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project3/sensori-9.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project3/sensori-10.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project3/sensori-10.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project3/sensori-11.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project3/sensori-11.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                </div>
-                                <button class="carousel-btn carousel-prev" onclick="moveCarousel('carousel-4', -1)"><i
-                                        data-lucide="chevron-left" class="w-5 h-5"></i></button>
-                                <button class="carousel-btn carousel-next" onclick="moveCarousel('carousel-4', 1)"><i
-                                        data-lucide="chevron-right" class="w-5 h-5"></i></button>
-                                <button class="view-btn" onclick="openFullscreen('carousel-4')" title="View Fullscreen">
-                                    <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> <span data-en="View"
-                                        data-mm="ကြည့်ရန်">View</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="space-y-10">
-                    <div class="space-y-6">
-                        <div class="flex items-center gap-4 reveal-element reveal-right">
-                            <span class="w-8 h-[2px] bg-[#d2fc2a]"></span>
-                            <span class="text-[10px] font-mono text-[#d2fc2a] tracking-[0.2em] uppercase font-bold"
-                                data-en="04 • Biometrics" data-mm="၀၄ • ဇီဝဆိုင်ရာ အချက်အလက်နည်းပညာ">04 •
-                                Biometrics</span>
-                        </div>
-                        <h2
-                            class="text-4xl sm:text-5xl md:text-[4.5rem] font-black tracking-tighter leading-[0.9] reveal-element reveal-right uppercase">
-                            <span class="block text-white">Sensori</span>
-                            <span
-                                class="block text-[#d2fc2a] font-serif-display italic tracking-normal text-3xl md:text-5xl mt-2"
-                                data-en="Emotion Detection & Alert System"
-                                data-mm="စိတ်ခံစားမှု ဖမ်းယူခြင်း နှင့် သတိပေးစနစ်">Emotion Detection & Alert
-                                System</span>
-                        </h2>
-                        <p class="text-[#888d81] leading-relaxed text-sm md:text-base font-mono mt-6 reveal-element reveal-up"
-                            style="transition-delay: 0.1s;"
-                            data-en="> Sensori is a project very close to my heart, aimed at improving daily life and mental well-being. I built this real-time system to detect key emotional states—like distress, anger, or sadness. It's not just about detection; it's about action. I designed it to automatically alert trusted contacts (like family) when serious emotions are detected, acting as a bridge between digital tracking and human care."
-                            data-mm="> Sensori ဟာ ကျွန်တော့်အတွက် အလွန်အရေးပါတဲ့ စီမံကိန်းတစ်ခုဖြစ်ပြီး နေ့စဉ်ဘဝနဲ့ စိတ်ကျန်းမာရေးကို မြှင့်တင်ပေးဖို့ ရည်ရွယ်ပါတယ်။ စိတ်ဆင်းရဲတာ၊ ဒေါသထွက်တာ၊ ဝမ်းနည်းတာလိုမျိုး အဓိက စိတ်ခံစားမှုတွေကို ထောက်လှမ်းနိုင်ဖို့ ဒီအချိန်နဲ့တပြေးညီစနစ်ကို ကျွန်တော် တည်ဆောက်ခဲ့တာပါ။ ဒါက ထောက်လှမ်းရုံသက်သက် မဟုတ်ဘဲ လက်တွေ့အကောင်အထည်ဖော်ဖို့ပါ။ ပြင်းထန်တဲ့ စိတ်ခံစားမှုတွေကို တွေ့ရှိတဲ့အခါ ယုံကြည်ရတဲ့ အဆက်အသွယ်တွေ (မိသားစုလိုမျိုး) ဆီကို အလိုအလျောက် သတိပေးချက်ပို့ပေးဖို့ ကျွန်တော် ဒီဇိုင်းဆွဲထားတာမို့ ဒစ်ဂျစ်တယ်စနစ်နဲ့ လူသားချင်း ဂရုစိုက်မှုကြားက တံတားတစ်စင်းသဖွယ် ဖြစ်စေပါတယ်။">
-                            > Sensori is a project very close to my heart, aimed at improving daily life and mental
-                            well-being. I built this real-time system to detect key emotional states—like distress,
-                            anger, or sadness. It's not just about detection; it's about action. I designed it to
-                            automatically alert trusted contacts (like family) when serious emotions are detected,
-                            acting as a bridge between digital tracking and human care.
-                        </p>
-                    </div>
-
-                    <div class="space-y-4 border-t border-[rgba(210,252,42,0.1)] pt-10 reveal-element reveal-up"
-                        style="transition-delay: 0.2s;">
-                        <h4 class="text-white font-black text-sm uppercase tracking-widest" data-en="Capabilities"
-                            data-mm="စွမ်းဆောင်ရည်များ">Capabilities</h4>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
-                            <div class="glass-card p-4 rounded-xl border border-[rgba(210,252,42,0.1)]">
-                                <p class="text-[#d2fc2a] font-bold text-xs mb-2 tracking-widest uppercase"
-                                    data-en="Emotion Classification" data-mm="စိတ်ခံစားမှု ခွဲခြားခြင်း">Emotion
-                                    Classification</p>
-                                <p class="text-[#888d81] font-mono text-[11px]"
-                                    data-en="Happy, Sad, Angry, Tired, Surprise"
-                                    data-mm="ပျော်ရွှင်၊ ဝမ်းနည်း၊ ဒေါသထွက်၊ ပင်ပန်း၊ အံ့အားသင့်">Happy, Sad, Angry,
-                                    Tired, Surprise</p>
-                            </div>
-                            <div class="glass-card p-4 rounded-xl border border-[rgba(210,252,42,0.1)]">
-                                <p class="text-[#d2fc2a] font-bold text-xs mb-2 tracking-widest uppercase"
-                                    data-en="Safety Protocol" data-mm="လုံခြုံရေး လုပ်ထုံးလုပ်နည်း">Safety Protocol</p>
-                                <p class="text-[#888d81] font-mono text-[11px]"
-                                    data-en="Auto-SMS to family on 'Distress' detection"
-                                    data-mm="စိတ်ဖိစီးမှုတွေ့ရှိပါက မိသားစုထံ အလိုအလျောက် SMS ပို့ခြင်း">Auto-SMS to
-                                    family on 'Distress' detection</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="flex flex-wrap gap-2 pt-2 reveal-element reveal-up" style="transition-delay: 0.3s;">
-                        <span class="project-tag">OpenCV</span>
-                        <span class="project-tag">TensorFlow</span>
-                        <span class="project-tag" data-en="Real-time API" data-mm="အချိန်နှင့်တစ်ပြေးညီ API">Real-time API</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <section
-            class="py-24 md:py-36 px-6 md:px-12 relative overflow-hidden border-t border-[rgba(210,252,42,0.05)] z-10">
-            <div class="absolute inset-0 scroll-bg bg-pattern-grid opacity-30 pointer-events-none" data-speed="-0.35">
-            </div>
-
-            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-24 items-center relative z-10">
-                <div class="space-y-10 order-2 lg:order-1">
-                    <div class="space-y-6">
-                        <div class="flex items-center gap-4 reveal-element reveal-left">
-                            <span class="w-8 h-[2px] bg-[#d2fc2a]"></span>
-                            <span class="text-[10px] font-mono text-[#d2fc2a] tracking-[0.2em] uppercase font-bold"
-                                data-en="05 • Personalization" data-mm="၀၅ • တစ်သီးပုဂ္ဂလ ဝန်ဆောင်မှု">05 •
-                                Personalization</span>
-                        </div>
-                        <h2
-                            class="text-4xl sm:text-5xl md:text-[4.5rem] font-black tracking-tighter leading-[0.9] reveal-element reveal-left uppercase">
-                            <span class="block text-white">Sori</span>
-                            <span
-                                class="block text-[#d2fc2a] font-serif-display italic tracking-normal text-3xl md:text-5xl mt-2"
-                                data-en="Music Recommendation" data-mm="တေးဂီတ အကြံပြုစနစ်">Music Recommendation</span>
-                        </h2>
-                        <p class="text-[#888d81] leading-relaxed text-sm md:text-base font-mono mt-6 reveal-element reveal-up"
-                            style="transition-delay: 0.1s;"
-                            data-en="> Sori is my exploration into personalized AI. I wanted to create a system that truly 'sees' you. By accessing your webcam (with permission, of course), Sori analyzes your facial expressions in real-time to detect if you're happy, sad, or focused. I programmed it to then curate a playlist that matches your exact mood instantly. It's a step towards future AI that anticipates needs rather than just reacting to commands."
-                            data-mm="> Sori ဆိုတာက ကိုယ်ပိုင် AI စနစ်တစ်ခုကို လေ့လာစမ်းသပ်ဖန်တီးထားတဲ့ Project တစ်ခုပါ။ Webcam ကို အသုံးပြုပြီး (အသုံးပြုသူရဲ့ ခွင့်ပြုချက်နဲ့) မျက်နှာအမူအရာတွေကို အချိန်နဲ့တပြေးညီ ခွဲခြမ်းစိတ်ဖြာကာ ပျော်ရွှင်မှု၊ ဝမ်းနည်းမှု၊ အာရုံစူးစိုက်မှု စတဲ့ စိတ်ခံစားချက်တွေကို ခန့်မှန်းပေးနိုင်ပါတယ်။ အဲဒီရလဒ်ပေါ်မူတည်ပြီး သင့်အခြေအနေနဲ့ ကိုက်ညီမယ့် သီချင်းတွေကို အလိုအလျောက် ရွေးချယ်ပေးနိုင်အောင် ဒီဇိုင်းဆွဲထားပါတယ်။ ဒါဟာ အသုံးပြုသူက အမိန့်ပေးမှ တုံ့ပြန်တဲ့ AI မျိုးမဟုတ်ဘဲ၊ အသုံးပြုသူရဲ့ လိုအပ်ချက်တွေကို ကြိုတင်နားလည်ပြီး တုံ့ပြန်နိုင်မယ့် အနာဂတ် AI အတွေ့အကြုံတွေဆီကို စမ်းသပ်လေ့လာထားတဲ့ ခြေလှမ်းတစ်ခုပါ။">
-                            > Sori is my exploration into personalized AI. I wanted to create a system that truly 'sees'
-                            you. By accessing your webcam (with permission, of course), Sori analyzes your facial
-                            expressions in real-time to detect if you're happy, sad, or focused. I programmed it to then
-                            curate a playlist that matches your exact mood instantly. It's a step towards future AI that
-                            anticipates needs rather than just reacting to commands.
-                        </p>
-                    </div>
-
-                    <div class="space-y-4 border-t border-[rgba(210,252,42,0.1)] pt-10 reveal-element reveal-up"
-                        style="transition-delay: 0.2s;">
-                        <h4 class="text-white font-black text-sm uppercase tracking-widest" data-en="Technical Workflow"
-                            data-mm="နည်းပညာလုပ်ငန်းစဉ်">Technical Workflow</h4>
-                        <div class="flex flex-col gap-3">
-                            <div class="flex items-center gap-4 text-[#888d81] font-mono text-sm">
-                                <div
-                                    class="w-6 h-6 rounded bg-[rgba(210,252,42,0.1)] border border-[#d2fc2a]/30 flex items-center justify-center text-[#d2fc2a] text-xs font-bold">
-                                    1</div>
-                                <span data-en="Webcam Access & Permission"
-                                    data-mm="ကင်မရာ အသုံးပြုခွင့် ရယူခြင်း">Webcam Access & Permission</span>
-                            </div>
-                            <div class="flex items-center gap-4 text-[#888d81] font-mono text-sm">
-                                <div
-                                    class="w-6 h-6 rounded bg-[rgba(210,252,42,0.1)] border border-[#d2fc2a]/30 flex items-center justify-center text-[#d2fc2a] text-xs font-bold">
-                                    2</div>
-                                <span data-en="Facial Feature Extraction & Analysis"
-                                    data-mm="မျက်နှာသွင်ပြင် လက္ခဏာများကို ဆန်းစစ်ခြင်း">Facial Feature Extraction &
-                                    Analysis</span>
-                            </div>
-                            <div class="flex items-center gap-4 text-[#888d81] font-mono text-sm">
-                                <div
-                                    class="w-6 h-6 rounded bg-[rgba(210,252,42,0.1)] border border-[#d2fc2a]/30 flex items-center justify-center text-[#d2fc2a] text-xs font-bold">
-                                    3</div>
-                                <span data-en="Dynamic Playlist Generation"
-                                    data-mm="စိတ်ခံစားချက်နှင့် ကိုက်ညီသော သီချင်းများ စီစဉ်ပေးခြင်း">Dynamic Playlist
-                                    Generation</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="flex flex-wrap gap-2 pt-2 reveal-element reveal-up" style="transition-delay: 0.3s;">
-                        <span class="project-tag">WebCam API</span>
-                        <span class="project-tag">FaceAPI.js</span>
-                        <span class="project-tag">React</span>
-                    </div>
-                </div>
-
-                <div class="relative reveal-element reveal-scale order-1 lg:order-2" style="transition-delay: 0.1s;">
-                    <div class="glass-card p-3 rounded-[2rem]">
-                        <div class="w-full aspect-[4/3] rounded-[1.5rem] overflow-hidden relative group bg-[#111]">
-                            <div class="carousel-container" id="carousel-5" data-index="0">
-                                <div class="carousel-track">
-                                    <div class="carousel-slide">
-                                        <img src="../project4/sori1.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project4/sori1.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project4/sori2.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project4/sori2.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project4/sori3.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project4/sori3.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project4/sori4.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project4/sori4.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project4/sori5.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project4/sori5.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project4/sori6.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project4/sori6.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project4/sori7.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project4/sori7.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project4/sori8.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project4/sori8.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project4/sori9.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project4/sori9.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../project4/sori10.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                        <img src="../project4/sori10.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Preview'">
-                                    </div>
-                                </div>
-                                <button class="carousel-btn carousel-prev" onclick="moveCarousel('carousel-5', -1)"><i
-                                        data-lucide="chevron-left" class="w-5 h-5"></i></button>
-                                <button class="carousel-btn carousel-next" onclick="moveCarousel('carousel-5', 1)"><i
-                                        data-lucide="chevron-right" class="w-5 h-5"></i></button>
-                                <button class="view-btn" onclick="openFullscreen('carousel-5')" title="View Fullscreen">
-                                    <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> <span data-en="View"
-                                        data-mm="ကြည့်ရန်">View</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <section id="myancode-platform"
-            class="py-32 md:py-48 px-6 md:px-12 relative overflow-hidden border-y border-[rgba(210,252,42,0.05)] bg-[rgba(0,0,0,0.2)] z-10">
-            <div class="absolute inset-0 scroll-bg bg-pattern-topo opacity-50 pointer-events-none" data-speed="-0.25">
-            </div>
-
-            <div class="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
-                <div class="flex flex-col gap-16 items-center">
-                    <div class="max-w-3xl text-center reveal-element reveal-up">
-                        <div
-                            class="inline-flex items-center gap-2 px-4 py-1.5 glass-card text-[10px] font-bold tracking-widest text-[#d2fc2a] uppercase rounded-full mb-8">
-                            <i data-lucide="star" class="w-3.5 h-3.5 fill-current"></i>
-                            <span data-en="Flagship Project • Platform" data-mm="အထင်ကရ ပရောဂျက် • ပလက်ဖောင်း">Flagship
-                                Project • Platform</span>
-                        </div>
-                        <h2
-                            class="text-5xl md:text-7xl font-black tracking-tighter leading-none mb-8 text-white uppercase">
-                            MyanCode <br>
-                            <span class="text-[#d2fc2a] font-serif-display italic tracking-normal"
-                                data-en="Digital Platform" data-mm="ဒစ်ဂျစ်တယ် ပလက်ဖောင်း">Digital Platform</span>
-                        </h2>
-                        <p class="text-[#888d81] font-mono text-sm md:text-lg leading-relaxed mt-6"
-                            data-en="MyanCode is a digital service platform I built to bring essential digital solutions for businesses together in one place. Businesses can purchase ready-to-use website templates or work with us to build fully custom websites tailored to their specific needs. Beyond website development, MyanCode also provides essential web services such as hosting, domain management, SEO, and website maintenance, making it easier for businesses to manage their digital presence from one place. As the Founder & CEO of MyanCode, I personally lead the vision, design, development, and overall direction of the platform. My goal with MyanCode is to make technology more accessible, practical, and valuable for businesses by providing reliable digital solutions that help them build and grow their online presence."
-                            data-mm="MyanCode က စီးပွားရေးလုပ်ငန်းတွေအတွက် လိုအပ်တဲ့ Digital Solution တွေကို တစ်နေရာတည်းကနေ ရရှိနိုင်အောင် ကျွန်တော် တည်ဆောက်ထားတဲ့ Digital Service Platform တစ်ခုပါ။ Website Template တွေကို အသင့်ဝယ်ယူအသုံးပြုနိုင်သလို၊ လုပ်ငန်းတစ်ခုချင်းစီရဲ့ လိုအပ်ချက်နဲ့ ကိုက်ညီအောင် Website တွေကိုလည်း စိတ်ကြိုက် ဖန်တီးပေးနိုင်ပါတယ်။ Website Development တစ်ခုတည်းနဲ့ မရပ်ဘဲ Hosting၊ Domain၊ SEO နဲ့ Website Maintenance လိုမျိုး လုပ်ငန်းတစ်ခုအတွက် လိုအပ်နိုင်တဲ့ Web Service တွေကိုပါ တစ်နေရာတည်းမှာ ရရှိနိုင်အောင် MyanCode ကို ဖန်တီးထားပါတယ်။ MyanCode ရဲ့ Founder & CEO အနေနဲ့ ကျွန်တော်ကိုယ်တိုင် ဒီ Platform ရဲ့ အိုင်ဒီယာ၊ ဒီဇိုင်း၊ Development နဲ့ လုပ်ငန်းပိုင်းဆိုင်ရာ တည်ဆောက်မှုတွေကို ဦးဆောင်လုပ်ကိုင်နေပါတယ်။ MyanCode ရဲ့ ရည်ရွယ်ချက်ကတော့ နည်းပညာကို ပိုမိုလွယ်ကူပြီး တန်ဖိုးရှိရှိ အသုံးချနိုင်အောင် စီးပွားရေးလုပ်ငန်းတွေအတွက် ယုံကြည်စိတ်ချရတဲ့ Digital Solution တွေ ဖန်တီးပေးဖို့ပါ။">
-                            MyanCode is a digital service platform I built to bring essential digital solutions for businesses together in one place. Businesses can purchase ready-to-use website templates or work with us to build fully custom websites tailored to their specific needs. 
-                            Beyond website development, MyanCode also provides essential web services such as hosting, domain management, SEO, and website maintenance, making it easier for businesses to manage their digital presence from one place. As the Founder & CEO of MyanCode, 
-                            I personally lead the vision, design, development, and overall direction of the platform. My goal with MyanCode is to make technology more accessible, practical, and valuable for businesses by providing reliable digital solutions that help them build and grow their online presence.
-                        </p>
-                    </div>
-
-                    <div class="w-full aspect-[21/9] bg-[#111] rounded-[2rem] overflow-hidden relative shadow-2xl reveal-element reveal-scale glass-card p-3"
-                        style="transition-delay: 0.2s;">
-                        <div class="w-full h-full rounded-[1.5rem] overflow-hidden relative">
-                            <div class="carousel-container" id="carousel-6" data-index="0">
-                                <div class="carousel-track">
-                                    <div class="carousel-slide">
-                                        <img src="../b-project/myancode-home.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/1200x600/111/d2fc2a?text=MyanCode+Platform'">
-                                        <img src="../b-project/myancode-home.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/1200x600/111/d2fc2a?text=MyanCode+Platform'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../b-project/myancode-login.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/1200x600/111/d2fc2a?text=Login'">
-                                        <img src="../b-project/myancode-login.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/1200x600/111/d2fc2a?text=Login'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../b-project/myancode-marketplace.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/1200x600/111/d2fc2a?text=Marketplace'">
-                                        <img src="../b-project/myancode-marketplace.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/1200x600/111/d2fc2a?text=Marketplace'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../b-project/myancode-service.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/1200x600/111/d2fc2a?text=Service'">
-                                        <img src="../b-project/myancode-service.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/1200x600/111/d2fc2a?text=Service'">
-                                    </div>
-                                    <div class="carousel-slide">
-                                        <img src="../b-project/myancode-social.png" loading="lazy" decoding="async"
-                                            class="slide-bg-blur"
-                                            onerror="this.src='https://placehold.co/1200x600/111/d2fc2a?text=Social'">
-                                        <img src="../b-project/myancode-social.png" loading="lazy" decoding="async"
-                                            class="slide-main-img"
-                                            onerror="this.src='https://placehold.co/1200x600/111/d2fc2a?text=Social'">
-                                    </div>
-                                </div>
-                                <button class="carousel-btn carousel-prev" onclick="moveCarousel('carousel-6', -1)"><i
-                                        data-lucide="chevron-left" class="w-6 h-6"></i></button>
-                                <button class="carousel-btn carousel-next" onclick="moveCarousel('carousel-6', 1)"><i
-                                        data-lucide="chevron-right" class="w-6 h-6"></i></button>
-                                <button class="view-btn" onclick="openFullscreen('carousel-6')" title="View Fullscreen">
-                                    <i data-lucide="maximize-2" class="w-4 h-4"></i> <span data-en="View Gallery"
-                                        data-mm="ပုံပြခန်း ကြည့်ရန်">View Gallery</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 pt-8 reveal-element reveal-up"
-                        style="transition-delay: 0.3s;">
-                        <div class="glass-card p-6 space-y-4 group">
-                            <div
-                                class="w-12 h-12 rounded-xl bg-[rgba(210,252,42,0.1)] border border-[rgba(210,252,42,0.2)] flex items-center justify-center text-[#d2fc2a] group-hover:scale-110 transition-transform duration-500 var(--ease-bounce)">
-                                <i data-lucide="store" class="w-6 h-6"></i>
-                            </div>
-                            <h4 class="text-white font-black uppercase text-sm tracking-widest"
-                                data-en="Template Marketplace" data-mm="Template စျေးကွက်">Template Marketplace</h4>
-                            <p class="text-[#888d81] font-mono text-xs leading-relaxed"
-                                data-en="Browse and purchase premium, ready-to-deploy website templates."
-                                data-mm="အသင့်အသုံးပြုနိုင်သော premium website template များကို ဝင်ရောက်ကြည့်ရှု ဝယ်ယူနိုင်ခြင်း။">
-                                Browse and purchase premium, ready-to-deploy website templates.</p>
-                        </div>
-                        <div class="glass-card p-6 space-y-4 group">
-                            <div
-                                class="w-12 h-12 rounded-xl bg-[rgba(210,252,42,0.1)] border border-[rgba(210,252,42,0.2)] flex items-center justify-center text-[#d2fc2a] group-hover:scale-110 transition-transform duration-500 var(--ease-bounce)">
-                                <i data-lucide="code-2" class="w-6 h-6"></i>
-                            </div>
-                            <h4 class="text-white font-black uppercase text-sm tracking-widest"
-                                data-en="Tailored Development" data-mm="စိတ်ကြိုက် ရေးဆွဲပေးခြင်း">Tailored Development
-                            </h4>
-                            <p class="text-[#888d81] font-mono text-xs leading-relaxed"
-                                data-en="Custom web application development perfectly aligned with your business needs."
-                                data-mm="သင့်စီးပွားရေးလုပ်ငန်း လိုအပ်ချက်များနှင့် ကိုက်ညီသော စိတ်ကြိုက် Web Application များ ရေးဆွဲပေးခြင်း။">
-                                Custom web application development perfectly aligned with your business needs.</p>
-                        </div>
-                        <div class="glass-card p-6 space-y-4 group">
-                            <div
-                                class="w-12 h-12 rounded-xl bg-[rgba(210,252,42,0.1)] border border-[rgba(210,252,42,0.2)] flex items-center justify-center text-[#d2fc2a] group-hover:scale-110 transition-transform duration-500 var(--ease-bounce)">
-                                <i data-lucide="server" class="w-6 h-6"></i>
-                            </div>
-                            <h4 class="text-white font-black uppercase text-sm tracking-widest" data-en="Web Services"
-                                data-mm="Web ဝန်ဆောင်မှုများ">Web Services</h4>
-                            <p class="text-[#888d81] font-mono text-xs leading-relaxed"
-                                data-en="Comprehensive solutions including hosting setup, domain management, and maintenance."
-                                data-mm="Hosting နေရာချထားခြင်း၊ Domain စီမံခန့်ခွဲခြင်းနှင့် ပြုပြင်ထိန်းသိမ်းခြင်း အပါအဝင် ပြည့်စုံသော ဝန်ဆောင်မှုများ။">
-                                Comprehensive solutions including hosting setup, domain management, and maintenance.</p>
-                        </div>
-                        <div class="glass-card p-6 space-y-4 group">
-                            <div
-                                class="w-12 h-12 rounded-xl bg-[rgba(210,252,42,0.1)] border border-[rgba(210,252,42,0.2)] flex items-center justify-center text-[#d2fc2a] group-hover:scale-110 transition-transform duration-500 var(--ease-bounce)">
-                                <i data-lucide="trending-up" class="w-6 h-6"></i>
-                            </div>
-                            <h4 class="text-white font-black uppercase text-sm tracking-widest"
-                                data-en="SEO Optimization" data-mm="SEO ဝန်ဆောင်မှု">SEO Optimization</h4>
-                            <p class="text-[#888d81] font-mono text-xs leading-relaxed"
-                                data-en="Advanced search engine optimization to maximize your digital visibility and reach."
-                                data-mm="သင့်လုပ်ငန်း၏ ဒစ်ဂျစ်တယ်ကွန်ရက် ပျံ့နှံ့မှုကို အမြင့်ဆုံးဖြစ်စေရန် အဆင့်မြင့် SEO ဝန်ဆောင်မှု။">
-                                Advanced search engine optimization to maximize your digital visibility and reach.</p>
-                        </div>
-                    </div>
-
-                    <div class="flex flex-wrap justify-center gap-3 pt-4 reveal-element reveal-up"
-                        style="transition-delay: 0.4s;">
-                        <span class="project-tag px-6 py-2 text-[10px]" data-en="E-Commerce" data-mm="အွန်လိုင်းကုန်သွယ်ရေး">E-Commerce</span>
-                        <span class="project-tag px-6 py-2 text-[10px]" data-en="Service Platform" data-mm="ဝန်ဆောင်မှုပလက်ဖောင်း">Service Platform</span>
-                        <span class="project-tag px-6 py-2 text-[10px]" data-en="Web Architecture" data-mm="ဝဘ်စနစ်ဗိသုကာ">Web Architecture</span>
-                        <span class="project-tag px-6 py-2 text-[10px]" data-en="SEO & Hosting" data-mm="SEO နှင့် Hosting">SEO & Hosting</span>
-                    </div>
-                </div>
-            </div>
-        </section>
+            </section>
+        </div>
 
 
         <footer id="contact-form" class="cv-auto relative pt-32 pb-16 px-6 md:px-12 z-10">
@@ -5189,25 +4943,31 @@ Happy coding!
 
         document.body.classList.add('is-booting');
 
-        window.addEventListener('load', () => {
+        function finishBootSequence() {
             const loadingText = document.getElementById('loading-text');
-
+            const bootLang = localStorage.getItem('hzp_lang') || 'en';
             let loadState = 0;
-            const loadingStates = currentLang === 'mm'
-                ? ["စနစ်အစိတ်အပိုင်းများ စတင်နေပါသည်...", "ဖွဲ့စည်းပုံများကို စစ်ဆေးနေပါသည်...", "စတိုင်များ ထည့်သွင်းနေပါသည်...", "အသင့်ဖြစ်ပါပြီ။"]
-                : ["Booting Subsystems...", "Parsing Geometries...", "Injecting Styles...", "Ready."];
+            const loadingStates = bootLang === 'mm'
+                ? ["စနစ်စတင်နေပါသည်...", "အသင့်ဖြစ်ပါပြီ။"]
+                : ["Booting Subsystems...", "Ready."];
 
             const loaderInterval = setInterval(() => {
                 loadState++;
-                if (loadState < loadingStates.length) {
+                if (loadingText && loadState < loadingStates.length) {
                     loadingText.innerText = loadingStates[loadState];
                 } else {
                     clearInterval(loaderInterval);
                     document.body.classList.remove('is-booting');
                     document.body.classList.add('system-ready');
                 }
-            }, 200);
-        });
+            }, 90);
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', finishBootSequence, { once: true });
+        } else {
+            finishBootSequence();
+        }
 
         const baseTitles = {
             en: "Htet Zaw Paing - Software Engineer & Web Developer",
@@ -5236,10 +4996,9 @@ Happy coding!
         lucide.createIcons();
 
         let currentLang = localStorage.getItem('hzp_lang') || 'en';
-        const translatables = document.querySelectorAll('[data-en]');
 
         function updateLang(lang) {
-            translatables.forEach(el => {
+            document.querySelectorAll('[data-en]').forEach(el => {
                 const text = el.getAttribute(`data-${lang}`);
                 if (!text) return;
                 const textNode = Array.from(el.childNodes).find(node =>
@@ -5263,11 +5022,11 @@ Happy coding!
             if (mobText) mobText.innerText = lang === 'en' ? 'ENGLISH' : 'မြန်မာ';
 
             const heroHeading = document.querySelector('#home .hero-heading');
-            const heroCaption = document.querySelector('#home .hero-typewriter-caption');
             if (heroHeading) heroHeading.classList.toggle('hero-heading-mm', lang === 'mm');
-            if (heroCaption) heroCaption.classList.toggle('hero-typewriter-caption-mm', lang === 'mm');
         }
 
+        window.updateLang = updateLang;
+        window.getCurrentLang = () => currentLang;
         updateLang(currentLang);
 
         let languageFeedbackTimer;
@@ -5309,6 +5068,84 @@ Happy coding!
             localStorage.setItem('hzp_lang', currentLang);
             updateLang(currentLang);
             triggerLanguageFeedback();
+        };
+
+        function hydrateSlideImages(slide) {
+            if (!slide) return;
+            slide.querySelectorAll('img[data-src]').forEach(img => {
+                const realSrc = img.getAttribute('data-src');
+                if (realSrc) {
+                    img.src = realSrc;
+                    img.removeAttribute('data-src');
+                    bindImageLoading(img);
+                }
+            });
+        }
+
+        function moveCarousel(id, direction) {
+            const container = document.getElementById(id);
+            if (!container) return;
+            const track = container.querySelector('.carousel-track');
+            const slides = track.querySelectorAll('.carousel-slide');
+            if (!slides.length) return;
+            let currentIndex = parseInt(container.getAttribute('data-index') || '0');
+            let newIndex = currentIndex + direction;
+            if (newIndex < 0) newIndex = slides.length - 1;
+            if (newIndex >= slides.length) newIndex = 0;
+            hydrateSlideImages(slides[newIndex]);
+            hydrateSlideImages(slides[(newIndex + 1) % slides.length]);
+            track.style.transform = `translateX(-${newIndex * 100}%)`;
+            container.setAttribute('data-index', newIndex);
+        }
+
+        window.moveCarousel = moveCarousel;
+
+        let activeCarouselIntervals = [];
+        let lazySlideObserver = null;
+
+        window.initDynamicProjectsUI = function (rootEl) {
+            activeCarouselIntervals.forEach(clearInterval);
+            activeCarouselIntervals = [];
+            if (lazySlideObserver) lazySlideObserver.disconnect();
+
+            if (rootEl) {
+                rootEl.querySelectorAll('.reveal-element').forEach(el => {
+                    el.classList.add('is-hidden-down');
+                    scrollObserver.observe(el);
+                });
+
+                lazySlideObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (!entry.isIntersecting) return;
+                        const container = entry.target;
+                        const firstSlide = container.querySelector('.carousel-slide');
+                        hydrateSlideImages(firstSlide);
+                        observer.unobserve(container);
+                    });
+                }, { rootMargin: '260px 0px' });
+
+                rootEl.querySelectorAll('.carousel-container').forEach(container => {
+                    lazySlideObserver.observe(container);
+                    const id = container.id;
+                    const slideCount = container.querySelectorAll('.carousel-slide').length;
+                    if (slideCount > 1) {
+                        let autoSlideInterval = setInterval(() => moveCarousel(id, 1), 15000);
+                        activeCarouselIntervals.push(autoSlideInterval);
+                        container.addEventListener('mouseenter', () => {
+                            clearInterval(autoSlideInterval);
+                            const nextIdx = (parseInt(container.getAttribute('data-index') || '0') + 1) % slideCount;
+                            hydrateSlideImages(container.querySelectorAll('.carousel-slide')[nextIdx]);
+                        });
+                        container.addEventListener('mouseleave', () => {
+                            autoSlideInterval = setInterval(() => moveCarousel(id, 1), 15000);
+                            activeCarouselIntervals.push(autoSlideInterval);
+                        });
+                    }
+                });
+            }
+
+            lucide.createIcons();
+            updateLang(currentLang);
         };
 
         document.getElementById('lang-toggle')?.addEventListener('click', toggleLang);
@@ -5467,57 +5304,6 @@ Happy coding!
             return Array.from(text);
         };
 
-        const phrases = {
-            en: [
-                "Secure Full-Stack Engineering for Modern Digital Systems.",
-                "Scalable Software Architecture Built for Reliability and Long-Term Growth.",
-                "Intelligent Web Solutions Designed Around Real-World Business Needs.",
-                "From Concept to Deployment, Every Solution Engineered with Precision."
-            ],
-            mm: [
-                "ခေတ်မီ ဒစ်ဂျစ်တယ်စနစ်များအတွက် လုံခြုံစိတ်ချရသော Full-Stack အင်ဂျင်နီယာဝန်ဆောင်မှု။",
-                "ရေရှည်တိုးတက်မှုနှင့် ယုံကြည်စိတ်ချရမှုအတွက် တည်ဆောက်ထားသော တိုးချဲ့နိုင်သည့် ဆော့ဖ်ဝဲဗိသုကာ။",
-                "လုပ်ငန်း၏ လက်တွေ့လိုအပ်ချက်များနှင့် ကိုက်ညီအောင် ဒီဇိုင်းထုတ်ထားသော ဉာဏ်ရည်မြင့် ဝဘ်ဖြေရှင်းချက်များ။",
-                "အယူအဆမှ အသုံးချအသုံးပြုနိုင်သည့်အဆင့်အထိ တိကျသေချာစွာ အင်ဂျင်နီယာပညာဖြင့် ဖန်တီးပေးသည်။"
-            ]
-        };
-        const TYPE_SPEED = 72;
-        const DELETE_SPEED = 44;
-        const PHRASE_HOLD = 2200;
-        const PHRASE_SWITCH = 450;
-        let phraseIndex = 0;
-        let charIndex = 0;
-        let isDeleting = false;
-
-        function loopTypewriter() {
-            const typewriterText = document.getElementById('typewriter-text');
-            if (!typewriterText) return;
-
-            const currentPhrases = phrases[currentLang] || phrases.en;
-            const currentPhrase = currentPhrases[phraseIndex];
-            const currentUnits = getGraphemes(currentPhrase);
-            charIndex = Math.min(charIndex, currentUnits.length);
-
-            if (isDeleting) {
-                charIndex = Math.max(0, charIndex - 1);
-            } else {
-                charIndex = Math.min(currentUnits.length, charIndex + 1);
-            }
-            typewriterText.innerText = currentUnits.slice(0, charIndex).join('');
-
-            let typingSpeed = isDeleting ? DELETE_SPEED : TYPE_SPEED;
-            if (!isDeleting && charIndex === currentUnits.length) {
-                typingSpeed = PHRASE_HOLD;
-                isDeleting = true;
-            } else if (isDeleting && charIndex === 0) {
-                isDeleting = false;
-                phraseIndex = (phraseIndex + 1) % currentPhrases.length;
-                typingSpeed = PHRASE_SWITCH;
-            }
-            setTimeout(loopTypewriter, typingSpeed);
-        }
-        setTimeout(loopTypewriter, 900);
-
         const heroPhrases = {
             en: ["REAL PRODUCTS", "USEFUL TOOLS", "SMART SYSTEMS", "BETTER SOLUTIONS"],
             mm: ["အသုံးဝင်တဲ့ ထုတ်ကုန်တွေ", "လက်တွေ့ဖြေရှင်းချက်တွေ", "ထက်မြက်တဲ့ စနစ်တွေ", "အသုံးဝင်တဲ့ ကိရိယာတွေ"]
@@ -5581,32 +5367,6 @@ Happy coding!
         const mobileThemeToggleBtn = document.getElementById('mobile-theme-toggle-btn');
         const mobileThemeDropdown = document.getElementById('mobile-theme-dropdown');
         const mobileThemeChevron = document.getElementById('mobile-theme-chevron');
-        
-        function moveCarousel(id, direction) {
-            const container = document.getElementById(id);
-            if (!container) return;
-            const track = container.querySelector('.carousel-track');
-            const slides = track.querySelectorAll('.carousel-slide');
-            if (!slides.length) return;
-            let currentIndex = parseInt(container.getAttribute('data-index') || '0');
-            let newIndex = currentIndex + direction;
-            if (newIndex < 0) newIndex = slides.length - 1;
-            if (newIndex >= slides.length) newIndex = 0;
-            track.style.transform = `translateX(-${newIndex * 100}%)`;
-            container.setAttribute('data-index', newIndex);
-        }
-
-        const carouselIds = ['carousel-1', 'carousel-2', 'carousel-3', 'carousel-4', 'carousel-5', 'carousel-6'];
-        carouselIds.forEach(id => {
-            const container = document.getElementById(id);
-            if (container) {
-                let autoSlideInterval = setInterval(() => moveCarousel(id, 1), 15000);
-                container.addEventListener('mouseenter', () => clearInterval(autoSlideInterval));
-                container.addEventListener('mouseleave', () => {
-                    autoSlideInterval = setInterval(() => moveCarousel(id, 1), 15000);
-                });
-            }
-        });
 
         let currentLightboxImages = [];
         let currentLightboxIndex = 0;
@@ -5663,8 +5423,10 @@ Happy coding!
 
         window.openFullscreen = function (carouselId) {
             const container = document.getElementById(carouselId);
+            if (!container) return;
             const images = container.querySelectorAll('.slide-main-img');
-            currentLightboxImages = Array.from(images).map(img => img.src);
+            currentLightboxImages = Array.from(images).map(img => img.getAttribute('data-src') || img.src).filter(Boolean);
+            if (!currentLightboxImages.length) return;
             let startIndex = parseInt(container.getAttribute('data-index') || '0');
             currentLightboxIndex = startIndex;
             resetZoom();
@@ -5897,6 +5659,435 @@ Happy coding!
             document.getElementById('cookie-consent-accept')?.addEventListener('click', acceptCookieConsent);
         }
     </script>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+        import {
+            getFirestore,
+            collection,
+            getDocs,
+            query,
+            orderBy
+        } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyCUYZP2oBcxza006dRbO4CJobJghmGCeDI",
+            authDomain: "htetzawpaing-c1b70.firebaseapp.com",
+            projectId: "htetzawpaing-c1b70",
+            storageBucket: "htetzawpaing-c1b70.firebasestorage.app",
+            messagingSenderId: "430537056588",
+            appId: "1:430537056588:web:5a35366b87356f6fe56fe9"
+        };
+
+        const projectsContainer = document.getElementById("projects-list");
+        const initialSkeletonHTML = projectsContainer ? projectsContainer.innerHTML : "";
+        const REQUEST_TIMEOUT_MS = 12000;
+        const SLOW_WARNING_MS = 4500;
+        const FALLBACK_IMG = "https://placehold.co/800x600/111/d2fc2a?text=Preview";
+        const BLANK_PIXEL = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+
+        function escapeHtml(str) {
+            return String(str || "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;");
+        }
+
+        function renderStateCard({ code, icon, titleEn, titleMm, descEn, descMm, showRetry = true }) {
+            projectsContainer.setAttribute("aria-busy", "false");
+            projectsContainer.innerHTML = `
+                <section class="py-24 md:py-36 px-6 md:px-12 relative overflow-hidden border-t border-[rgba(210,252,42,0.05)] z-10">
+                    <div class="max-w-2xl mx-auto glass-card p-8 md:p-12 text-center space-y-6">
+                        <div class="w-14 h-14 mx-auto rounded-2xl bg-[rgba(210,252,42,0.1)] border border-[rgba(210,252,42,0.25)] flex items-center justify-center text-[#d2fc2a]">
+                            <i data-lucide="${icon}" class="w-7 h-7"></i>
+                        </div>
+                        <div class="space-y-3">
+                            <p class="font-mono text-[10px] uppercase tracking-[0.25em] text-[#d2fc2a] font-bold">${escapeHtml(code)}</p>
+                            <h2 class="text-2xl md:text-4xl font-black uppercase tracking-tight text-white" data-en="${escapeHtml(titleEn)}" data-mm="${escapeHtml(titleMm)}">${escapeHtml(titleEn)}</h2>
+                            <p class="text-[#888d81] font-mono text-xs md:text-sm leading-relaxed max-w-lg mx-auto" data-en="${escapeHtml(descEn)}" data-mm="${escapeHtml(descMm)}">${escapeHtml(descEn)}</p>
+                        </div>
+                        ${showRetry ? `
+                        <div class="pt-2 flex justify-center">
+                            <button type="button" id="retry-projects-btn" class="btn-solid-lime px-7 py-3 text-[11px] tracking-widest flex items-center gap-2">
+                                <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+                                <span data-en="Retry Connection" data-mm="ပြန်လည်ချိတ်ဆက်မည်">Retry Connection</span>
+                            </button>
+                        </div>` : ""}
+                    </div>
+                </section>
+            `;
+            window.initDynamicProjectsUI?.(projectsContainer);
+            document.getElementById("retry-projects-btn")?.addEventListener("click", () => {
+                projectsContainer.innerHTML = initialSkeletonHTML;
+                projectsContainer.setAttribute("aria-busy", "true");
+                loadDynamicProjects();
+            });
+        }
+
+        function buildCarouselHTML(carouselId, images, isFlagship = false, eagerFirst = false) {
+            const safeImages = Array.isArray(images) && images.length ? images : [FALLBACK_IMG];
+            const slidesHTML = safeImages.map((url, slideIdx) => {
+                const safeUrl = escapeHtml(url);
+                const loadNow = eagerFirst && slideIdx === 0;
+                const imgAttrs = loadNow
+                    ? `src="${safeUrl}" decoding="async"`
+                    : `src="${BLANK_PIXEL}" data-src="${safeUrl}" loading="lazy" decoding="async"`;
+                return `
+                    <div class="carousel-slide">
+                        <img ${imgAttrs}
+                            class="slide-bg-blur image-loading"
+                            onerror="this.src='${FALLBACK_IMG}'">
+                        <img ${imgAttrs}
+                            class="slide-main-img image-loading"
+                            onerror="this.src='${FALLBACK_IMG}'">
+                    </div>
+                `;
+            }).join("");
+
+            const navButtons = safeImages.length > 1 ? `
+                <button class="carousel-btn carousel-prev" onclick="moveCarousel('${carouselId}', -1)" aria-label="Previous slide"><i
+                        data-lucide="chevron-left" class="${isFlagship ? 'w-5 h-5' : 'w-4 h-4'}"></i></button>
+                <button class="carousel-btn carousel-next" onclick="moveCarousel('${carouselId}', 1)" aria-label="Next slide"><i
+                        data-lucide="chevron-right" class="${isFlagship ? 'w-5 h-5' : 'w-4 h-4'}"></i></button>
+            ` : "";
+
+            return `
+                <div class="carousel-container" id="${carouselId}" data-index="0">
+                    <div class="carousel-track">${slidesHTML}</div>
+                    ${navButtons}
+                    <button class="view-btn" onclick="openFullscreen('${carouselId}')" title="View Fullscreen">
+                        <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                        <span data-en="${isFlagship ? 'Full Gallery' : 'Fullscreen'}" data-mm="${isFlagship ? 'ပုံပြခန်း ကြည့်ရန်' : 'အပြည့်ကြည့်ရန်'}">${isFlagship ? 'Full Gallery' : 'Fullscreen'}</span>
+                    </button>
+                </div>
+            `;
+        }
+
+        function toMyanmarDigits(num) {
+            const map = ["၀", "၁", "၂", "၃", "၄", "၅", "၆", "၇", "၈", "၉"];
+            return String(num).replace(/\d/g, d => map[Number(d)]);
+        }
+
+        function updateHeroStats(projects) {
+            const totalProjects = projects.length;
+            const uniqueTags = new Set(
+                projects.flatMap(p => Array.isArray(p.tags) ? p.tags.map(t => String(t).trim().toLowerCase()).filter(Boolean) : [])
+            ).size;
+            const flagshipCount = projects.filter(p => p.layout === "flagship").length;
+            const totalMedia = projects.reduce((sum, p) => sum + (Array.isArray(p.images) ? p.images.length : 0), 0);
+
+            const setStat = (id, enText, mmText) => {
+                const el = document.getElementById(id);
+                if (!el) return;
+                el.setAttribute("data-en", enText);
+                el.setAttribute("data-mm", mmText);
+                el.textContent = window.getCurrentLang?.() === "mm" ? mmText : enText;
+            };
+
+            setStat(
+                "hero-stat-projects",
+                `${totalProjects} ${totalProjects === 1 ? "PROJECT" : "PROJECTS"}`,
+                `ပရောဂျက် ${toMyanmarDigits(totalProjects)} ခု`
+            );
+            setStat(
+                "hero-stat-tech",
+                `${uniqueTags} ${uniqueTags === 1 ? "TECHNOLOGY" : "TECHNOLOGIES"}`,
+                `နည်းပညာ ${toMyanmarDigits(uniqueTags)} မျိုး`
+            );
+            setStat(
+                "hero-stat-flagship",
+                flagshipCount > 0 ? `${flagshipCount} FLAGSHIP` : `${totalProjects} LIVE`,
+                flagshipCount > 0 ? `အထင်ကရ ${toMyanmarDigits(flagshipCount)} ခု` : `တိုက်ရိုက် ${toMyanmarDigits(totalProjects)} ခု`
+            );
+            setStat(
+                "hero-stat-media",
+                `${totalMedia} ${totalMedia === 1 ? "PREVIEW" : "PREVIEWS"}`,
+                `ပုံ ${toMyanmarDigits(totalMedia)} ပုံ`
+            );
+        }
+
+        function buildFeatureColumnsHTML(features) {
+            const MAX_COLS = 4;
+            const ITEMS_PER_COL = features.length > MAX_COLS * 10
+                ? Math.ceil(features.length / MAX_COLS)
+                : 10;
+            const columns = [];
+            for (let i = 0; i < features.length; i += ITEMS_PER_COL) {
+                columns.push(features.slice(i, i + ITEMS_PER_COL));
+            }
+            const colCount = Math.min(MAX_COLS, Math.max(1, columns.length));
+            return `
+                <div class="ps-features-columns cols-${colCount}">
+                    ${columns.map(col => `
+                        <ul class="ps-features-list">
+                            ${col.map(f => `
+                                <li class="ps-feature-item" data-en="${escapeHtml(f.en || '')}" data-mm="${escapeHtml(f.mm || f.en || '')}">${escapeHtml(f.en || '')}</li>
+                            `).join("")}
+                        </ul>
+                    `).join("")}
+                </div>
+            `;
+        }
+
+        function renderStandardProject(p, idx) {
+            const carouselId = `carousel-dyn-${idx + 1}`;
+            const isEven = idx % 2 === 0;
+            const orderNum = String(idx + 1).padStart(2, "0");
+            const rawBadgeEn = (p.badgeEn || "Project").replace(/^\d+\s*[•·-]\s*/, "");
+            const rawBadgeMm = (p.badgeMm || rawBadgeEn).replace(/^[၀-၉0-9]+\s*[•·-]\s*/, "");
+            const titleMain = p.titleMain || "Untitled Project";
+            const titleSubEn = p.titleSubEn || "";
+            const titleSubMm = p.titleSubMm || titleSubEn;
+            const descEn = (p.descEn || "").replace(/^>\s*/, "");
+            const descMm = (p.descMm || descEn).replace(/^>\s*/, "");
+            const featuresTitleEn = p.featuresTitleEn || "Key Features";
+            const featuresTitleMm = p.featuresTitleMm || featuresTitleEn;
+            const features = Array.isArray(p.features) ? p.features : [];
+            const tags = Array.isArray(p.tags) ? p.tags : [];
+
+            const detailsCol = `
+                <div class="ps-col-details">
+                    <div class="space-y-2.5 reveal-element ${isEven ? 'reveal-left' : 'reveal-right'}">
+                        <div class="ps-meta-row">
+                            <span class="ps-index-num">${escapeHtml(orderNum)}</span>
+                            <span class="ps-meta-sep" aria-hidden="true"></span>
+                            <span class="ps-badge-text" data-en="${escapeHtml(rawBadgeEn)}" data-mm="${escapeHtml(rawBadgeMm)}">${escapeHtml(rawBadgeEn)}</span>
+                        </div>
+                        <div>
+                            <h2 class="ps-title">${escapeHtml(titleMain)}</h2>
+                            ${titleSubEn ? `<p class="ps-subtitle" data-en="${escapeHtml(titleSubEn)}" data-mm="${escapeHtml(titleSubMm)}">${escapeHtml(titleSubEn)}</p>` : ""}
+                        </div>
+                    </div>
+
+                    <p class="ps-desc reveal-element reveal-up" style="transition-delay: 0.06s;"
+                        data-en="${escapeHtml(descEn)}" data-mm="${escapeHtml(descMm)}">${escapeHtml(descEn)}</p>
+
+                    ${features.length ? `
+                    <div class="ps-features-wrap reveal-element reveal-up" style="transition-delay: 0.12s;">
+                        <h4 class="ps-features-heading" data-en="${escapeHtml(featuresTitleEn)}" data-mm="${escapeHtml(featuresTitleMm)}">${escapeHtml(featuresTitleEn)}</h4>
+                        ${buildFeatureColumnsHTML(features)}
+                    </div>` : ""}
+
+                    ${tags.length ? `
+                    <div class="ps-tags-row reveal-element reveal-up" style="transition-delay: 0.18s;">
+                        ${tags.map(t => `<span class="ps-tag">${escapeHtml(t)}</span>`).join("")}
+                    </div>` : ""}
+                </div>
+            `;
+
+            const mediaCol = `
+                <div class="ps-col-media reveal-element reveal-scale" style="transition-delay: 0.08s;">
+                    <div class="ps-media-viewport ps-aspect-standard">
+                        ${buildCarouselHTML(carouselId, p.images, false, idx < 2)}
+                    </div>
+                </div>
+            `;
+
+            return `
+                <section class="project-section-cv ps-section">
+                    <div class="ps-shell">
+                        <article class="ps-grid-standard ${isEven ? '' : 'is-reversed'}">
+                            ${detailsCol}
+                            ${mediaCol}
+                        </article>
+                    </div>
+                </section>
+            `;
+        }
+
+        function renderFlagshipProject(p, idx) {
+            const carouselId = `carousel-dyn-${idx + 1}`;
+            const orderNum = String(idx + 1).padStart(2, "0");
+            const rawBadgeEn = (p.badgeEn || "Flagship Platform").replace(/^\d+\s*[•·-]\s*/, "");
+            const rawBadgeMm = (p.badgeMm || rawBadgeEn).replace(/^[၀-၉0-9]+\s*[•·-]\s*/, "");
+            const titleMain = p.titleMain || "Flagship";
+            const titleSubEn = p.titleSubEn || "";
+            const titleSubMm = p.titleSubMm || titleSubEn;
+            const descEn = (p.descEn || "").replace(/^>\s*/, "");
+            const descMm = (p.descMm || descEn).replace(/^>\s*/, "");
+            const featuresTitleEn = p.featuresTitleEn || "Key Features";
+            const featuresTitleMm = p.featuresTitleMm || featuresTitleEn;
+            const features = Array.isArray(p.features) ? p.features : [];
+            const tags = Array.isArray(p.tags) ? p.tags : [];
+
+            return `
+                <section class="project-section-cv ps-section">
+                    <div class="ps-shell">
+                        <article class="ps-flagship-wrap">
+                            <div class="ps-flagship-hero reveal-element reveal-scale">
+                                <div class="ps-flagship-hero-media">
+                                    ${buildCarouselHTML(carouselId, p.images, true, idx < 2)}
+                                </div>
+                                <div class="ps-flagship-hero-scrim" aria-hidden="true"></div>
+                                <div class="ps-flagship-hero-content">
+                                    <div class="ps-flagship-hero-grid">
+                                        <div class="space-y-3">
+                                            <div class="ps-flagship-label">
+                                                <span class="ps-flagship-dot" aria-hidden="true"></span>
+                                                <span>${escapeHtml(orderNum)}</span>
+                                                <span class="ps-meta-sep" aria-hidden="true"></span>
+                                                <span data-en="${escapeHtml(rawBadgeEn)}" data-mm="${escapeHtml(rawBadgeMm)}">${escapeHtml(rawBadgeEn)}</span>
+                                            </div>
+                                            <div>
+                                                <h2 class="ps-flagship-title">${escapeHtml(titleMain)}</h2>
+                                                ${titleSubEn ? `<p class="ps-subtitle" data-en="${escapeHtml(titleSubEn)}" data-mm="${escapeHtml(titleSubMm)}">${escapeHtml(titleSubEn)}</p>` : ""}
+                                            </div>
+                                        </div>
+
+                                        <div class="space-y-4">
+                                            ${descEn ? `<p class="ps-desc" data-en="${escapeHtml(descEn)}" data-mm="${escapeHtml(descMm)}">${escapeHtml(descEn)}</p>` : ""}
+                                            ${tags.length ? `
+                                            <div class="ps-tags-row">
+                                                ${tags.map(t => `<span class="ps-tag">${escapeHtml(t)}</span>`).join("")}
+                                            </div>` : ""}
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            ${features.length ? `
+                            <div class="ps-features-wrap reveal-element reveal-up" style="transition-delay: 0.1s;">
+                                <h4 class="ps-features-heading" data-en="${escapeHtml(featuresTitleEn)}" data-mm="${escapeHtml(featuresTitleMm)}">${escapeHtml(featuresTitleEn)}</h4>
+                                ${buildFeatureColumnsHTML(features)}
+                            </div>` : ""}
+                        </article>
+                    </div>
+                </section>
+            `;
+        }
+
+        let dbInstance = null;
+
+        async function loadDynamicProjects() {
+            if (!projectsContainer) return;
+
+            if (Object.values(firebaseConfig).some(v => String(v).includes("PASTE_YOUR_"))) {
+                renderStateCard({
+                    code: "CONFIG_REQUIRED",
+                    icon: "settings",
+                    titleEn: "Database Not Connected Yet",
+                    titleMm: "ဒေတာဘေ့စ် ချိတ်ဆက်ထားခြင်းမရှိသေးပါ",
+                    descEn: "Paste your Firebase configuration object into projects/index.html to load your live projects.",
+                    descMm: "သင့်ပရောဂျက်များကို ပြသရန် projects/index.html ထဲတွင် Firebase config ထည့်သွင်းပေးပါ။",
+                    showRetry: false
+                });
+                return;
+            }
+
+            if (!navigator.onLine) {
+                renderStateCard({
+                    code: "ERR_OFFLINE",
+                    icon: "wifi-off",
+                    titleEn: "No Internet Connection",
+                    titleMm: "အင်တာနက် ချိတ်ဆက်မှု မရှိပါ",
+                    descEn: "You appear to be offline. Please check your network connection and try again.",
+                    descMm: "သင့်အင်တာနက် ချိတ်ဆက်မှု ပြတ်တောက်နေပုံရပါသည်။ ကွန်ရက်ကို စစ်ဆေးပြီး ပြန်လည်ကြိုးစားပါ။"
+                });
+                return;
+            }
+
+            const slowTimer = setTimeout(() => {
+                const slowEl = document.getElementById("projects-slow-notice");
+                if (slowEl) slowEl.classList.remove("hidden");
+            }, SLOW_WARNING_MS);
+
+            try {
+                if (!dbInstance) {
+                    const app = initializeApp(firebaseConfig);
+                    dbInstance = getFirestore(app);
+                }
+
+                const fetchPromise = getDocs(query(collection(dbInstance, "projects"), orderBy("order", "asc")));
+                const timeoutPromise = new Promise((_, reject) =>
+                    setTimeout(() => reject(Object.assign(new Error("Request timed out"), { code: "timeout" })), REQUEST_TIMEOUT_MS)
+                );
+
+                const snapshot = await Promise.race([fetchPromise, timeoutPromise]);
+                clearTimeout(slowTimer);
+
+                if (snapshot.empty) {
+                    updateHeroStats([]);
+                    renderStateCard({
+                        code: "404 • NO_PROJECTS",
+                        icon: "folder-open",
+                        titleEn: "No Projects Found",
+                        titleMm: "ပရောဂျက်များ မတွေ့ရှိပါ",
+                        descEn: "No projects have been published to the showcase yet. Check back soon or publish one from the Admin Studio.",
+                        descMm: "လက်ရှိတွင် ပြသထားသော ပရောဂျက်များ မရှိသေးပါ။ မကြာမီ ပြန်လည်ဝင်ရောက်ကြည့်ရှုပါ။"
+                    });
+                    return;
+                }
+
+                const projects = snapshot.docs.map(d => ({ id: d.id, ...d.data() }));
+                updateHeroStats(projects);
+                projectsContainer.innerHTML = projects.map((p, idx) =>
+                    p.layout === "flagship" ? renderFlagshipProject(p, idx) : renderStandardProject(p, idx)
+                ).join("");
+                projectsContainer.setAttribute("aria-busy", "false");
+
+                window.initDynamicProjectsUI?.(projectsContainer);
+                projectsContainer.querySelectorAll('img[src]:not([data-src])').forEach(img => {
+                    if (img.complete) {
+                        img.classList.remove('image-loading');
+                        img.classList.add('image-loaded');
+                    } else {
+                        img.addEventListener('load', () => {
+                            img.classList.remove('image-loading');
+                            img.classList.add('image-loaded');
+                        }, { once: true });
+                        img.addEventListener('error', () => {
+                            img.classList.remove('image-loading');
+                            img.classList.add('image-loaded');
+                        }, { once: true });
+                    }
+                });
+            } catch (err) {
+                clearTimeout(slowTimer);
+                const code = err?.code || "unknown";
+
+                if (code === "timeout") {
+                    renderStateCard({
+                        code: "408 • REQUEST_TIMEOUT",
+                        icon: "clock",
+                        titleEn: "Connection Timed Out",
+                        titleMm: "ချိတ်ဆက်မှု အချိန်ကျော်လွန်သွားပါသည်",
+                        descEn: "The server took too long to respond. Your connection may be slow—please try again.",
+                        descMm: "ဆာဗာမှ တုံ့ပြန်ချိန် အလွန်ကြာမြင့်နေပါသည်။ အင်တာနက်လိုင်း နှေးနေနိုင်သဖြင့် ပြန်လည်ကြိုးစားပါ။"
+                    });
+                } else if (code === "not-found") {
+                    renderStateCard({
+                        code: "404 • NOT_FOUND",
+                        icon: "search-x",
+                        titleEn: "Resource Not Found (404)",
+                        titleMm: "ဒေတာ ရှာမတွေ့ပါ (404)",
+                        descEn: "The requested projects database collection could not be found.",
+                        descMm: "တောင်းဆိုထားသော ပရောဂျက်ဒေတာဘေ့စ်ကို ရှာမတွေ့ပါ။"
+                    });
+                } else if (code === "permission-denied") {
+                    renderStateCard({
+                        code: "403 • ACCESS_DENIED",
+                        icon: "shield-alert",
+                        titleEn: "Database Access Restricted",
+                        titleMm: "ဒေတာဘေ့စ် ဝင်ရောက်ခွင့် ကန့်သတ်ထားသည်",
+                        descEn: "Firestore rules blocked read access. Ensure public read is enabled for the projects collection.",
+                        descMm: "Firestore လုံခြုံရေးစည်းမျဉ်းကြောင့် ဖတ်ရှုခွင့်မရပါ။ Public read ခွင့်ပြုထားကြောင်း စစ်ဆေးပါ။"
+                    });
+                } else {
+                    renderStateCard({
+                        code: "503 • NETWORK_ERROR",
+                        icon: "cloud-off",
+                        titleEn: "Unable to Load Projects",
+                        titleMm: "ပရောဂျက်များကို ဖွင့်၍မရပါ",
+                        descEn: "A network error occurred while fetching projects. Please check your connection and retry.",
+                        descMm: "ပရောဂျက်များ ရယူနေစဉ် ကွန်ရက်အမှားအယွင်း ဖြစ်ပွားခဲ့ပါသည်။ ပြန်လည်ကြိုးစားပါ။"
+                    });
+                }
+            }
+        }
+
+        loadDynamicProjects();
+    </script>
 </body>
 
 </html>
@@ -5914,8 +6105,8 @@ Wishing you a great day and happy coding!
 If you'd like to collaborate or discuss a project,
 I'd be happy to hear from you.
 
-Portfolio: https://htetzawpaing.site
-Company:   https://myancode.com
+Portfolio: https://www.htetzawpaing.site
+Company:   https://www.myancode.com
 Email:     contact@htetzawpaing.site | hello@myancode.com
 Phone:     +95 9 4567 5188 | +95 9 944 861000
 

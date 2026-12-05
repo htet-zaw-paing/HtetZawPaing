@@ -11,8 +11,8 @@ Wishing you a great day and happy coding!
 If you'd like to collaborate or discuss a project,
 I'd be happy to hear from you.
 
-Portfolio: https://htetzawpaing.site
-Company:   https://myancode.com
+Portfolio: https://www.htetzawpaing.site
+Company:   https://www.myancode.com
 Email:     contact@htetzawpaing.site | hello@myancode.com
 Phone:     +95 9 4567 51 882 | +95 9 944 86 1000
 
@@ -197,10 +197,10 @@ Happy coding!
     <meta property="og:description"
         content="Hello, and welcome. I am Htet Zaw Paing, a Software Engineer and Web Developer operating out of Yangon, Myanmar. Thank you for visiting my portfolio. My professional practice is dedicated to engineering intelligent systems, architecting secure web environments, and delivering robust full-stack solutions from concept to deployment.">
 
-    <meta property="og:image" content="https://www.htetzawpaing.site/og-image.jpg">
+    <meta property="og:image" content="https://www.htetzawpaing.site/me-favicon.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:site_name" content="Htet Zaw Paing Portfolio">
+    <meta property="og:site_name" content="Htet Zaw Paing - Software Engineer & Web Developer">
     <meta property="og:locale" content="en_US">
 
     <meta name="twitter:card" content="summary_large_image">
@@ -208,21 +208,17 @@ Happy coding!
     <meta name="twitter:title" content="Htet Zaw Paing - Software Engineer & Web Developer">
     <meta name="twitter:description"
         content="Specializing in high-performance web architecture and intelligent systems. Based in Yangon, Myanmar.">
-    <meta name="twitter:image" content="https://www.htetzawpaing.site/og-image.jpg">
+    <meta name="twitter:image" content="https://www.htetzawpaing.site/me-favicon.png">
 
-    <link rel="icon" type="image/png" sizes="16x16" href="/me-black.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/me-black.png">
-    <link rel="icon" type="image/png" sizes="48x48" href="/me-black.png">
-    <link rel="icon" type="image/png" sizes="512x512" href="/me-black.png"/>
-    <link rel="apple-touch-icon" sizes="180x180" href="/me-black.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/me-favicon.png"/>
+    <link rel="apple-touch-icon" sizes="180x180" href="/me-favicon.png">
     <link rel="canonical" href="https://www.htetzawpaing.site/">
     <link rel="manifest" href="manifest.json">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://unpkg.com">
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
-    <link rel="preload" href="./me-black.png" as="image" fetchpriority="high">
-    <!-- Cyberpunk portrait variant is embedded in the hero layer below. -->
+    <link rel="preload" href="./me-favicon.png" as="image" fetchpriority="high">
 
     <script type="application/ld+json">
         {
@@ -239,7 +235,7 @@ Happy coding!
               },
               "knowsLanguage": ["Burmese", "English"],
               "url": "https://www.htetzawpaing.site/",
-              "image": "https://www.htetzawpaing.site/me-black.png",
+              "image": "https://www.htetzawpaing.site/me-favicon.png",
               "jobTitle": "Software Engineer and Web Developer",
               "description": "Software Engineer and Web Developer from Myanmar specializing in software development, web technologies, and modern digital solutions.",
               "sameAs": [
@@ -3919,7 +3915,7 @@ Happy coding!
                     style="transition-delay: 0.1s;">
                     <div class="glass-card p-3 rounded-[2rem]">
                         <div class="w-full aspect-[4/5] rounded-[1.5rem] overflow-hidden relative group bg-[#111]">
-                            <img src="./me-black.png" alt="Htet Zaw Paing" loading="lazy" decoding="async"
+                            <img src="./me-favicon.png" alt="Htet Zaw Paing" loading="lazy" decoding="async"
                                 class="w-full h-full object-cover mono-img"
                                 onerror="this.src='https://placehold.co/800x1000/111/d2fc2a?text=Profile'">
                             <div
@@ -3999,6 +3995,233 @@ Happy coding!
 
         <section id="projects"
             class="py-32 md:py-48 px-6 md:px-12 relative overflow-hidden border-t border-[rgba(210,252,42,0.05)] z-10">
+            <style id="projects-dynamic-css">
+                @keyframes hzpSkeletonShimmer {
+                    0% { background-position: -200% 0; }
+                    100% { background-position: 200% 0; }
+                }
+
+                #projects .hzp-skel-block {
+                    background: linear-gradient(
+                        90deg,
+                        rgba(255, 255, 255, 0.04) 25%,
+                        rgba(255, 255, 255, 0.12) 50%,
+                        rgba(255, 255, 255, 0.04) 75%
+                    );
+                    background-size: 200% 100%;
+                    animation: hzpSkeletonShimmer 1.6s ease-in-out infinite;
+                }
+
+                html[data-theme="panycandy"] #projects .hzp-skel-block,
+                html[data-theme="offoto"] #projects .hzp-skel-block,
+                html[data-theme="arancia"] #projects .hzp-skel-block {
+                    background: linear-gradient(
+                        90deg,
+                        rgba(0, 0, 0, 0.06) 25%,
+                        rgba(0, 0, 0, 0.13) 50%,
+                        rgba(0, 0, 0, 0.06) 75%
+                    );
+                    background-size: 200% 100%;
+                }
+
+                #projects .hzp-proj-img {
+                    opacity: 0;
+                    transition: opacity 0.45s ease, transform 0.6s var(--ease-bounce);
+                }
+
+                #projects .hzp-proj-img.is-loaded {
+                    opacity: 1;
+                }
+
+                /* High-Visibility View Detail Button (All 6 Themes) */
+                #projects a.hzp-view-detail-btn {
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 0.5rem;
+                    padding: 0.7rem 1.25rem;
+                    border-radius: 0.75rem;
+                    background: #d2fc2a !important;
+                    color: #111111 !important;
+                    border: 1.5px solid #d2fc2a !important;
+                    font-family: 'Orbitron', 'Noto Sans Myanmar', sans-serif;
+                    font-size: 0.7rem;
+                    font-weight: 900;
+                    letter-spacing: 0.16em;
+                    text-transform: uppercase;
+                    white-space: nowrap;
+                    box-shadow: 0 8px 20px -8px rgba(210, 252, 42, 0.45);
+                    transition: transform 0.25s var(--ease-bounce), background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease !important;
+                }
+
+                #projects a.hzp-view-detail-btn span,
+                #projects a.hzp-view-detail-btn svg {
+                    color: inherit !important;
+                    stroke: currentColor !important;
+                }
+
+                #projects a.hzp-view-detail-btn:hover {
+                    background: #ffffff !important;
+                    color: #111111 !important;
+                    border-color: #ffffff !important;
+                    transform: translateY(-2px);
+                    box-shadow: 0 12px 24px -8px rgba(255, 255, 255, 0.35);
+                }
+
+                /* Gotham */
+                html[data-theme="gotham"] #projects a.hzp-view-detail-btn {
+                    background: #ffffff !important;
+                    color: #000000 !important;
+                    border: 2px solid #ffffff !important;
+                    border-radius: 0 !important;
+                    box-shadow: 4px 4px 0 rgba(255, 255, 255, 0.28) !important;
+                }
+
+                html[data-theme="gotham"] #projects a.hzp-view-detail-btn:hover {
+                    background: #000000 !important;
+                    color: #ffffff !important;
+                    border: 2px solid #ffffff !important;
+                    transform: translate(2px, 2px) !important;
+                    box-shadow: 2px 2px 0 rgba(255, 255, 255, 0.4) !important;
+                }
+
+                /* PanyCandy */
+                html[data-theme="panycandy"] #projects a.hzp-view-detail-btn {
+                    background: var(--accent) !important;
+                    color: #000000 !important;
+                    border: 3px solid #000000 !important;
+                    border-radius: 0 !important;
+                    box-shadow: 4px 4px 0 #000000 !important;
+                }
+
+                html[data-theme="panycandy"] #projects a.hzp-view-detail-btn:hover {
+                    background: #000000 !important;
+                    color: #ffffff !important;
+                    border-color: #000000 !important;
+                    transform: translate(2px, 2px) !important;
+                    box-shadow: 2px 2px 0 var(--bg-lime) !important;
+                }
+
+                /* Glassortcele */
+                html[data-theme="glassortcele"] #projects a.hzp-view-detail-btn {
+                    background: rgba(0, 242, 254, 0.18) !important;
+                    color: #ffffff !important;
+                    border: 1.5px solid rgba(0, 242, 254, 0.7) !important;
+                    border-radius: 999px !important;
+                    backdrop-filter: blur(12px) !important;
+                    box-shadow: 0 6px 20px rgba(0, 242, 254, 0.22) !important;
+                }
+
+                html[data-theme="glassortcele"] #projects a.hzp-view-detail-btn:hover {
+                    background: #00f2fe !important;
+                    color: #0f172a !important;
+                    border-color: #00f2fe !important;
+                    box-shadow: 0 10px 28px rgba(0, 242, 254, 0.45) !important;
+                }
+
+                /* Offoto */
+                html[data-theme="offoto"] #projects a.hzp-view-detail-btn {
+                    background: #007aff !important;
+                    color: #ffffff !important;
+                    border: 1.5px solid #007aff !important;
+                    border-radius: 0.75rem !important;
+                    box-shadow: 4px 4px 10px rgba(163, 177, 198, 0.65), -4px -4px 10px rgba(255, 255, 255, 0.85) !important;
+                }
+
+                html[data-theme="offoto"] #projects a.hzp-view-detail-btn:hover {
+                    background: #005ecb !important;
+                    color: #ffffff !important;
+                    border-color: #005ecb !important;
+                    transform: translateY(-2px) !important;
+                }
+
+                /* Arancia */
+                html[data-theme="arancia"] #projects a.hzp-view-detail-btn {
+                    background: #ff9f43 !important;
+                    color: #ffffff !important;
+                    border: none !important;
+                    border-radius: 999px !important;
+                    box-shadow: 5px 5px 12px rgba(255, 159, 67, 0.42), -4px -4px 10px rgba(255, 255, 255, 0.85) !important;
+                }
+
+                html[data-theme="arancia"] #projects a.hzp-view-detail-btn:hover {
+                    background: #e6862a !important;
+                    color: #ffffff !important;
+                    transform: translateY(-2px) !important;
+                }
+
+                #projects .hzp-slow-banner {
+                    display: none;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 1rem;
+                    margin-bottom: 1.5rem;
+                    padding: 0.9rem 1.25rem;
+                    border-radius: 1rem;
+                    border: 1px solid rgba(210, 252, 42, 0.25);
+                    background: rgba(210, 252, 42, 0.07);
+                    font-family: 'JetBrains Mono', 'Noto Sans Myanmar', monospace;
+                    font-size: 0.78rem;
+                }
+
+                #projects .hzp-slow-banner.is-visible {
+                    display: flex;
+                }
+
+                html[data-theme="gotham"] #projects .hzp-slow-banner {
+                    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+                    background: rgba(255, 255, 255, 0.06);
+                    border-radius: 0;
+                }
+
+                html[data-theme="panycandy"] #projects .hzp-slow-banner {
+                    border: 3px solid #000 !important;
+                    background: #fff;
+                    border-radius: 0;
+                    color: #000;
+                }
+
+                #projects .hzp-state-card {
+                    width: 100%;
+                    padding: clamp(2.5rem, 6vw, 4.5rem) clamp(1.5rem, 4vw, 3rem);
+                    text-align: center;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 1.1rem;
+                }
+
+                #projects .hzp-state-badge {
+                    display: inline-flex;
+                    align-items: center;
+                    gap: 0.5rem;
+                    padding: 0.35rem 0.9rem;
+                    border-radius: 999px;
+                    font-family: 'JetBrains Mono', 'Noto Sans Myanmar', monospace;
+                    font-size: 0.7rem;
+                    font-weight: 700;
+                    letter-spacing: 0.14em;
+                    text-transform: uppercase;
+                    border: 1px solid rgba(210, 252, 42, 0.35);
+                    color: var(--accent);
+                    background: rgba(210, 252, 42, 0.08);
+                }
+
+                html[data-theme="gotham"] #projects .hzp-state-badge {
+                    border: 1px solid rgba(255, 255, 255, 0.35) !important;
+                    border-radius: 0;
+                    background: rgba(255, 255, 255, 0.08);
+                    color: #ffffff;
+                }
+
+                html[data-theme="panycandy"] #projects .hzp-state-badge {
+                    border: 3px solid #000 !important;
+                    border-radius: 0;
+                    background: var(--accent);
+                    color: #000;
+                }
+            </style>
             <div class="absolute inset-0 scroll-bg bg-pattern-grid opacity-30 pointer-events-none" data-speed="0.35">
             </div>
 
@@ -4025,258 +4248,486 @@ Happy coding!
                     </div>
                     <div class="flex gap-4 self-start md:self-end reveal-element reveal-left"
                         style="transition-delay: 0.1s;">
-                        <button id="projects-prev"
+                        <button id="projects-prev" type="button" aria-label="Previous project"
                             class="w-14 h-14 rounded-xl border border-[rgba(210,252,42,0.2)] flex items-center justify-center bg-transparent text-[#d2fc2a] hover:bg-[#d2fc2a] hover:text-[#111] transition-all duration-400 shadow-sm hover:scale-110 hover:-translate-y-1"><i
                                 data-lucide="arrow-left" class="w-6 h-6"></i></button>
-                        <button id="projects-next"
+                        <button id="projects-next" type="button" aria-label="Next project"
                             class="w-14 h-14 rounded-xl border border-[rgba(210,252,42,0.2)] flex items-center justify-center bg-transparent text-[#d2fc2a] hover:bg-[#d2fc2a] hover:text-[#111] transition-all duration-400 shadow-sm hover:scale-110 hover:-translate-y-1"><i
                                 data-lucide="arrow-right" class="w-6 h-6"></i></button>
                     </div>
                 </div>
 
+                <!-- Slow Connection Notice -->
+                <div id="projects-slow-banner" class="hzp-slow-banner" role="status" aria-live="polite">
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="wifi" class="w-4 h-4 text-[#d2fc2a] shrink-0"></i>
+                        <span data-dyn-en="Connection is taking longer than usual. Still syncing live deployments..."
+                              data-dyn-mm="ချိတ်ဆက်မှု ပုံမှန်ထက် ပိုကြာနေပါသည်။ စီမံကိန်းအချက်အလက်များကို ဆက်လက်ရယူနေပါသည်...">
+                            Connection is taking longer than usual. Still syncing live deployments...
+                        </span>
+                    </div>
+                    <button id="projects-slow-retry" type="button"
+                        class="btn-solid-lime px-4 py-1.5 text-[10px] tracking-widest shrink-0">
+                        <span data-dyn-en="Retry" data-dyn-mm="ထပ်မံကြိုးစားရန်">Retry</span>
+                    </button>
+                </div>
+
                 <div class="overflow-hidden reveal-element reveal-up" style="transition-delay: 0.2s;">
                     <div id="projects-track"
                         class="flex gap-6 md:gap-10 transition-transform duration-[1.0s] ease-[cubic-bezier(0.22,1,0.36,1)]">
-
-                        <div class="glass-card w-full md:w-[calc(50%-1.25rem)] flex-shrink-0 group flex flex-col p-2">
-                            <div class="h-64 md:h-[400px] relative overflow-hidden bg-[#111] rounded-[1.2rem]">
-                                <img src="./b-project/myancode.png" loading="lazy" decoding="async"
-                                    class="w-full h-full object-cover mono-img"
-                                    onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=MyanCode+Preview'">
-                            </div>
-                            <div class="p-6 md:p-8 flex flex-col flex-grow">
-                                <div class="flex justify-between items-start mb-6">
-                                    <h3 class="text-2xl md:text-3xl font-black tracking-tighter uppercase text-white">
-                                        MyanCode</h3>
-                                    <span
-                                        class="border border-[#d2fc2a]/30 text-[#d2fc2a] text-[9px] font-mono font-bold uppercase rounded px-3 py-1 tracking-widest bg-[rgba(210,252,42,0.05)]" data-en="E-commerce" data-mm="အွန်လိုင်းစီးပွားရေး">E-commerce</span>
+                        <!-- Initial Content Skeleton Loader (launches immediately before Firestore resolves) -->
+                        <div class="project-skeleton-card glass-card w-full md:w-[calc(50%-1.25rem)] flex-shrink-0 flex flex-col p-2" aria-hidden="true">
+                            <div class="h-64 md:h-[400px] rounded-[1.2rem] hzp-skel-block"></div>
+                            <div class="p-6 md:p-8 flex flex-col flex-grow gap-5">
+                                <div class="flex justify-between items-center gap-4">
+                                    <div class="h-8 w-44 rounded-lg hzp-skel-block"></div>
+                                    <div class="h-6 w-24 rounded hzp-skel-block"></div>
                                 </div>
-                                <p class="text-[#888d81] leading-relaxed mb-8 text-sm font-mono flex-grow"
-                                    data-en="Professional web development platform offering custom websites, SEO optimization, hosting solutions, and ongoing digital support for modern businesses."
-                                    data-mm="ခေတ်မီလုပ်ငန်းများအတွက် စိတ်ကြိုက်ဝဘ်ဆိုဒ်များ တည်ဆောက်ပေးခြင်း၊ SEO ပိုမိုကောင်းမွန်အောင် ပြုလုပ်ပေးခြင်း၊ Hosting ဖြေရှင်းချက်များနှင့် ဆက်လက်ဒစ်ဂျစ်တယ်ပံ့ပိုးမှုများကို ပေးအပ်သည့် ပရော်ဖက်ရှင်နယ် ဝဘ်ဖွံ့ဖြိုးရေး ပလက်ဖောင်း ဖြစ်ပါသည်။">
-                                    Professional web development platform offering custom websites, SEO optimization,
-                                    hosting solutions, and ongoing digital support for modern businesses.</p>
-                                <div
-                                    class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pt-6 border-t border-[rgba(255,255,255,0.05)] mt-auto">
-                                    <div
-                                        class="flex flex-wrap gap-3 text-[10px] font-mono font-bold text-[#666] uppercase tracking-widest">
-                                        <span>[ HTML5 ]</span> <span>[ JS ]</span> <span>[ Supabase ]</span>
+                                <div class="space-y-2.5 flex-grow">
+                                    <div class="h-4 w-full rounded hzp-skel-block"></div>
+                                    <div class="h-4 w-11/12 rounded hzp-skel-block"></div>
+                                    <div class="h-4 w-3/4 rounded hzp-skel-block"></div>
+                                </div>
+                                <div class="flex justify-between items-center pt-6 border-t border-[rgba(255,255,255,0.05)]">
+                                    <div class="flex gap-2">
+                                        <div class="h-4 w-14 rounded hzp-skel-block"></div>
+                                        <div class="h-4 w-14 rounded hzp-skel-block"></div>
+                                        <div class="h-4 w-16 rounded hzp-skel-block"></div>
                                     </div>
-                                    <a href="https://myancode.com"
-                                        class="text-xs font-black uppercase tracking-[0.2em] text-[#d2fc2a] hover:text-white transition-colors flex items-center gap-2">
-                                        <span data-en="View Detail" data-mm="အသေးစိတ်ကြည့်ရန်">View Detail</span> <i
-                                            data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                                    </a>
+                                    <div class="h-9 w-32 rounded-xl hzp-skel-block"></div>
                                 </div>
                             </div>
                         </div>
 
-                        <div class="glass-card w-full md:w-[calc(50%-1.25rem)] flex-shrink-0 group flex flex-col p-2">
-                            <div class="h-64 md:h-[400px] relative overflow-hidden bg-[#111] rounded-[1.2rem]">
-                                <img src="./project5/secora-home-mm.png" loading="lazy" decoding="async"
-                                    class="w-full h-full object-cover mono-img"
-                                    onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Secora+Preview'">
-                            </div>
-                            <div class="p-6 md:p-8 flex flex-col flex-grow">
-                                <div class="flex justify-between items-start mb-6">
-                                    <h3 class="text-2xl md:text-3xl font-black tracking-tighter uppercase text-white">
-                                        Secora</h3>
-                                    <span
-                                        class="border border-[#d2fc2a]/30 text-[#d2fc2a] text-[9px] font-mono font-bold uppercase rounded px-3 py-1 tracking-widest bg-[rgba(210,252,42,0.05)]" data-en="E-commerce" data-mm="အွန်လိုင်းစီးပွားရေး">E-commerce</span>
+                        <div class="project-skeleton-card glass-card w-full md:w-[calc(50%-1.25rem)] flex-shrink-0 flex flex-col p-2" aria-hidden="true">
+                            <div class="h-64 md:h-[400px] rounded-[1.2rem] hzp-skel-block"></div>
+                            <div class="p-6 md:p-8 flex flex-col flex-grow gap-5">
+                                <div class="flex justify-between items-center gap-4">
+                                    <div class="h-8 w-40 rounded-lg hzp-skel-block"></div>
+                                    <div class="h-6 w-24 rounded hzp-skel-block"></div>
                                 </div>
-                                <p class="text-[#888d81] leading-relaxed mb-8 text-sm font-mono flex-grow"
-                                    data-en="Premium cybersecurity marketplace offering specialized hardware, software, and 24/7 elite services including penetration testing and security monitoring."
-                                    data-mm="အထူးပြု Hardware နှင့် Software များအပြင် Penetration Testing နှင့် လုံခြုံရေးစောင့်ကြည့်မှုကဲ့သို့သော အဆင့်မြင့် Cybersecurity ဝန်ဆောင်မှုများကို ၂၄ နာရီပတ်လုံး ပေးအပ်သည့် အွန်လိုင်းဈေးကွက်ပလက်ဖောင်း ဖြစ်ပါသည်။">
-                                    Premium cybersecurity marketplace offering specialized hardware, software, and 24/7
-                                    elite services including penetration testing and security monitoring.</p>
-                                <div
-                                    class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pt-6 border-t border-[rgba(255,255,255,0.05)] mt-auto">
-                                    <div
-                                        class="flex flex-wrap gap-3 text-[10px] font-mono font-bold text-[#666] uppercase tracking-widest">
-                                        <span>[ PHP ]</span> <span>[ Node.js ]</span> <span>[ MySQL ]</span>
+                                <div class="space-y-2.5 flex-grow">
+                                    <div class="h-4 w-full rounded hzp-skel-block"></div>
+                                    <div class="h-4 w-10/12 rounded hzp-skel-block"></div>
+                                    <div class="h-4 w-2/3 rounded hzp-skel-block"></div>
+                                </div>
+                                <div class="flex justify-between items-center pt-6 border-t border-[rgba(255,255,255,0.05)]">
+                                    <div class="flex gap-2">
+                                        <div class="h-4 w-14 rounded hzp-skel-block"></div>
+                                        <div class="h-4 w-16 rounded hzp-skel-block"></div>
+                                        <div class="h-4 w-14 rounded hzp-skel-block"></div>
                                     </div>
-                                    <a href="./projects/#secora-cybersecurity-project"
-                                        class="text-xs font-black uppercase tracking-[0.2em] text-[#d2fc2a] hover:text-white transition-colors flex items-center gap-2">
-                                        <span data-en="View Detail" data-mm="အသေးစိတ်ကြည့်ရန်">View Detail</span> <i
-                                            data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                                    </a>
+                                    <div class="h-9 w-32 rounded-xl hzp-skel-block"></div>
                                 </div>
                             </div>
                         </div>
-
-                        <div class="glass-card w-full md:w-[calc(50%-1.25rem)] flex-shrink-0 group flex flex-col p-2">
-                            <div class="h-64 md:h-[400px] relative overflow-hidden bg-[#111] rounded-[1.2rem]">
-                                <img src="./project4/sori9.png" loading="lazy" decoding="async"
-                                    class="w-full h-full object-cover mono-img"
-                                    onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Sori+Preview'">
-                            </div>
-                            <div class="p-6 md:p-8 flex flex-col flex-grow">
-                                <div class="flex justify-between items-start mb-6">
-                                    <h3 class="text-2xl md:text-3xl font-black tracking-tighter uppercase text-white">
-                                        Sori Music</h3>
-                                    <span
-                                        class="border border-[#d2fc2a]/30 text-[#d2fc2a] text-[9px] font-mono font-bold uppercase rounded px-3 py-1 tracking-widest bg-[rgba(210,252,42,0.05)]" data-en="Web App" data-mm="ဝဘ်အက်ပလီကေးရှင်း">Web
-                                        App</span>
-                                </div>
-                                <p class="text-[#888d81] leading-relaxed mb-8 text-sm font-mono flex-grow"
-                                    data-en="Built Sori, a personalized platform that uses real-time facial expression analysis to detect mood and instantly curate music, exploring technology that anticipates user needs."
-                                    data-mm="အသုံးပြုသူ၏ စိတ်အခြေအနေကို ခန့်မှန်းနိုင်ရန် မျက်နှာအမူအရာကို အချိန်နှင့်တပြေးညီ ခွဲခြမ်းစိတ်ဖြာပြီး သင့်လျော်သည့် သီချင်းများကို ချက်ချင်းရွေးချယ်ပေးနိုင်သော 'Sori' အမည်ရှိ ကိုယ်ပိုင်ပြုလုပ်ထားသည့် ပလက်ဖောင်းကို တည်ဆောက်ခဲ့ပါသည်။">
-                                    Built Sori, a personalized platform that uses real-time facial expression analysis
-                                    to detect mood and instantly curate music, exploring technology that anticipates
-                                    user needs.</p>
-                                <div
-                                    class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pt-6 border-t border-[rgba(255,255,255,0.05)] mt-auto">
-                                    <div
-                                        class="flex flex-wrap gap-3 text-[10px] font-mono font-bold text-[#666] uppercase tracking-widest">
-                                        <span>[ WebCam ]</span> <span>[ FaceAPI ]</span> <span>[ React ]</span>
-                                    </div>
-                                    <a href="./projects/#sori-music-recommendation"
-                                        class="text-xs font-black uppercase tracking-[0.2em] text-[#d2fc2a] hover:text-white transition-colors flex items-center gap-2">
-                                        <span data-en="View Detail" data-mm="အသေးစိတ်ကြည့်ရန်">View Detail</span> <i
-                                            data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="glass-card w-full md:w-[calc(50%-1.25rem)] flex-shrink-0 group flex flex-col p-2">
-                            <div class="h-64 md:h-[400px] relative overflow-hidden bg-[#111] rounded-[1.2rem]">
-                                <img src="https://cdn.jsdelivr.net/gh/FlashChinchilla/images/sensori.png" loading="lazy" decoding="async"
-                                    decoding="async" class="w-full h-full object-cover mono-img"
-                                    onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Sensori+Preview'">
-                            </div>
-                            <div class="p-6 md:p-8 flex flex-col flex-grow">
-                                <div class="flex justify-between items-start mb-6">
-                                    <h3 class="text-2xl md:text-3xl font-black tracking-tighter uppercase text-white">
-                                        Sensori</h3>
-                                    <span
-                                        class="border border-[#d2fc2a]/30 text-[#d2fc2a] text-[9px] font-mono font-bold uppercase rounded px-3 py-1 tracking-widest bg-[rgba(210,252,42,0.05)]" data-en="Integration" data-mm="ပေါင်းစည်းအသုံးချမှု">Integration</span>
-                                </div>
-                                <p class="text-[#888d81] leading-relaxed mb-8 text-sm font-mono flex-grow"
-                                    data-en="Real-time facial emotion analysis system. Utilizing deep learning to detect states to provide personalized music recommendations 24/7."
-                                    data-mm="Deep Learning နည်းပညာကို အသုံးပြု၍ မျက်နှာအမူအရာမှ စိတ်ခံစားချက်များကို အချိန်နှင့်တပြေးညီ ခွဲခြားသိရှိပြီး အသုံးပြုသူတစ်ဦးချင်းစီအတွက် သီချင်းများကို အချိန်ပြည့် အကြံပြုပေးနိုင်သော စနစ် ဖြစ်ပါသည်။">
-                                    Real-time facial emotion analysis system. Utilizing deep learning to detect states
-                                    to provide personalized music recommendations 24/7.</p>
-                                <div
-                                    class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pt-6 border-t border-[rgba(255,255,255,0.05)] mt-auto">
-                                    <div
-                                        class="flex flex-wrap gap-3 text-[10px] font-mono font-bold text-[#666] uppercase tracking-widest">
-                                        <span>[ Python ]</span> <span>[ TensorFlow ]</span> <span>[ OpenCV ]</span>
-                                    </div>
-                                    <a href="./projects/#sensori-detection-system"
-                                        class="text-xs font-black uppercase tracking-[0.2em] text-[#d2fc2a] hover:text-white transition-colors flex items-center gap-2">
-                                        <span data-en="View Detail" data-mm="အသေးစိတ်ကြည့်ရန်">View Detail</span> <i
-                                            data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="glass-card w-full md:w-[calc(50%-1.25rem)] flex-shrink-0 group flex flex-col p-2">
-                            <div class="h-64 md:h-[400px] relative overflow-hidden bg-[#111] rounded-[1.2rem]">
-                                <img src="./project1/secora-voicecontrol2.png" loading="lazy" decoding="async"
-                                    class="w-full h-full object-cover mono-img"
-                                    onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Voice+Command+Preview'">
-                            </div>
-                            <div class="p-6 md:p-8 flex flex-col flex-grow">
-                                <div class="flex justify-between items-start mb-6">
-                                    <h3 class="text-2xl md:text-3xl font-black tracking-tighter uppercase text-white">
-                                        Voice Command</h3>
-                                    <span
-                                        class="border border-[#d2fc2a]/30 text-[#d2fc2a] text-[9px] font-mono font-bold uppercase rounded px-3 py-1 tracking-widest bg-[rgba(210,252,42,0.05)]" data-en="Interface" data-mm="အသုံးပြုသူမျက်နှာပြင်">Interface</span>
-                                </div>
-                                <p class="text-[#888d81] leading-relaxed mb-8 text-sm font-mono flex-grow"
-                                    data-en="Built Secora Voice, a voice-activated system using NLP that understands user intent and executes complex commands, making technology interaction faster and more natural."
-                                    data-mm="NLP နည်းပညာကို အသုံးပြု၍ အသုံးပြုသူ၏ ရည်ရွယ်ချက်ကို နားလည်ကာ ရှုပ်ထွေးသော အမိန့်များကို လုပ်ဆောင်ပေးနိုင်သည့် အသံဖြင့်ထိန်းချုပ်သော 'Secora Voice' စနစ်ကို တည်ဆောက်ခဲ့ပါသည်။ ထို့ကြောင့် နည်းပညာအသုံးပြုမှုသည် ပိုမိုမြန်ဆန်ပြီး သဘာဝကျလာပါသည်။">
-                                    Built Secora Voice, a voice-activated system using NLP that understands user intent
-                                    and executes complex commands, making technology interaction faster and more
-                                    natural.</p>
-                                <div
-                                    class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pt-6 border-t border-[rgba(255,255,255,0.05)] mt-auto">
-                                    <div
-                                        class="flex flex-wrap gap-3 text-[10px] font-mono font-bold text-[#666] uppercase tracking-widest">
-                                        <span>[ Python ]</span> <span>[ NLP ]</span> <span>[ Speech Recog ]</span>
-                                    </div>
-                                    <a href="./projects/#secora-voice-command-system"
-                                        class="text-xs font-black uppercase tracking-[0.2em] text-[#d2fc2a] hover:text-white transition-colors flex items-center gap-2">
-                                        <span data-en="View Detail" data-mm="အသေးစိတ်ကြည့်ရန်">View Detail</span> <i
-                                            data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="glass-card w-full md:w-[calc(50%-1.25rem)] flex-shrink-0 group flex flex-col p-2">
-                            <div class="h-64 md:h-[400px] relative overflow-hidden bg-[#111] rounded-[1.2rem]">
-                                <img src="./project2/siachat4.png" loading="lazy" decoding="async"
-                                    class="w-full h-full object-cover mono-img"
-                                    onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Sia+Chatbot+Preview'">
-                            </div>
-                            <div class="p-6 md:p-8 flex flex-col flex-grow">
-                                <div class="flex justify-between items-start mb-6">
-                                    <h3 class="text-2xl md:text-3xl font-black tracking-tighter uppercase text-white">
-                                        Sia Chatbot</h3>
-                                    <span
-                                        class="border border-[#d2fc2a]/30 text-[#d2fc2a] text-[9px] font-mono font-bold uppercase rounded px-3 py-1 tracking-widest bg-[rgba(210,252,42,0.05)]" data-en="Service" data-mm="ဝန်ဆောင်မှု">Service</span>
-                                </div>
-                                <p class="text-[#888d81] leading-relaxed mb-8 text-sm font-mono flex-grow"
-                                    data-en="I developed Sia, an intelligent 24/7 support agent that delivers instant, accurate help—from order tracking to complex policy explanations—without relying on human teams."
-                                    data-mm="အော်ဒါအခြေအနေ ခြေရာခံခြင်းမှ ရှုပ်ထွေးသော မူဝါဒများကို ရှင်းလင်းပေးခြင်းအထိ လူသားအဖွဲ့များကို အားမကိုးဘဲ လျင်မြန်တိကျစွာ အချိန်ပြည့် အကူအညီပေးနိုင်သည့် 'Sia' အမည်ရှိ ဉာဏ်ရည်တုအခြေပြု အထောက်အကူပြုစနစ်ကို ဖန်တီးခဲ့ပါသည်။">
-                                    I developed Sia, an intelligent 24/7 support agent that delivers instant, accurate
-                                    help—from order tracking to complex policy explanations—without relying on human
-                                    teams.</p>
-                                <div
-                                    class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pt-6 border-t border-[rgba(255,255,255,0.05)] mt-auto">
-                                    <div
-                                        class="flex flex-wrap gap-3 text-[10px] font-mono font-bold text-[#666] uppercase tracking-widest">
-                                        <span>[ Node.JS ]</span> <span>[ WebSocket ]</span> <span>[ Logic ]</span>
-                                    </div>
-                                    <a href="./projects/#sia-chatbot"
-                                        class="text-xs font-black uppercase tracking-[0.2em] text-[#d2fc2a] hover:text-white transition-colors flex items-center gap-2">
-                                        <span data-en="View Detail" data-mm="အသေးစိတ်ကြည့်ရန်">View Detail</span> <i
-                                            data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="glass-card w-full md:w-[calc(50%-1.25rem)] flex-shrink-0 group flex flex-col p-2">
-                            <div class="h-64 md:h-[400px] relative overflow-hidden bg-[#111] rounded-[1.2rem]">
-                                <img src="./project3/sensori-dashboard.png" loading="lazy" decoding="async"
-                                    class="w-full h-full object-cover mono-img"
-                                    onerror="this.src='https://placehold.co/800x600/111/d2fc2a?text=Emotion+Dashboard+Preview'">
-                            </div>
-                            <div class="p-6 md:p-8 flex flex-col flex-grow">
-                                <div class="flex justify-between items-start mb-6">
-                                    <h3 class="text-2xl md:text-3xl font-black tracking-tighter uppercase text-white">
-                                        Emotion Detection</h3>
-                                    <span
-                                        class="border border-[#d2fc2a]/30 text-[#d2fc2a] text-[9px] font-mono font-bold uppercase rounded px-3 py-1 tracking-widest bg-[rgba(210,252,42,0.05)]" data-en="Dashboard" data-mm="အချက်အလက်ပြသဘုတ်">Dashboard</span>
-                                </div>
-                                <p class="text-[#888d81] leading-relaxed mb-8 text-sm font-mono flex-grow"
-                                    data-en="A system designed to detect emotions such as happiness, sadness, and anger in real-time, bridging human care with digital tracking to support mental well-being."
-                                    data-mm="စိတ်ကျန်းမာရေးကောင်းမွန်ရေးကို ပံ့ပိုးပေးရန် ရည်ရွယ်၍ ပျော်ရွှင်ခြင်း၊ ဝမ်းနည်းခြင်းနှင့် ဒေါသထွက်ခြင်းကဲ့သို့သော စိတ်ခံစားချက်များကို အချိန်နှင့်တပြေးညီ ထောက်လှမ်းပေးနိုင်သော စနစ်တစ်ခု ဖြစ်ပါသည်။">
-                                    A system designed to detect emotions such as happiness, sadness, and anger in
-                                    real-time, bridging human care with digital tracking to support mental well-being.
-                                </p>
-                                <div
-                                    class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pt-6 border-t border-[rgba(255,255,255,0.05)] mt-auto">
-                                    <div
-                                        class="flex flex-wrap gap-3 text-[10px] font-mono font-bold text-[#666] uppercase tracking-widest">
-                                        <span>[ OpenCV ]</span> <span>[ TensorFlow ]</span> <span>[ API ]</span>
-                                    </div>
-                                    <a href="./projects/#sensori-detection-system"
-                                        class="text-xs font-black uppercase tracking-[0.2em] text-[#d2fc2a] hover:text-white transition-colors flex items-center gap-2">
-                                        <span data-en="View Detail" data-mm="အသေးစိတ်ကြည့်ရန်">View Detail</span> <i
-                                            data-lucide="arrow-up-right" class="w-4 h-4"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
                     </div>
                 </div>
             </div>
+
+            <!-- Dynamic Firestore Sync, Lazy Image Hydration & Error Handling for #projects -->
+            <script type="module">
+                import { initializeApp, getApps } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+                import { getFirestore, collection, getDocs, query, orderBy } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+
+                const firebaseConfig = {
+                    apiKey: "AIzaSyCUYZP2oBcxza006dRbO4CJobJghmGCeDI",
+                    authDomain: "htetzawpaing-c1b70.firebaseapp.com",
+                    projectId: "htetzawpaing-c1b70",
+                    storageBucket: "htetzawpaing-c1b70.firebasestorage.app",
+                    messagingSenderId: "430537056588",
+                    appId: "1:430537056588:web:5a35366b87356f6fe56fe9"
+                };
+
+                const app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
+                const db = getFirestore(app);
+
+                const track = document.getElementById("projects-track");
+                const prevBtn = document.getElementById("projects-prev");
+                const nextBtn = document.getElementById("projects-next");
+                const slowBanner = document.getElementById("projects-slow-banner");
+                const slowRetryBtn = document.getElementById("projects-slow-retry");
+
+                const SLOW_THRESHOLD_MS = 4500;
+                const FETCH_TIMEOUT_MS = 12000;
+
+                let currentIndex = 0;
+                let totalCards = 0;
+                let activeRequestId = 0;
+                let slowTimer = null;
+                let imgObserver = null;
+
+                const getLang = () => localStorage.getItem("hzp_lang") || "en";
+
+                const escapeHtml = (str) => String(str || "")
+                    .replace(/&/g, "&amp;")
+                    .replace(/</g, "&lt;")
+                    .replace(/>/g, "&gt;")
+                    .replace(/"/g, "&quot;");
+
+                const normalizeImageSrc = (src) => {
+                    const clean = String(src || "").trim();
+                    if (!clean) return "";
+                    if (/^(https?:\/\/|data:|blob:|\/)/i.test(clean)) return clean;
+                    if (clean.startsWith("../")) return "./" + clean.slice(3);
+                    return clean;
+                };
+
+                const makeSlug = (text, fallback) => {
+                    const s = String(text || "")
+                        .toLowerCase()
+                        .replace(/[^a-z0-9]+/g, "-")
+                        .replace(/^-+|-+$/g, "");
+                    return s || fallback || "project";
+                };
+
+                function applyDynamicLang() {
+                    const lang = getLang();
+                    document.querySelectorAll("#projects [data-dyn-en]").forEach((el) => {
+                        const val = el.getAttribute(`data-dyn-${lang}`) || el.getAttribute("data-dyn-en");
+                        if (val !== null) el.textContent = val;
+                    });
+                }
+
+                ["lang-toggle", "mobile-lang-toggle"].forEach((id) => {
+                    document.getElementById(id)?.addEventListener("click", () => {
+                        setTimeout(applyDynamicLang, 0);
+                    });
+                });
+
+                function updateCarouselControls() {
+                    const cards = track ? track.querySelectorAll(".hzp-dynamic-project-card") : [];
+                    totalCards = cards.length;
+
+                    if (!track || totalCards === 0) {
+                        if (prevBtn) { prevBtn.style.opacity = "0.2"; prevBtn.style.pointerEvents = "none"; }
+                        if (nextBtn) { nextBtn.style.opacity = "0.2"; nextBtn.style.pointerEvents = "none"; }
+                        if (track) track.style.transform = "translateX(0px)";
+                        return;
+                    }
+
+                    const itemsPerView = window.innerWidth >= 768 ? 2 : 1;
+                    const maxIndex = Math.max(0, totalCards - itemsPerView);
+                    if (currentIndex > maxIndex) currentIndex = maxIndex;
+                    if (currentIndex < 0) currentIndex = 0;
+
+                    if (prevBtn) {
+                        prevBtn.style.opacity = currentIndex === 0 ? "0.2" : "1";
+                        prevBtn.style.pointerEvents = currentIndex === 0 ? "none" : "auto";
+                    }
+                    if (nextBtn) {
+                        nextBtn.style.opacity = currentIndex >= maxIndex ? "0.2" : "1";
+                        nextBtn.style.pointerEvents = currentIndex >= maxIndex ? "none" : "auto";
+                    }
+
+                    const cardWidth = cards[0].getBoundingClientRect().width || cards[0].offsetWidth;
+                    const gap = window.innerWidth >= 768 ? 40 : 24;
+                    track.style.transform = `translateX(-${(cardWidth + gap) * currentIndex}px)`;
+                }
+
+                prevBtn?.addEventListener("click", () => {
+                    if (currentIndex > 0) {
+                        currentIndex--;
+                        updateCarouselControls();
+                    }
+                });
+
+                nextBtn?.addEventListener("click", () => {
+                    const itemsPerView = window.innerWidth >= 768 ? 2 : 1;
+                    if (currentIndex < totalCards - itemsPerView) {
+                        currentIndex++;
+                        updateCarouselControls();
+                    }
+                });
+
+                window.addEventListener("resize", () => {
+                    currentIndex = 0;
+                    updateCarouselControls();
+                }, { passive: true });
+
+                function renderSkeletons() {
+                    const skeletonCard = `
+                        <div class="project-skeleton-card glass-card w-full md:w-[calc(50%-1.25rem)] flex-shrink-0 flex flex-col p-2" aria-hidden="true">
+                            <div class="h-64 md:h-[400px] rounded-[1.2rem] hzp-skel-block"></div>
+                            <div class="p-6 md:p-8 flex flex-col flex-grow gap-5">
+                                <div class="flex justify-between items-center gap-4">
+                                    <div class="h-8 w-44 rounded-lg hzp-skel-block"></div>
+                                    <div class="h-6 w-24 rounded hzp-skel-block"></div>
+                                </div>
+                                <div class="space-y-2.5 flex-grow">
+                                    <div class="h-4 w-full rounded hzp-skel-block"></div>
+                                    <div class="h-4 w-11/12 rounded hzp-skel-block"></div>
+                                    <div class="h-4 w-3/4 rounded hzp-skel-block"></div>
+                                </div>
+                                <div class="flex justify-between items-center pt-6 border-t border-[rgba(255,255,255,0.05)]">
+                                    <div class="flex gap-2">
+                                        <div class="h-4 w-14 rounded hzp-skel-block"></div>
+                                        <div class="h-4 w-14 rounded hzp-skel-block"></div>
+                                        <div class="h-4 w-16 rounded hzp-skel-block"></div>
+                                    </div>
+                                    <div class="h-9 w-32 rounded-xl hzp-skel-block"></div>
+                                </div>
+                            </div>
+                        </div>`;
+                    track.style.transform = "translateX(0px)";
+                    track.innerHTML = skeletonCard + skeletonCard;
+                    updateCarouselControls();
+                }
+
+                function renderState({ code, icon, titleEn, titleMm, descEn, descMm, showRetry = true }) {
+                    track.style.transform = "translateX(0px)";
+                    track.innerHTML = `
+                        <div class="glass-card hzp-state-card" role="alert">
+                            <span class="hzp-state-badge">
+                                <i data-lucide="${icon}" class="w-3.5 h-3.5"></i>
+                                <span>${escapeHtml(code)}</span>
+                            </span>
+                            <h3 class="text-2xl md:text-3xl font-black tracking-tight text-white"
+                                data-dyn-en="${escapeHtml(titleEn)}"
+                                data-dyn-mm="${escapeHtml(titleMm)}">
+                                ${escapeHtml(titleEn)}
+                            </h3>
+                            <p class="text-[#888d81] text-sm font-mono max-w-lg leading-relaxed"
+                                data-dyn-en="${escapeHtml(descEn)}"
+                                data-dyn-mm="${escapeHtml(descMm)}">
+                                ${escapeHtml(descEn)}
+                            </p>
+                            <div class="flex flex-wrap items-center justify-center gap-4 pt-3">
+                                ${showRetry ? `
+                                <button type="button" id="projects-retry-btn"
+                                    class="btn-solid-lime px-6 py-3 text-[11px] tracking-widest flex items-center gap-2">
+                                    <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+                                    <span data-dyn-en="Retry Connection" data-dyn-mm="ထပ်မံချိတ်ဆက်ရန်">Retry Connection</span>
+                                </button>` : ""}
+                                <a href="./projects/"
+                                    class="btn-solid-white px-6 py-3 text-[11px] tracking-widest flex items-center gap-2">
+                                    <span data-dyn-en="Open Projects Page" data-dyn-mm="စီမံကိန်းစာမျက်နှာသို့">Open Projects Page</span>
+                                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                                </a>
+                            </div>
+                        </div>`;
+                    applyDynamicLang();
+                    if (window.lucide) window.lucide.createIcons({ nodes: [track] });
+                    document.getElementById("projects-retry-btn")?.addEventListener("click", () => fetchProjects());
+                    updateCarouselControls();
+                }
+
+                function setupLazyImages() {
+                    if (imgObserver) imgObserver.disconnect();
+                    const lazyImgs = track.querySelectorAll("img[data-src]");
+
+                    const hydrateImg = (img) => {
+                        const realSrc = img.getAttribute("data-src");
+                        if (!realSrc) return;
+                        img.removeAttribute("data-src");
+                        img.onload = () => {
+                            img.classList.add("is-loaded");
+                            img.parentElement?.querySelector(".hzp-img-skel")?.remove();
+                        };
+                        img.onerror = () => {
+                            img.src = img.getAttribute("data-fallback") || "https://placehold.co/800x600/111/d2fc2a?text=Project+Preview";
+                            img.classList.add("is-loaded");
+                            img.parentElement?.querySelector(".hzp-img-skel")?.remove();
+                        };
+                        img.src = realSrc;
+                    };
+
+                    if ("IntersectionObserver" in window) {
+                        imgObserver = new IntersectionObserver((entries, obs) => {
+                            entries.forEach((entry) => {
+                                if (entry.isIntersecting) {
+                                    hydrateImg(entry.target);
+                                    obs.unobserve(entry.target);
+                                }
+                            });
+                        }, { rootMargin: "240px 0px" });
+
+                        lazyImgs.forEach((img, idx) => {
+                            if (idx < 2) hydrateImg(img);
+                            else imgObserver.observe(img);
+                        });
+                    } else {
+                        lazyImgs.forEach(hydrateImg);
+                    }
+                }
+
+                function renderProjects(projects) {
+                    currentIndex = 0;
+                    track.innerHTML = projects.map((p, idx) => {
+                        const title = p.titleMain || "Untitled Project";
+                        const badgeEn = (p.badgeEn || "Deployment").replace(/^\d+\s*[•·-]\s*/, "");
+                        const badgeMm = (p.badgeMm || badgeEn).replace(/^[၀-၉0-9]+\s*[•·-]\s*/, "");
+                        const descEn = p.descEn || "";
+                        const descMm = p.descMm || descEn;
+                        const tags = Array.isArray(p.tags) ? p.tags.slice(0, 4) : [];
+                        const firstImg = normalizeImageSrc(Array.isArray(p.images) ? p.images[0] : "");
+                        const fallbackUrl = `https://placehold.co/800x600/111/d2fc2a?text=${encodeURIComponent(title)}`;
+                        const detailHref = `./projects/#${makeSlug(title, p.id)}`;
+
+                        return `
+                        <div class="hzp-dynamic-project-card glass-card w-full md:w-[calc(50%-1.25rem)] flex-shrink-0 group flex flex-col p-2">
+                            <div class="h-64 md:h-[400px] relative overflow-hidden bg-[#111] rounded-[1.2rem]">
+                                <div class="hzp-img-skel absolute inset-0 hzp-skel-block pointer-events-none"></div>
+                                <img data-src="${escapeHtml(firstImg || fallbackUrl)}"
+                                     data-fallback="${escapeHtml(fallbackUrl)}"
+                                     alt="${escapeHtml(title)}"
+                                     loading="${idx < 2 ? "eager" : "lazy"}"
+                                     decoding="async"
+                                     class="hzp-proj-img w-full h-full object-cover mono-img">
+                            </div>
+                            <div class="p-6 md:p-8 flex flex-col flex-grow">
+                                <div class="flex justify-between items-start gap-4 mb-6">
+                                    <h3 class="text-2xl md:text-3xl font-black tracking-tighter text-white">${escapeHtml(title)}</h3>
+                                    <span
+                                        class="border border-[#d2fc2a]/30 text-[#d2fc2a] text-[9px] font-mono font-bold uppercase rounded px-3 py-1 tracking-widest bg-[rgba(210,252,42,0.05)] shrink-0"
+                                        data-dyn-en="${escapeHtml(badgeEn)}"
+                                        data-dyn-mm="${escapeHtml(badgeMm)}">${escapeHtml(badgeEn)}</span>
+                                </div>
+                                <p class="text-[#888d81] leading-relaxed mb-8 text-sm font-mono flex-grow"
+                                    data-dyn-en="${escapeHtml(descEn)}"
+                                    data-dyn-mm="${escapeHtml(descMm)}">${escapeHtml(descEn)}</p>
+                                <div
+                                    class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pt-6 border-t border-[rgba(255,255,255,0.05)] mt-auto">
+                                    <div
+                                        class="flex flex-wrap gap-3 text-[10px] font-mono font-bold text-[#666] uppercase tracking-widest">
+                                        ${tags.map(t => `<span>[ ${escapeHtml(t)} ]</span>`).join("")}
+                                    </div>
+                                    <a href="${escapeHtml(detailHref)}"
+                                        class="hzp-view-detail-btn shrink-0">
+                                        <span data-dyn-en="View Detail" data-dyn-mm="အသေးစိတ်ကြည့်ရန်">View Detail</span>
+                                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>`;
+                    }).join("");
+
+                    applyDynamicLang();
+                    if (window.lucide) window.lucide.createIcons({ nodes: [track] });
+                    setupLazyImages();
+                    requestAnimationFrame(updateCarouselControls);
+                }
+
+                function classifyError(err) {
+                    const code = String(err?.code || "").toLowerCase();
+                    const msg = String(err?.message || "").toLowerCase();
+
+                    if (!navigator.onLine || msg.includes("offline") || msg.includes("failed to fetch") || msg.includes("network")) {
+                        return {
+                            code: "NETWORK_ERROR • OFFLINE",
+                            icon: "wifi-off",
+                            titleEn: "No Internet Connection",
+                            titleMm: "အင်တာနက်ချိတ်ဆက်မှု ပြတ်တောက်နေပါသည်",
+                            descEn: "Unable to reach the project database because your device appears to be offline. Check your connection and try again.",
+                            descMm: "သင့်စက်တွင် အင်တာနက်ချိတ်ဆက်မှု မရှိသဖြင့် စီမံကိန်းဒေတာဘေ့စ်သို့ ချိတ်ဆက်၍မရပါ။ ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်မံကြိုးစားပါ။"
+                        };
+                    }
+
+                    if (code === "timeout" || msg.includes("timed out")) {
+                        return {
+                            code: "504 • SLOW_CONNECTION",
+                            icon: "clock",
+                            titleEn: "Connection Timed Out",
+                            titleMm: "ချိတ်ဆက်မှု အချိန်ကုန်ဆုံးသွားပါသည်",
+                            descEn: "The database took too long to respond due to a slow or unstable network. Tap retry to fetch live projects again.",
+                            descMm: "ကွန်ရက်နှေးကွေးမှုကြောင့် ဒေတာဘေ့စ်မှ တုံ့ပြန်ချိန် ကျော်လွန်သွားပါသည်။ ထပ်မံချိတ်ဆက်ရန် ခလုတ်ကို နှိပ်ပါ။"
+                        };
+                    }
+
+                    if (code.includes("permission-denied") || code.includes("unauthenticated")) {
+                        return {
+                            code: "403 • DATABASE_ACCESS",
+                            icon: "shield-alert",
+                            titleEn: "Database Access Restricted",
+                            titleMm: "ဒေတာဘေ့စ် ဝင်ရောက်ခွင့် ကန့်သတ်ထားသည်",
+                            descEn: "Firestore security rules blocked reading the projects collection. Please verify public read permissions.",
+                            descMm: "Firestore လုံခြုံရေးစည်းမျဉ်းများကြောင့် စီမံကိန်းအချက်အလက်များကို ဖတ်ရှု၍မရပါ။"
+                        };
+                    }
+
+                    if (code.includes("not-found")) {
+                        return {
+                            code: "404 • NOT_FOUND",
+                            icon: "file-question",
+                            titleEn: "Projects Resource Not Found",
+                            titleMm: "စီမံကိန်း အရင်းအမြစ်ကို ရှာမတွေ့ပါ",
+                            descEn: "The requested database collection could not be located (404). Please check your Firestore configuration.",
+                            descMm: "တောင်းဆိုထားသော ဒေတာဘေ့စ် အရင်းအမြစ်ကို ရှာမတွေ့ပါ (404)။"
+                        };
+                    }
+
+                    return {
+                        code: "500 • DATABASE_ERROR",
+                        icon: "database-zap",
+                        titleEn: "Unable to Load Deployments",
+                        titleMm: "စီမံကိန်းများကို ရယူ၍မရပါ",
+                        descEn: "A database or service error occurred while syncing live projects. Please retry in a moment.",
+                        descMm: "စီမံကိန်းများကို ဒေတာဘေ့စ်မှ ရယူနေစဉ် အမှားအယွင်းတစ်ခု ဖြစ်ပွားခဲ့ပါသည်။ ခဏအကြာတွင် ထပ်မံကြိုးစားပါ။"
+                    };
+                }
+
+                async function fetchProjects() {
+                    const reqId = ++activeRequestId;
+                    clearTimeout(slowTimer);
+                    slowBanner?.classList.remove("is-visible");
+
+                    if (!navigator.onLine) {
+                        renderState(classifyError({ message: "offline" }));
+                        return;
+                    }
+
+                    renderSkeletons();
+
+                    slowTimer = setTimeout(() => {
+                        if (reqId === activeRequestId) {
+                            applyDynamicLang();
+                            slowBanner?.classList.add("is-visible");
+                        }
+                    }, SLOW_THRESHOLD_MS);
+
+                    try {
+                        const q = query(collection(db, "projects"), orderBy("order", "asc"));
+                        const timeoutPromise = new Promise((_, reject) =>
+                            setTimeout(() => reject({ code: "timeout", message: "Request timed out" }), FETCH_TIMEOUT_MS)
+                        );
+
+                        const snapshot = await Promise.race([getDocs(q), timeoutPromise]);
+                        if (reqId !== activeRequestId) return;
+
+                        clearTimeout(slowTimer);
+                        slowBanner?.classList.remove("is-visible");
+
+                        const projects = snapshot.docs.map((d) => ({ id: d.id, ...d.data() }));
+
+                        if (projects.length === 0) {
+                            renderState({
+                                code: "404 • NO_PROJECTS",
+                                icon: "folder-open",
+                                titleEn: "No Published Deployments Yet",
+                                titleMm: "ထုတ်ဝေထားသော စီမံကိန်းများ မရှိသေးပါ",
+                                descEn: "There are currently no projects in the database. Publish your first deployment from the Admin Studio to see it appear here.",
+                                descMm: "လက်ရှိတွင် ဒေတာဘေ့စ်၌ စီမံကိန်းများ မရှိသေးပါ။ Admin Studio မှ စီမံကိန်းအသစ် ထည့်သွင်းပြီးနောက် ဤနေရာတွင် ကြည့်ရှုနိုင်ပါသည်။"
+                            });
+                            return;
+                        }
+
+                        renderProjects(projects);
+                    } catch (err) {
+                        if (reqId !== activeRequestId) return;
+                        clearTimeout(slowTimer);
+                        slowBanner?.classList.remove("is-visible");
+                        renderState(classifyError(err));
+                    }
+                }
+
+                slowRetryBtn?.addEventListener("click", () => fetchProjects());
+
+                window.addEventListener("online", () => {
+                    if (track.querySelector(".hzp-state-card")) fetchProjects();
+                });
+
+                fetchProjects();
+            </script>
         </section>
 
         <section id="specialization"
@@ -5119,7 +5570,6 @@ Happy coding!
         }
 
         setupCarousel('news-track', 'news-prev', 'news-next', '.news-card');
-        setupCarousel('projects-track', 'projects-prev', 'projects-next', '#projects-track .glass-card');
 
         const contactForm = document.getElementById('direct-email-form');
         if (contactForm) {
@@ -5675,8 +6125,8 @@ Wishing you a great day and happy coding!
 If you'd like to collaborate or discuss a project,
 I'd be happy to hear from you.
 
-Portfolio: https://htetzawpaing.site
-Company:   https://myancode.com
+Portfolio: https://www.htetzawpaing.site
+Company:   https://www.myancode.com
 Email:     contact@htetzawpaing.site | hello@myancode.com
 Phone:     +95 9 4567 51 882 | +95 9 944 86 1000
 
