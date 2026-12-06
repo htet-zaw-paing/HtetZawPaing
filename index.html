@@ -136,8 +136,7 @@ Happy coding!
         .hero-reveal-card__dot { box-shadow: none; }
     }
 
-    /* Local lower-body registration: keep the landmark-accurate face transform intact,
-       then feather a shoulder-aligned copy of the same embedded artwork into the torso. */
+    
     #home .hero-cyber-layer { will-change: auto; }
     #home .hero-cyber-layer > img:not(.hero-cyber-body-fit) {
         -webkit-mask-image: linear-gradient(to bottom, #fff 0%, #fff 56%, rgba(255,255,255,.5) 63%, transparent 72%, transparent 100%);
@@ -3186,7 +3185,7 @@ Happy coding!
             }
         }
 
-        /* Full-width cookie consent bar */
+        
         #cookie-consent {
             box-sizing: border-box !important;
             left: 0 !important;
@@ -3552,7 +3551,7 @@ Happy coding!
         #home .hero-gotham-extension::after { opacity: 0.18; }
     }
 
-    /* Local lower-body registration: face stays on the face-fit transform; the same embedded artwork is feathered into a shoulder-fit transform below. */
+    
     #home .hero-cyber-layer { will-change: auto; }
     #home .hero-cyber-layer > img:not(.hero-cyber-body-fit) {
         -webkit-mask-image: linear-gradient(to bottom, #fff 0%, #fff 56%, rgba(255,255,255,.5) 63%, transparent 72%, transparent 100%);
@@ -3572,6 +3571,66 @@ Happy coding!
     }
 
 </style>
+
+
+    <style>
+        
+        #preloader {
+            opacity: 1;
+            transition: visibility 0s linear 0.9s, opacity 0.2s ease;
+        }
+
+        body.page-exit #preloader,
+        body.page-exit.system-ready #preloader {
+            display: flex !important;
+            visibility: visible !important;
+            opacity: 1;
+            pointer-events: auto;
+            transition: none;
+        }
+
+        body.page-exit.system-ready .curtain-top,
+        body.page-exit .curtain-top {
+            transform: translateY(0) !important;
+            transition: transform 0.52s cubic-bezier(0.76, 0, 0.24, 1) !important;
+        }
+
+        body.page-exit.system-ready .curtain-bottom,
+        body.page-exit .curtain-bottom {
+            transform: translateY(0) !important;
+            transition: transform 0.52s cubic-bezier(0.76, 0, 0.24, 1) !important;
+        }
+
+        body.page-exit .curtain-seam {
+            width: 100%;
+            height: 2px;
+            opacity: 1;
+            background: var(--accent);
+            box-shadow: 0 0 24px var(--accent), 0 0 10px #fff;
+            transition: width 0.32s ease, opacity 0.18s ease 0.34s;
+        }
+
+        body.page-exit .loader-terminal {
+            opacity: 0;
+            transform: scale(0.86) translateY(8px);
+            filter: blur(4px);
+            transition: opacity 0.22s ease, transform 0.3s ease, filter 0.22s ease;
+        }
+
+        body.page-exit #main-content-wrapper {
+            pointer-events: none;
+            user-select: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            body.page-exit .curtain-top,
+            body.page-exit .curtain-bottom,
+            body.page-exit .curtain-seam {
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+    </style>
 </head>
 
 <body class="relative min-h-screen flex flex-col">
@@ -4033,7 +4092,7 @@ Happy coding!
                     opacity: 1;
                 }
 
-                /* High-Visibility View Detail Button (All 6 Themes) */
+                
                 #projects a.hzp-view-detail-btn {
                     display: inline-flex;
                     align-items: center;
@@ -4068,7 +4127,7 @@ Happy coding!
                     box-shadow: 0 12px 24px -8px rgba(255, 255, 255, 0.35);
                 }
 
-                /* Gotham */
+                
                 html[data-theme="gotham"] #projects a.hzp-view-detail-btn {
                     background: #ffffff !important;
                     color: #000000 !important;
@@ -4085,7 +4144,7 @@ Happy coding!
                     box-shadow: 2px 2px 0 rgba(255, 255, 255, 0.4) !important;
                 }
 
-                /* PanyCandy */
+                
                 html[data-theme="panycandy"] #projects a.hzp-view-detail-btn {
                     background: var(--accent) !important;
                     color: #000000 !important;
@@ -4102,7 +4161,7 @@ Happy coding!
                     box-shadow: 2px 2px 0 var(--bg-lime) !important;
                 }
 
-                /* Glassortcele */
+                
                 html[data-theme="glassortcele"] #projects a.hzp-view-detail-btn {
                     background: rgba(0, 242, 254, 0.18) !important;
                     color: #ffffff !important;
@@ -4119,7 +4178,7 @@ Happy coding!
                     box-shadow: 0 10px 28px rgba(0, 242, 254, 0.45) !important;
                 }
 
-                /* Offoto */
+                
                 html[data-theme="offoto"] #projects a.hzp-view-detail-btn {
                     background: #007aff !important;
                     color: #ffffff !important;
@@ -4135,7 +4194,7 @@ Happy coding!
                     transform: translateY(-2px) !important;
                 }
 
-                /* Arancia */
+                
                 html[data-theme="arancia"] #projects a.hzp-view-detail-btn {
                     background: #ff9f43 !important;
                     color: #ffffff !important;
@@ -4257,7 +4316,7 @@ Happy coding!
                     </div>
                 </div>
 
-                <!-- Slow Connection Notice -->
+                
                 <div id="projects-slow-banner" class="hzp-slow-banner" role="status" aria-live="polite">
                     <div class="flex items-center gap-3">
                         <i data-lucide="wifi" class="w-4 h-4 text-[#d2fc2a] shrink-0"></i>
@@ -4275,7 +4334,7 @@ Happy coding!
                 <div class="overflow-hidden reveal-element reveal-up" style="transition-delay: 0.2s;">
                     <div id="projects-track"
                         class="flex gap-6 md:gap-10 transition-transform duration-[1.0s] ease-[cubic-bezier(0.22,1,0.36,1)]">
-                        <!-- Initial Content Skeleton Loader (launches immediately before Firestore resolves) -->
+                        
                         <div class="project-skeleton-card glass-card w-full md:w-[calc(50%-1.25rem)] flex-shrink-0 flex flex-col p-2" aria-hidden="true">
                             <div class="h-64 md:h-[400px] rounded-[1.2rem] hzp-skel-block"></div>
                             <div class="p-6 md:p-8 flex flex-col flex-grow gap-5">
@@ -4325,7 +4384,7 @@ Happy coding!
                 </div>
             </div>
 
-            <!-- Dynamic Firestore Sync, Lazy Image Hydration & Error Handling for #projects -->
+            
             <script type="module">
                 import { initializeApp, getApps } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
                 import { getFirestore, collection, getDocs, query, orderBy } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
@@ -5027,7 +5086,7 @@ Happy coding!
                             </div>
                         </a>
 
-                        <a href="mailto:contact@htetzawpaing.site" class="flex items-center gap-6 group w-max">
+                        <a href="/cdn-cgi/l/email-protection#eb8884859f8a889fab839f8e9f918a9c9b8a82858cc598829f8e" class="flex items-center gap-6 group w-max">
                             <div
                                 class="w-14 h-14 rounded-2xl flex items-center justify-center border border-[rgba(210,252,42,0.2)] text-[#d2fc2a] group-hover:bg-[#d2fc2a] group-hover:text-[#111] group-hover:scale-110 group-hover:-translate-y-1 transition-all duration-400 var(--ease-bounce) shadow-sm">
                                 <i data-lucide="mail" class="w-5 h-5"></i>
@@ -5036,7 +5095,7 @@ Happy coding!
                                 <p class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#666] mb-1.5 transition-colors group-hover:text-[#d2fc2a]"
                                     data-en="Email" data-mm="အီးမေးလ်">Email</p>
                                 <p class="text-lg md:text-xl font-black tracking-widest text-white break-all">
-                                    contact@htetzawpaing.site</p>
+                                    <span class="__cf_email__" data-cfemail="583b37362c393b2c18302c3d2c22392f283931363f762b312c3d">[email&#160;protected]</span></p>
                             </div>
                         </a>
                     </div>
@@ -5099,7 +5158,7 @@ Happy coding!
         </div>
     </div>
 
-    <script>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
         let lenis = { raf() {} };
         window.hzpStartLenis = () => {
             if (typeof Lenis === 'undefined') return;
@@ -5269,6 +5328,10 @@ Happy coding!
         let lastHeight = NaN;
 
         function raf(time) {
+            if (document.hidden) {
+                requestAnimationFrame(raf);
+                return;
+            }
             lenis.raf(time);
 
             if (Math.abs(mouseX - glowX) > 0.05 || Math.abs(mouseY - glowY) > 0.05) {
@@ -5895,7 +5958,7 @@ Happy coding!
             const sourceImage = layer?.querySelector('img:not(.hero-cyber-body-fit)');
             if (!portrait || !layer || !sourceImage) return;
 
-            // Reuse the exact embedded source URL; only its lower-body CSS transform differs.
+
             if (!layer.querySelector('.hero-cyber-body-fit')) {
                 const bodyFit = sourceImage.cloneNode(false);
                 bodyFit.removeAttribute('id');
@@ -6020,7 +6083,7 @@ Happy coding!
                 pointerInside = false;
                 if (!reduceMotion && bounds.width && bounds.height) {
                     seedIdleSpots(lastFocus, performance.now());
-                    // Paint the departure point immediately, then let the multiple spots travel outward.
+
                     applyMasks(spots.map(makeSpotMask));
                 } else {
                     applyMasks();
@@ -6108,6 +6171,97 @@ Happy coding!
             if (!reduceMotion) schedule();
         })();
     </script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65dbe560a00b444',t:'MTc5NjU4NTgyOA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65dbe560a00b444',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+
+    <script>
+        (() => {
+            'use strict';
+
+            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const pageExitDuration = reduceMotion ? 0 : 540;
+            const sameOrigin = location.origin;
+            let navigating = false;
+
+            const isSafePageLink = (anchor, event) => {
+                if (!anchor || !anchor.href || navigating) return false;
+                if (event && (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) return false;
+                if (anchor.target && anchor.target !== '_self') return false;
+                if (anchor.hasAttribute('download')) return false;
+                if (anchor.dataset.noTransition !== undefined) return false;
+                if (anchor.closest('[data-no-transition]')) return false;
+
+                let url;
+                try { url = new URL(anchor.href, location.href); } catch { return false; }
+                if (url.origin !== sameOrigin) return false;
+                if (url.protocol !== 'http:' && url.protocol !== 'https:') return false;
+                if (url.pathname === location.pathname && url.search === location.search) return false;
+                return true;
+            };
+
+            const prefetch = anchor => {
+                if (!anchor || anchor.dataset.hzpPrefetched) return;
+                let url;
+                try { url = new URL(anchor.href, location.href); } catch { return; }
+                if (url.origin !== sameOrigin || url.protocol === 'mailto:' || url.protocol === 'tel:') return;
+                const link = document.createElement('link');
+                link.rel = 'prefetch';
+                link.as = 'document';
+                link.href = url.href;
+                document.head.appendChild(link);
+                anchor.dataset.hzpPrefetched = 'true';
+            };
+
+            document.addEventListener('pointerover', event => {
+                const anchor = event.target.closest?.('a[href]');
+                if (anchor && isSafePageLink(anchor)) prefetch(anchor);
+            }, { passive: true });
+
+            document.addEventListener('click', event => {
+                const anchor = event.target.closest?.('a[href]');
+                if (!isSafePageLink(anchor, event)) return;
+
+                event.preventDefault();
+                navigating = true;
+                document.documentElement.classList.add('is-page-transitioning');
+                document.body.classList.add('page-exit');
+                document.body.setAttribute('aria-busy', 'true');
+
+                window.setTimeout(() => window.location.assign(anchor.href), pageExitDuration);
+            }, { capture: true });
+
+
+
+            const startFastEntry = () => {
+                if (document.body.classList.contains('page-exit')) return;
+                document.body.classList.remove('is-booting');
+                document.body.classList.add('system-ready');
+                document.body.removeAttribute('aria-busy');
+            };
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', () => {
+                    window.setTimeout(startFastEntry, reduceMotion ? 0 : 90);
+                }, { once: true });
+            } else {
+                window.setTimeout(startFastEntry, reduceMotion ? 0 : 90);
+            }
+
+            window.addEventListener('pageshow', event => {
+                if (!event.persisted) return;
+                navigating = false;
+                document.documentElement.classList.remove('is-page-transitioning');
+                document.body.classList.remove('page-exit');
+                document.body.classList.add('system-ready');
+                document.body.removeAttribute('aria-busy');
+            });
+
+
+            document.addEventListener('visibilitychange', () => {
+                document.documentElement.classList.toggle('hzp-page-hidden', document.hidden);
+            }, { passive: true });
+        })();
+    </script>
+
 </body>
 
 </html>

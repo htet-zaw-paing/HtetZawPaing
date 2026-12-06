@@ -3910,7 +3910,67 @@ Happy coding!
             }
         }
 </style>
-    </head>
+    
+
+    <style>
+        /* HZP shared page transition/performance layer: preserves the original curtain design. */
+        #preloader {
+            opacity: 1;
+            transition: visibility 0s linear 0.9s, opacity 0.2s ease;
+        }
+
+        body.page-exit #preloader,
+        body.page-exit.system-ready #preloader {
+            display: flex !important;
+            visibility: visible !important;
+            opacity: 1;
+            pointer-events: auto;
+            transition: none;
+        }
+
+        body.page-exit.system-ready .curtain-top,
+        body.page-exit .curtain-top {
+            transform: translateY(0) !important;
+            transition: transform 0.52s cubic-bezier(0.76, 0, 0.24, 1) !important;
+        }
+
+        body.page-exit.system-ready .curtain-bottom,
+        body.page-exit .curtain-bottom {
+            transform: translateY(0) !important;
+            transition: transform 0.52s cubic-bezier(0.76, 0, 0.24, 1) !important;
+        }
+
+        body.page-exit .curtain-seam {
+            width: 100%;
+            height: 2px;
+            opacity: 1;
+            background: var(--accent);
+            box-shadow: 0 0 24px var(--accent), 0 0 10px #fff;
+            transition: width 0.32s ease, opacity 0.18s ease 0.34s;
+        }
+
+        body.page-exit .loader-terminal {
+            opacity: 0;
+            transform: scale(0.86) translateY(8px);
+            filter: blur(4px);
+            transition: opacity 0.22s ease, transform 0.3s ease, filter 0.22s ease;
+        }
+
+        body.page-exit #main-content-wrapper {
+            pointer-events: none;
+            user-select: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            body.page-exit .curtain-top,
+            body.page-exit .curtain-bottom,
+            body.page-exit .curtain-seam {
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+    </style>
+</head>
 
 <body class="relative min-h-screen flex flex-col">
 
@@ -4878,6 +4938,10 @@ Happy coding!
         resizeHeroParticles();
 
         function raf(time) {
+            if (document.hidden) {
+                requestAnimationFrame(raf);
+                return;
+            }
             lenis.raf(time);
 
             glowX += (mouseX - glowX) * 0.15;
@@ -5496,6 +5560,94 @@ Happy coding!
             document.getElementById('cookie-consent-accept')?.addEventListener('click', acceptCookieConsent);
         }
     </script>
+
+
+    <script>
+        (() => {
+            'use strict';
+
+            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const pageExitDuration = reduceMotion ? 0 : 540;
+            const sameOrigin = location.origin;
+            let navigating = false;
+
+            const isSafePageLink = (anchor, event) => {
+                if (!anchor || !anchor.href || navigating) return false;
+                if (event && (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) return false;
+                if (anchor.target && anchor.target !== '_self') return false;
+                if (anchor.hasAttribute('download')) return false;
+                if (anchor.dataset.noTransition !== undefined) return false;
+                if (anchor.closest('[data-no-transition]')) return false;
+
+                let url;
+                try { url = new URL(anchor.href, location.href); } catch { return false; }
+                if (url.origin !== sameOrigin) return false;
+                if (url.protocol !== 'http:' && url.protocol !== 'https:') return false;
+                if (url.pathname === location.pathname && url.search === location.search) return false;
+                return true;
+            };
+
+            const prefetch = anchor => {
+                if (!anchor || anchor.dataset.hzpPrefetched) return;
+                let url;
+                try { url = new URL(anchor.href, location.href); } catch { return; }
+                if (url.origin !== sameOrigin || url.protocol === 'mailto:' || url.protocol === 'tel:') return;
+                const link = document.createElement('link');
+                link.rel = 'prefetch';
+                link.as = 'document';
+                link.href = url.href;
+                document.head.appendChild(link);
+                anchor.dataset.hzpPrefetched = 'true';
+            };
+
+            document.addEventListener('pointerover', event => {
+                const anchor = event.target.closest?.('a[href]');
+                if (anchor && isSafePageLink(anchor)) prefetch(anchor);
+            }, { passive: true });
+
+            document.addEventListener('click', event => {
+                const anchor = event.target.closest?.('a[href]');
+                if (!isSafePageLink(anchor, event)) return;
+
+                event.preventDefault();
+                navigating = true;
+                document.documentElement.classList.add('is-page-transitioning');
+                document.body.classList.add('page-exit');
+                document.body.setAttribute('aria-busy', 'true');
+
+                window.setTimeout(() => window.location.assign(anchor.href), pageExitDuration);
+            }, { capture: true });
+
+            const startFastEntry = () => {
+                if (document.body.classList.contains('page-exit')) return;
+                document.body.classList.remove('is-booting');
+                document.body.classList.add('system-ready');
+                document.body.removeAttribute('aria-busy');
+            };
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', () => {
+                    window.setTimeout(startFastEntry, reduceMotion ? 0 : 90);
+                }, { once: true });
+            } else {
+                window.setTimeout(startFastEntry, reduceMotion ? 0 : 90);
+            }
+
+            window.addEventListener('pageshow', event => {
+                if (!event.persisted) return;
+                navigating = false;
+                document.documentElement.classList.remove('is-page-transitioning');
+                document.body.classList.remove('page-exit');
+                document.body.classList.add('system-ready');
+                document.body.removeAttribute('aria-busy');
+            });
+
+            document.addEventListener('visibilitychange', () => {
+                document.documentElement.classList.toggle('hzp-page-hidden', document.hidden);
+            }, { passive: true });
+        })();
+    </script>
+
 </body>
 
 </html>

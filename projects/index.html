@@ -2348,10 +2348,7 @@ Happy coding!
             background-size: 220% 100%;
         }
 
-        /* ============================================================
-           EDITORIAL PROJECT SHOWCASE (Standard 2-Column & Flagship)
-           Scoped exclusively to #projects-list for all 6 themes
-           ============================================================ */
+        
         #projects-list .ps-section {
             position: relative;
             padding: 4.5rem 1.25rem;
@@ -2494,7 +2491,7 @@ Happy coding!
             }
         }
 
-        /* Clean, icon-free Key Features */
+        
         #projects-list .ps-features-wrap {
             padding-top: 1.25rem;
             border-top: 1px solid rgba(255, 255, 255, 0.1);
@@ -2550,7 +2547,7 @@ Happy coding!
             font-weight: 500;
         }
 
-        /* Flagship Layout — Full-Width Hero Banner with Dark Bottom Gradient */
+        
         #projects-list .ps-flagship-wrap {
             display: flex;
             flex-direction: column;
@@ -2670,7 +2667,7 @@ Happy coding!
             box-shadow: none !important;
         }
 
-        /* Tech Stack Tags */
+        
         #projects-list .ps-tags-row {
             display: flex;
             flex-wrap: wrap;
@@ -2691,7 +2688,7 @@ Happy coding!
             border: 1px solid rgba(255, 255, 255, 0.12);
         }
 
-        /* Clean, Frameless-Feel Media Viewport */
+        
         #projects-list .ps-media-viewport {
             width: 100%;
             border-radius: 20px;
@@ -2737,7 +2734,7 @@ Happy coding!
             transform: translateY(-2px);
         }
 
-        /* --- Theme: GOTHAM (Minimalist Monochrome Editorial) --- */
+        
         html[data-theme="gotham"] #projects-list .ps-section {
             border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
         }
@@ -2830,7 +2827,7 @@ Happy coding!
             stroke: #ffffff !important;
         }
 
-        /* --- Theme: PANYCANDY (Clean High-Contrast Editorial) --- */
+        
         html[data-theme="panycandy"] #projects-list .ps-section {
             border-top: 3px solid #000000 !important;
         }
@@ -2888,7 +2885,7 @@ Happy coding!
             box-shadow: 8px 8px 0 #000000 !important;
         }
 
-        /* --- Theme: GLASSORTCELE (Sleek Frosted Glass) --- */
+        
         html[data-theme="glassortcele"] #projects-list .ps-section {
             border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
         }
@@ -2926,7 +2923,7 @@ Happy coding!
             box-shadow: 0 24px 55px -20px rgba(0, 0, 0, 0.6) !important;
         }
 
-        /* --- Theme: OFFOTO (Clean Soft Neumorphic) --- */
+        
         html[data-theme="offoto"] #projects-list .ps-section {
             border-top: 1px solid rgba(163, 177, 198, 0.35) !important;
         }
@@ -2979,7 +2976,7 @@ Happy coding!
             box-shadow: 14px 14px 28px rgba(163, 177, 198, 0.65), -12px -12px 24px rgba(255, 255, 255, 0.85) !important;
         }
 
-        /* --- Theme: ARANCIA (Clean Soft Light Editorial) --- */
+        
         html[data-theme="arancia"] #projects-list .ps-section {
             border-top: 1px solid rgba(166, 180, 200, 0.35) !important;
         }
@@ -4069,7 +4066,7 @@ Happy coding!
             }
         }
 
-        /* Full-width cookie consent bar */
+        
         #cookie-consent {
             box-sizing: border-box !important;
             left: 0 !important;
@@ -4135,7 +4132,7 @@ Happy coding!
             }
         }
 
-        /* Hover visibility & contrast safeguards across all themes */
+        
         html:not([data-theme]) #menu-toggle:hover .menu-line-1,
         html:not([data-theme]) #menu-toggle:hover .menu-line-2,
         html:not([data-theme]) #menu-toggle:hover .menu-line-3 {
@@ -4255,7 +4252,259 @@ Happy coding!
             stroke: #ffffff !important;
         }
 </style>
-    </head>
+    
+
+    <style>
+        
+        #preloader {
+            opacity: 1;
+            transition: visibility 0s linear 0.9s, opacity 0.2s ease;
+        }
+
+        body.page-exit #preloader,
+        body.page-exit.system-ready #preloader {
+            display: flex !important;
+            visibility: visible !important;
+            opacity: 1;
+            pointer-events: auto;
+            transition: none;
+        }
+
+        body.page-exit.system-ready .curtain-top,
+        body.page-exit .curtain-top {
+            transform: translateY(0) !important;
+            transition: transform 0.52s cubic-bezier(0.76, 0, 0.24, 1) !important;
+        }
+
+        body.page-exit.system-ready .curtain-bottom,
+        body.page-exit .curtain-bottom {
+            transform: translateY(0) !important;
+            transition: transform 0.52s cubic-bezier(0.76, 0, 0.24, 1) !important;
+        }
+
+        body.page-exit .curtain-seam {
+            width: 100%;
+            height: 2px;
+            opacity: 1;
+            background: var(--accent);
+            box-shadow: 0 0 24px var(--accent), 0 0 10px #fff;
+            transition: width 0.32s ease, opacity 0.18s ease 0.34s;
+        }
+
+        body.page-exit .loader-terminal {
+            opacity: 0;
+            transform: scale(0.86) translateY(8px);
+            filter: blur(4px);
+            transition: opacity 0.22s ease, transform 0.3s ease, filter 0.22s ease;
+        }
+
+        body.page-exit #main-content-wrapper {
+            pointer-events: none;
+            user-select: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            body.page-exit .curtain-top,
+            body.page-exit .curtain-bottom,
+            body.page-exit .curtain-seam {
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+    </style>
+
+    <style id="hzp-header-visibility-layer">
+        
+        :root {
+            --hzp-header-surface: rgba(39, 42, 33, 0.94);
+            --hzp-header-fg: #ffffff;
+            --hzp-header-button: #ffffff;
+            --hzp-header-button-fg: #111111;
+            --hzp-header-hover: #d2fc2a;
+            --hzp-header-hover-fg: #111111;
+            --hzp-header-border: rgba(210, 252, 42, 0.55);
+            --hzp-header-panel: #272a21;
+        }
+        html[data-theme="gotham"] {
+            --hzp-header-surface: #000000;
+            --hzp-header-fg: #ffffff;
+            --hzp-header-button: #ffffff;
+            --hzp-header-button-fg: #000000;
+            --hzp-header-hover: #000000;
+            --hzp-header-hover-fg: #ffffff;
+            --hzp-header-border: #ffffff;
+            --hzp-header-panel: #000000;
+        }
+        html[data-theme="panycandy"] {
+            --hzp-header-surface: #ffffff;
+            --hzp-header-fg: #000000;
+            --hzp-header-button: #ffffff;
+            --hzp-header-button-fg: #000000;
+            --hzp-header-hover: #ffb703;
+            --hzp-header-hover-fg: #000000;
+            --hzp-header-border: #000000;
+            --hzp-header-panel: #ffffff;
+        }
+        html[data-theme="glassortcele"] {
+            --hzp-header-surface: rgba(15, 23, 42, 0.9);
+            --hzp-header-fg: #f8fafc;
+            --hzp-header-button: rgba(255, 255, 255, 0.1);
+            --hzp-header-button-fg: #f8fafc;
+            --hzp-header-hover: #00f2fe;
+            --hzp-header-hover-fg: #0f172a;
+            --hzp-header-border: rgba(0, 242, 254, 0.75);
+            --hzp-header-panel: #0f172a;
+        }
+        html[data-theme="offoto"] {
+            --hzp-header-surface: #e0e5ec;
+            --hzp-header-fg: #333333;
+            --hzp-header-button: #e0e5ec;
+            --hzp-header-button-fg: #333333;
+            --hzp-header-hover: #007aff;
+            --hzp-header-hover-fg: #ffffff;
+            --hzp-header-border: #007aff;
+            --hzp-header-panel: #e0e5ec;
+        }
+        html[data-theme="arancia"] {
+            --hzp-header-surface: #f0f4f8;
+            --hzp-header-fg: #2d3436;
+            --hzp-header-button: #f0f4f8;
+            --hzp-header-button-fg: #2d3436;
+            --hzp-header-hover: #ff9f43;
+            --hzp-header-hover-fg: #ffffff;
+            --hzp-header-border: #ff9f43;
+            --hzp-header-panel: #f0f4f8;
+        }
+
+        #main-nav { z-index: 100 !important; }
+        #main-nav #nav-inner {
+            color: var(--hzp-header-fg) !important;
+        }
+        #main-nav #nav-logo,
+        #main-nav #nav-logo span,
+        #main-nav #nav-inner > a:not(.btn-solid-lime):not(.btn-solid-white) {
+            color: var(--hzp-header-fg) !important;
+            text-shadow: none;
+        }
+        #main-nav #nav-inner > .btn-solid-lime,
+        #main-nav #nav-inner > .btn-solid-white,
+        #main-nav #theme-toggle-btn,
+        #main-nav #lang-toggle,
+        #main-nav #menu-toggle,
+        #main-nav #menu-toggle-desktop {
+            position: relative;
+            isolation: isolate;
+            color: var(--hzp-header-button-fg) !important;
+            background: var(--hzp-header-button) !important;
+            border: 2px solid var(--hzp-header-border) !important;
+            box-shadow: 4px 4px 0 color-mix(in srgb, var(--hzp-header-border) 65%, transparent) !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+            transition: color .25s ease, background-color .25s ease, border-color .25s ease, box-shadow .25s ease, transform .25s cubic-bezier(.34,1.56,.64,1) !important;
+        }
+        #main-nav #nav-inner > .btn-solid-lime:hover,
+        #main-nav #nav-inner > .btn-solid-white:hover,
+        #main-nav #theme-toggle-btn:hover,
+        #main-nav #lang-toggle:hover,
+        #main-nav #menu-toggle:hover,
+        #main-nav #menu-toggle-desktop:hover {
+            color: var(--hzp-header-hover-fg) !important;
+            background: var(--hzp-header-hover) !important;
+            border-color: var(--hzp-header-hover) !important;
+            box-shadow: 2px 2px 0 var(--hzp-header-border) !important;
+            transform: translate(2px, 2px) !important;
+        }
+        #main-nav #nav-inner button svg,
+        #main-nav #nav-inner button i,
+        #main-nav #nav-inner button svg * {
+            color: currentColor !important;
+            stroke: currentColor !important;
+            opacity: 1 !important;
+        }
+        #main-nav #nav-inner .menu-line-1,
+        #main-nav #nav-inner .menu-line-2,
+        #main-nav #nav-inner .menu-line-3 {
+            background-color: currentColor !important;
+        }
+        #main-nav #nav-inner .btn-solid-lime > *,
+        #main-nav #nav-inner .btn-solid-white > * {
+            color: inherit !important;
+        }
+
+        #main-nav #theme-dropdown {
+            background: var(--hzp-header-panel) !important;
+            border: 2px solid var(--hzp-header-border) !important;
+            box-shadow: 6px 6px 0 color-mix(in srgb, var(--hzp-header-border) 55%, transparent) !important;
+        }
+        #main-nav #theme-dropdown .theme-option {
+            color: var(--hzp-header-fg) !important;
+            background: transparent !important;
+            border: 0 !important;
+        }
+        #main-nav #theme-dropdown .theme-option:hover,
+        #main-nav #theme-dropdown .theme-option.active {
+            color: var(--hzp-header-hover-fg) !important;
+            background: var(--hzp-header-hover) !important;
+        }
+        #main-nav #theme-dropdown .theme-option svg,
+        #main-nav #theme-dropdown .theme-option i {
+            color: currentColor !important;
+            stroke: currentColor !important;
+        }
+
+        #mobile-menu {
+            background-color: var(--hzp-header-panel) !important;
+            color: var(--hzp-header-fg) !important;
+        }
+        #mobile-menu .mobile-nav-link {
+            color: var(--hzp-header-fg) !important;
+            text-shadow: none !important;
+        }
+        #mobile-menu .mobile-nav-link:hover,
+        #mobile-menu .mobile-nav-link:focus-visible,
+        #mobile-menu .mobile-nav-link.text-\[\#d2fc2a\] {
+            color: var(--hzp-header-hover) !important;
+        }
+        #mobile-menu #mobile-theme-toggle-btn,
+        #mobile-menu #mobile-lang-toggle,
+        #mobile-menu #menu-close {
+            color: var(--hzp-header-button-fg) !important;
+            background: var(--hzp-header-button) !important;
+            border: 2px solid var(--hzp-header-border) !important;
+            box-shadow: 4px 4px 0 color-mix(in srgb, var(--hzp-header-border) 65%, transparent) !important;
+        }
+        #mobile-menu #mobile-theme-toggle-btn:hover,
+        #mobile-menu #mobile-lang-toggle:hover,
+        #mobile-menu #menu-close:hover {
+            color: var(--hzp-header-hover-fg) !important;
+            background: var(--hzp-header-hover) !important;
+            border-color: var(--hzp-header-hover) !important;
+            box-shadow: 2px 2px 0 var(--hzp-header-border) !important;
+            transform: translate(2px, 2px) !important;
+        }
+        #mobile-menu #mobile-theme-dropdown .mobile-theme-option {
+            color: var(--hzp-header-fg) !important;
+            border-color: color-mix(in srgb, var(--hzp-header-border) 65%, transparent) !important;
+        }
+        #mobile-menu #mobile-theme-dropdown .mobile-theme-option:hover,
+        #mobile-menu #mobile-theme-dropdown .mobile-theme-option.active {
+            color: var(--hzp-header-hover-fg) !important;
+            background: var(--hzp-header-hover) !important;
+            border-color: var(--hzp-header-hover) !important;
+        }
+        #mobile-menu button svg,
+        #mobile-menu button i,
+        #mobile-menu button svg * {
+            color: currentColor !important;
+            stroke: currentColor !important;
+        }
+        @media (max-width: 767px) {
+            #main-nav #nav-inner { width: calc(100% - 24px) !important; }
+            #main-nav #menu-toggle { display: flex !important; opacity: 1 !important; visibility: visible !important; }
+        }
+    </style>
+
+</head>
 
 <body class="relative min-h-screen flex flex-col">
 
@@ -4446,8 +4695,7 @@ Happy coding!
                     style="left: 45%; animation-delay: -12s;">&gt;_</span>
                 <span class="code-symbol code-anim-1 text-2xl lg:text-4xl"
                     style="left: 65%; animation-delay: -2s;">()=&gt;</span>
-                <span class="code-symbol code-anim-2 text-xl lg:text-3xl" style="left: 85%; animation-delay: -8s;">/*
-                    */</span>
+                <span class="code-symbol code-anim-2 text-xl lg:text-3xl" style="left: 85%; animation-delay: -8s;"></span>
                 <span class="code-symbol code-anim-3 text-2xl lg:text-3xl"
                     style="left: 15%; animation-delay: -15s;">if()</span>
                 <span class="code-symbol code-anim-1 text-lg lg:text-2xl" style="left: 75%; animation-delay: -4s;">[
@@ -4897,6 +5145,10 @@ Happy coding!
         resizeHeroParticles();
 
         function raf(time) {
+            if (document.hidden) {
+                requestAnimationFrame(raf);
+                return;
+            }
             lenis.raf(time);
 
             glowX += (mouseX - glowX) * 0.15;
@@ -6088,6 +6340,98 @@ Happy coding!
 
         loadDynamicProjects();
     </script>
+
+
+    <script>
+        (() => {
+            'use strict';
+
+            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const pageExitDuration = reduceMotion ? 0 : 540;
+            const sameOrigin = location.origin;
+            let navigating = false;
+
+            const isSafePageLink = (anchor, event) => {
+                if (!anchor || !anchor.href || navigating) return false;
+                if (event && (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) return false;
+                if (anchor.target && anchor.target !== '_self') return false;
+                if (anchor.hasAttribute('download')) return false;
+                if (anchor.dataset.noTransition !== undefined) return false;
+                if (anchor.closest('[data-no-transition]')) return false;
+
+                let url;
+                try { url = new URL(anchor.href, location.href); } catch { return false; }
+                if (url.origin !== sameOrigin) return false;
+                if (url.protocol !== 'http:' && url.protocol !== 'https:') return false;
+                if (url.pathname === location.pathname && url.search === location.search) return false;
+                return true;
+            };
+
+            const prefetch = anchor => {
+                if (!anchor || anchor.dataset.hzpPrefetched) return;
+                let url;
+                try { url = new URL(anchor.href, location.href); } catch { return; }
+                if (url.origin !== sameOrigin || url.protocol === 'mailto:' || url.protocol === 'tel:') return;
+                const link = document.createElement('link');
+                link.rel = 'prefetch';
+                link.as = 'document';
+                link.href = url.href;
+                document.head.appendChild(link);
+                anchor.dataset.hzpPrefetched = 'true';
+            };
+
+            document.addEventListener('pointerover', event => {
+                const anchor = event.target.closest?.('a[href]');
+                if (anchor && isSafePageLink(anchor)) prefetch(anchor);
+            }, { passive: true });
+
+            window.addEventListener('click', event => {
+                const anchor = event.composedPath?.().find(node => node instanceof HTMLAnchorElement) || event.target.closest?.('a[href]');
+                if (!isSafePageLink(anchor, event)) return;
+
+                event.preventDefault();
+                event.stopImmediatePropagation();
+                navigating = true;
+                document.documentElement.classList.add('is-page-transitioning');
+                document.body.classList.add('page-exit');
+                document.body.setAttribute('aria-busy', 'true');
+
+                window.setTimeout(() => window.location.assign(anchor.href), pageExitDuration);
+            }, { capture: true });
+
+
+
+            const startFastEntry = () => {
+                if (document.body.classList.contains('page-exit')) return;
+                document.body.classList.remove('is-booting');
+                document.body.classList.add('system-ready');
+                document.body.removeAttribute('aria-busy');
+            };
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', () => {
+                    window.setTimeout(startFastEntry, reduceMotion ? 0 : 90);
+                }, { once: true });
+            } else {
+                window.setTimeout(startFastEntry, reduceMotion ? 0 : 90);
+            }
+
+            window.addEventListener('pageshow', event => {
+                if (!event.persisted) return;
+                navigating = false;
+                document.documentElement.classList.remove('is-page-transitioning');
+                document.body.classList.remove('page-exit');
+                document.body.classList.add('system-ready');
+                document.body.removeAttribute('aria-busy');
+            });
+
+
+            document.addEventListener('visibilitychange', () => {
+                document.documentElement.classList.toggle('hzp-page-hidden', document.hidden);
+            }, { passive: true });
+        })();
+    </script>
+
 </body>
 
 </html>

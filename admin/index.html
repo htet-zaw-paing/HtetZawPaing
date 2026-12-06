@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio Studio — Htet Zaw Paing</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="../me-favicon.png" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -48,7 +49,6 @@
             -moz-osx-font-smoothing: grayscale;
         }
 
-        /* Custom sleek scrollbars */
         ::-webkit-scrollbar {
             width: 8px;
             height: 8px;
@@ -64,7 +64,6 @@
             background: rgba(148, 163, 184, 0.45);
         }
 
-        /* Smooth form inputs */
         .studio-input {
             width: 100%;
             border-radius: 0.75rem;
@@ -114,10 +113,10 @@
 </head>
 <body class="min-h-screen bg-canvas-light dark:bg-canvas-dark text-slate-800 dark:text-slate-200 transition-colors duration-200">
 
-    <!-- Toast Notification Container -->
+    
     <div id="toast-container" class="fixed top-5 right-5 z-50 flex flex-col gap-2.5 max-w-sm w-full pointer-events-none"></div>
 
-    <!-- Custom Delete Confirmation Modal -->
+    
     <div id="delete-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm p-4">
         <div class="bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-white/10 rounded-2xl max-w-md w-full p-6 shadow-2xl space-y-5">
             <div class="flex items-start gap-4">
@@ -142,7 +141,7 @@
         </div>
     </div>
 
-    <!-- ==================== LOGIN VIEW ==================== -->
+    
     <section id="login-view" class="min-h-screen flex items-center justify-center p-6">
         <div class="w-full max-w-md bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-white/10 rounded-3xl p-8 md:p-10 shadow-xl space-y-7">
             <div class="space-y-2 text-center">
@@ -182,10 +181,10 @@
         </div>
     </section>
 
-    <!-- ==================== DASHBOARD VIEW ==================== -->
+    
     <div id="dashboard-view" class="hidden min-h-screen flex flex-col">
 
-        <!-- Sticky Top Navigation -->
+        
         <header class="sticky top-0 z-30 bg-surface-light/85 dark:bg-surface-dark/85 backdrop-blur-md border-b border-slate-200 dark:border-white/10">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
                 <div class="flex items-center gap-3">
@@ -217,13 +216,13 @@
             </div>
         </header>
 
-        <!-- Main Workspace -->
+        
         <main class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-                <!-- LEFT: Project Editor Form (7 cols) -->
+                
                 <div class="lg:col-span-7 space-y-6">
-                    <!-- Form Header Bar -->
+                    
                     <div class="flex items-center justify-between">
                         <div>
                             <h2 id="form-heading" class="text-xl font-bold text-slate-900 dark:text-white">Create New Project</h2>
@@ -238,7 +237,7 @@
                     <form id="project-form" novalidate class="space-y-6">
                         <input type="hidden" id="project-id">
 
-                        <!-- Card 1: Core Identity & Layout -->
+                        
                         <div class="bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-white/10 rounded-2xl p-6 space-y-5 shadow-sm">
                             <div class="flex items-center gap-2.5 pb-3 border-b border-slate-100 dark:border-white/5">
                                 <span class="w-6 h-6 rounded-lg bg-accent/15 text-accent-dark dark:text-accent text-xs font-bold flex items-center justify-center">1</span>
@@ -263,7 +262,7 @@
                                 </div>
                             </div>
 
-                            <!-- Bilingual Tabs for Copy -->
+                            
                             <div class="pt-2 space-y-4">
                                 <div class="flex items-center justify-between">
                                     <span class="text-xs font-medium text-slate-600 dark:text-slate-400">Bilingual Content</span>
@@ -277,7 +276,7 @@
                                     </div>
                                 </div>
 
-                                <!-- EN Fields -->
+                                
                                 <div id="lang-panel-en" class="space-y-4">
                                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                         <div class="space-y-1.5">
@@ -295,7 +294,7 @@
                                     </div>
                                 </div>
 
-                                <!-- MM Fields -->
+                                
                                 <div id="lang-panel-mm" class="hidden space-y-4">
                                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                         <div class="space-y-1.5">
@@ -315,7 +314,7 @@
                             </div>
                         </div>
 
-                        <!-- Card 2: Key Features & Tech Tags -->
+                        
                         <div class="bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-white/10 rounded-2xl p-6 space-y-5 shadow-sm">
                             <div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-white/5">
                                 <div class="flex items-center gap-2.5">
@@ -339,10 +338,10 @@
                                 </div>
                             </div>
 
-                            <!-- Dynamic Feature Rows -->
+                            
                             <div id="features-container" class="space-y-2.5"></div>
 
-                            <!-- Interactive Tag Builder -->
+                            
                             <div class="pt-3 border-t border-slate-100 dark:border-white/5 space-y-2.5">
                                 <label for="tag-input" class="block text-xs font-medium text-slate-600 dark:text-slate-400">Technology Tags</label>
                                 <div class="flex gap-2">
@@ -355,7 +354,7 @@
                             </div>
                         </div>
 
-                        <!-- Card 3: Media Gallery -->
+                        
                         <div class="bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-white/10 rounded-2xl p-6 space-y-5 shadow-sm">
                             <div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-white/5">
                                 <div class="flex items-center gap-2.5">
@@ -367,7 +366,7 @@
                                 </button>
                             </div>
 
-                            <!-- Direct ImageKit Drag & Drop Uploader -->
+                            
                             <div id="imagekit-dropzone" class="group relative rounded-2xl border-2 border-dashed border-slate-300 dark:border-white/15 hover:border-accent-dark dark:hover:border-accent bg-slate-50/70 dark:bg-subtle-dark/50 p-6 text-center cursor-pointer transition-all">
                                 <input type="file" id="imagekit-file-input" accept="image/*" multiple class="hidden">
                                 <div class="flex flex-col items-center gap-2 pointer-events-none">
@@ -383,7 +382,7 @@
                                 </div>
                             </div>
 
-                            <!-- Upload Progress Bar -->
+                            
                             <div id="upload-progress-wrap" class="hidden space-y-2 p-3.5 rounded-xl bg-slate-50 dark:bg-subtle-dark border border-slate-200 dark:border-white/10">
                                 <div class="flex items-center justify-between text-xs">
                                     <span id="upload-status-text" class="font-medium text-slate-700 dark:text-slate-200">Uploading to ImageKit...</span>
@@ -394,7 +393,7 @@
                                 </div>
                             </div>
 
-                            <!-- Single Image Adder (Optional URL Fallback) -->
+                            
                             <div class="flex gap-2">
                                 <input type="text" id="image-url-input" placeholder="Or paste an image URL / path manually..." class="studio-input font-mono text-xs">
                                 <button type="button" id="add-image-btn" class="px-4 rounded-xl bg-slate-100 dark:bg-subtle-dark border border-slate-200 dark:border-white/10 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-white/10 transition-colors shrink-0 flex items-center gap-1.5">
@@ -403,7 +402,7 @@
                                 </button>
                             </div>
 
-                            <!-- Optional Bulk Paste Box -->
+                            
                             <div id="bulk-images-box" class="hidden space-y-2 p-3.5 rounded-xl bg-slate-50 dark:bg-subtle-dark border border-slate-200 dark:border-white/5">
                                 <textarea id="bulk-images-textarea" rows="3" placeholder="Paste multiple image URLs or paths (one per line)..." class="studio-input font-mono text-xs"></textarea>
                                 <div class="flex justify-end gap-2">
@@ -413,14 +412,14 @@
                                 </div>
                             </div>
 
-                            <!-- Live Image Preview Grid -->
+                            
                             <div id="images-preview-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3"></div>
                             <p id="images-empty-hint" class="text-xs text-slate-400 dark:text-slate-500 text-center py-4 border border-dashed border-slate-200 dark:border-white/10 rounded-xl">
                                 No images added yet. Add at least 1 screenshot URL above.
                             </p>
                         </div>
 
-                        <!-- Submit Bar -->
+                        
                         <div class="flex items-center justify-end gap-3 pt-2">
                             <button type="submit" id="save-btn" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-accent-dark dark:bg-accent hover:opacity-90 text-white dark:text-slate-950 font-semibold text-sm shadow-lg shadow-accent/10 transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="check-circle-2" class="w-4 h-4"></i>
@@ -430,7 +429,7 @@
                     </form>
                 </div>
 
-                <!-- RIGHT: Published Projects Sidebar (5 cols) -->
+                
                 <aside class="lg:col-span-5 lg:sticky lg:top-24 space-y-5">
                     <div class="flex items-center justify-between">
                         <div class="flex items-center gap-2.5">
@@ -442,13 +441,13 @@
                         </button>
                     </div>
 
-                    <!-- Search Filter -->
+                    
                     <div class="relative">
                         <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
                         <input type="text" id="search-projects" placeholder="Search projects by title or tag..." class="studio-input !pl-10">
                     </div>
 
-                    <!-- Projects List -->
+                    
                     <div id="projects-admin-list" class="space-y-3 max-h-[calc(100vh-14rem)] overflow-y-auto pr-1">
                         <div class="p-8 text-center rounded-2xl border border-dashed border-slate-200 dark:border-white/10">
                             <p class="text-sm text-slate-400">Loading projects...</p>
@@ -543,9 +542,6 @@
 
         lucide.createIcons();
 
-        // ============================================================
-        // 3. THEME TOGGLE (Light / Dark Eye Comfort)
-        // ============================================================
         const savedTheme = localStorage.getItem("hzp_admin_theme") || "dark";
         document.documentElement.classList.toggle("dark", savedTheme === "dark");
 
@@ -554,9 +550,6 @@
             localStorage.setItem("hzp_admin_theme", isDark ? "dark" : "light");
         });
 
-        // ============================================================
-        // 4. TOAST NOTIFICATIONS
-        // ============================================================
         function showToast(message, type = "success") {
             const container = document.getElementById("toast-container");
             const toast = document.createElement("div");
@@ -579,9 +572,6 @@
             }, 3200);
         }
 
-        // ============================================================
-        // 5. BILINGUAL FORM TABS (EN / MM)
-        // ============================================================
         function switchLangTab(target) {
             document.querySelectorAll(".lang-tab-btn").forEach(b => {
                 const active = b.dataset.langTab === target;
@@ -597,9 +587,6 @@
             btn.addEventListener("click", () => switchLangTab(btn.dataset.langTab));
         });
 
-        // ============================================================
-        // 6. INTERACTIVE FEATURE BUILDER
-        // ============================================================
         function addFeatureRow(enVal = "", mmVal = "") {
             const row = document.createElement("div");
             row.className = "feature-row grid grid-cols-1 sm:grid-cols-11 gap-2 items-center p-2.5 rounded-xl bg-slate-50 dark:bg-subtle-dark/70 border border-slate-200/70 dark:border-white/5";
@@ -617,13 +604,9 @@
 
         document.getElementById("add-feature-btn").addEventListener("click", () => addFeatureRow());
 
-        // Start with 2 blank feature rows
         addFeatureRow();
         addFeatureRow();
 
-        // ============================================================
-        // 7. INTERACTIVE TAG CHIPS
-        // ============================================================
         function renderTags() {
             tagsList.innerHTML = formTags.map((tag, idx) => `
                 <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-accent/15 text-accent-dark dark:text-accent border border-accent/20">
@@ -661,28 +644,110 @@
             }
         });
 
-        // ============================================================
-        // 8. INTERACTIVE IMAGE GALLERY WITH PREVIEWS
-        // ============================================================
+        let draggedImageIndex = null;
+
+        function moveImage(fromIdx, toIdx) {
+            if (toIdx < 0 || toIdx >= formImages.length || fromIdx === toIdx) return;
+            const [moved] = formImages.splice(fromIdx, 1);
+            formImages.splice(toIdx, 0, moved);
+            renderImages();
+        }
+
         function renderImages() {
             imagesEmptyHint.classList.toggle("hidden", formImages.length > 0);
             imagesPreviewGrid.innerHTML = formImages.map((url, idx) => `
-                <div class="group relative aspect-[4/3] rounded-xl overflow-hidden bg-slate-100 dark:bg-subtle-dark border border-slate-200 dark:border-white/10">
-                    <img src="${escapeHtml(url)}" alt="Preview ${idx + 1}" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/400x300/1e2230/94a3b8?text=Invalid+Path'">
-                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
-                        <button type="button" data-remove-img="${idx}" class="w-8 h-8 rounded-lg bg-red-600 text-white flex items-center justify-center hover:bg-red-500 transition-colors" title="Remove image">
+                <div
+                    draggable="true"
+                    data-img-index="${idx}"
+                    class="img-drag-card group relative aspect-[4/3] rounded-xl overflow-hidden bg-slate-100 dark:bg-subtle-dark border border-slate-200 dark:border-white/10 cursor-grab active:cursor-grabbing transition-all duration-150 select-none"
+                >
+                    <img src="${escapeHtml(url)}" alt="Preview ${idx + 1}" draggable="false" class="w-full h-full object-cover pointer-events-none" onerror="this.src='https://placehold.co/400x300/1e2230/94a3b8?text=Invalid+Path'">
+
+                    
+                    <span class="absolute top-1.5 right-1.5 w-6 h-6 rounded-md bg-black/65 text-white/80 flex items-center justify-center pointer-events-none">
+                        <i data-lucide="grip-vertical" class="w-3.5 h-3.5"></i>
+                    </span>
+
+                    
+                    <div class="absolute inset-0 bg-black/55 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-1.5">
+                        <button type="button" data-move-left="${idx}" ${idx === 0 ? "disabled" : ""} class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/30 disabled:opacity-30 disabled:pointer-events-none text-white flex items-center justify-center transition-colors" title="Move left">
+                            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                        </button>
+                        <button type="button" data-remove-img="${idx}" class="w-8 h-8 rounded-lg bg-red-600 hover:bg-red-500 text-white flex items-center justify-center transition-colors" title="Remove image">
                             <i data-lucide="trash-2" class="w-4 h-4"></i>
                         </button>
+                        <button type="button" data-move-right="${idx}" ${idx === formImages.length - 1 ? "disabled" : ""} class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/30 disabled:opacity-30 disabled:pointer-events-none text-white flex items-center justify-center transition-colors" title="Move right">
+                            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                        </button>
                     </div>
-                    <span class="absolute bottom-1.5 left-1.5 px-1.5 py-0.5 rounded bg-black/70 text-[10px] font-mono text-white">#${idx + 1}</span>
+
+                    
+                    <span class="absolute bottom-1.5 left-1.5 px-1.5 py-0.5 rounded bg-black/75 text-[10px] font-mono ${idx === 0 ? 'text-accent font-semibold' : 'text-white'}">
+                        ${idx === 0 ? '#1 • Cover' : `#${idx + 1}`}
+                    </span>
                 </div>
             `).join("");
+
             lucide.createIcons({ nodes: [imagesPreviewGrid] });
 
+            imagesPreviewGrid.querySelectorAll("[data-move-left]").forEach(btn => {
+                btn.addEventListener("click", (e) => {
+                    e.stopPropagation();
+                    const idx = Number(btn.dataset.moveLeft);
+                    moveImage(idx, idx - 1);
+                });
+            });
+
+            imagesPreviewGrid.querySelectorAll("[data-move-right]").forEach(btn => {
+                btn.addEventListener("click", (e) => {
+                    e.stopPropagation();
+                    const idx = Number(btn.dataset.moveRight);
+                    moveImage(idx, idx + 1);
+                });
+            });
+
             imagesPreviewGrid.querySelectorAll("[data-remove-img]").forEach(btn => {
-                btn.addEventListener("click", () => {
+                btn.addEventListener("click", (e) => {
+                    e.stopPropagation();
                     formImages.splice(Number(btn.dataset.removeImg), 1);
                     renderImages();
+                });
+            });
+
+            imagesPreviewGrid.querySelectorAll(".img-drag-card").forEach(card => {
+                const idx = Number(card.dataset.imgIndex);
+
+                card.addEventListener("dragstart", (e) => {
+                    draggedImageIndex = idx;
+                    card.classList.add("opacity-40", "scale-95");
+                    e.dataTransfer.effectAllowed = "move";
+                    e.dataTransfer.setData("text/plain", String(idx));
+                });
+
+                card.addEventListener("dragover", (e) => {
+                    e.preventDefault();
+                    e.dataTransfer.dropEffect = "move";
+                    if (draggedImageIndex !== null && draggedImageIndex !== idx) {
+                        card.classList.add("ring-2", "ring-accent", "scale-[1.02]");
+                    }
+                });
+
+                card.addEventListener("dragleave", () => {
+                    card.classList.remove("ring-2", "ring-accent", "scale-[1.02]");
+                });
+
+                card.addEventListener("drop", (e) => {
+                    e.preventDefault();
+                    card.classList.remove("ring-2", "ring-accent", "scale-[1.02]");
+                    if (draggedImageIndex !== null && draggedImageIndex !== idx) {
+                        moveImage(draggedImageIndex, idx);
+                    }
+                    draggedImageIndex = null;
+                });
+
+                card.addEventListener("dragend", () => {
+                    draggedImageIndex = null;
+                    card.classList.remove("opacity-40", "scale-95");
                 });
             });
         }
@@ -719,9 +784,6 @@
             }
         });
 
-        // ============================================================
-        // 8B. DIRECT IMAGEKIT UPLOADER (Multi-file + Drag & Drop)
-        // ============================================================
         const dropzone = document.getElementById("imagekit-dropzone");
         const fileInput = document.getElementById("imagekit-file-input");
         const progressWrap = document.getElementById("upload-progress-wrap");
@@ -774,7 +836,6 @@
             let uploadedCount = 0;
 
             try {
-                // Get fresh Firebase ID token to prove admin identity to the Worker
                 const idToken = await currentUser.getIdToken();
 
                 for (let i = 0; i < files.length; i++) {
@@ -784,7 +845,6 @@
                     progressBar.style.width = `${Math.max(8, pct)}%`;
                     progressPct.textContent = `${pct}%`;
 
-                    // 1. Request a fresh one-time ImageKit signature for each file
                     const authRes = await fetch(IMAGEKIT_CONFIG.authEndpoint, {
                         method: "GET",
                         headers: { Authorization: `Bearer ${idToken}` }
@@ -797,7 +857,6 @@
 
                     const { token, expire, signature } = await authRes.json();
 
-                    // 2. Upload directly from browser to ImageKit
                     const formData = new FormData();
                     formData.append("file", file);
                     formData.append("fileName", file.name);
@@ -838,9 +897,6 @@
             }
         }
 
-        // ============================================================
-        // 9. AUTHENTICATION
-        // ============================================================
         onAuthStateChanged(auth, async (user) => {
             if (user && user.uid === ADMIN_UID) {
                 loginView.classList.add("hidden");
@@ -884,9 +940,6 @@
 
         document.getElementById("logout-btn").addEventListener("click", () => signOut(auth));
 
-        // ============================================================
-        // 10. FIRESTORE CRUD
-        // ============================================================
         async function loadProjects() {
             try {
                 const q = query(collection(db, "projects"), orderBy("order", "asc"));
@@ -963,7 +1016,6 @@
         searchInput.addEventListener("input", () => renderProjectsList(searchInput.value));
         document.getElementById("refresh-btn").addEventListener("click", loadProjects);
 
-        // Delete Modal Handlers
         function openDeleteModal(id, name) {
             pendingDeleteId = id;
             deleteProjectName.textContent = name || "this project";
@@ -991,7 +1043,6 @@
             }
         });
 
-        // Populate Form for Editing
         function populateForm(id) {
             const p = cachedProjects.find(item => item.id === id);
             if (!p) return;
@@ -1048,15 +1099,12 @@
 
         resetFormBtn.addEventListener("click", resetForm);
 
-        // Save / Update Project
         projectForm.addEventListener("submit", async (e) => {
             e.preventDefault();
 
-            // Commit any pending tag or manual image URL the user typed but didn't click "Add" on
             if (tagInput.value.trim()) addTagFromInput();
             if (imageUrlInput.value.trim()) addSingleImage();
 
-            // Custom validation so hidden tabs never silently block submission
             const requiredChecks = [
                 { id: "titleMain", label: "Project Name", tab: null },
                 { id: "badgeEn", label: "Category Badge (EN)", tab: "en" },
