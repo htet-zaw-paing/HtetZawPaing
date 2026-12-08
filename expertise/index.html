@@ -3051,19 +3051,19 @@ Happy coding!
         #home .hero-heading {
             position: relative;
             z-index: 2;
-            width: clamp(320px, 40vw, 590px);
+            width: 100%;
             max-width: 100%;
-            margin-top: clamp(-12rem, -13vw, -7rem) !important;
+            margin-top: 0 !important;
             padding: 0;
-            font-size: clamp(1rem, 1.75vw, 1.85rem);
-            line-height: 0.96;
-            letter-spacing: -0.045em;
+            font-size: clamp(2.6rem, 4.8vw, 5.1rem);
+            line-height: 1;
+            letter-spacing: -0.04em;
             text-shadow: 0 4px 22px rgba(0, 0, 0, 0.84), 0 1px 3px rgba(0, 0, 0, 0.98);
         }
 
         #home .hero-heading.hero-heading-mm {
-            width: clamp(320px, 40vw, 590px);
-            font-size: clamp(0.95rem, 1.45vw, 1.65rem);
+            width: 100%;
+            font-size: clamp(2.1rem, 4.2vw, 4.4rem);
         }
 
         #home .hero-heading-dynamic {
@@ -3099,18 +3099,6 @@ Happy coding!
         #home .hero-heading-dynamic {
             display: flex;
         }
-        #home .hero-heading + div {
-            bottom: clamp(-6.5rem, -22vw, -5.5rem) !important;
-        }
-        @media (max-width: 1023px) {
-            #home .hero-heading + div {
-                position: relative !important;
-                inset: auto !important;
-                width: 100%;
-                margin-top: clamp(2rem, 6vw, 3rem);
-                flex: 0 0 auto;
-            }
-        }
         @media (max-width: 768px) {
             #home .hero-heading {
                 width: min(92vw, 590px);
@@ -3120,7 +3108,6 @@ Happy coding!
             }
         }
 
-        /* Full-width cookie consent bar */
         #cookie-consent {
             box-sizing: border-box !important;
             left: 0 !important;
@@ -3185,11 +3172,111 @@ Happy coding!
                 min-height: 46px;
             }
         }
+
+        /* Hover visibility & contrast safeguards across all themes */
+        html:not([data-theme]) #menu-toggle:hover .menu-line-1,
+        html:not([data-theme]) #menu-toggle:hover .menu-line-2,
+        html:not([data-theme]) #menu-toggle:hover .menu-line-3 {
+            background-color: #111111 !important;
+        }
+
+        html[data-theme="gotham"] .btn-solid-lime:hover,
+        html[data-theme="gotham"] .btn-solid-white:hover,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white:hover,
+        html[data-theme="gotham"] #nav-inner #theme-toggle-btn:hover,
+        html[data-theme="gotham"] #nav-inner #lang-toggle:hover,
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #theme-toggle-btn:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #lang-toggle:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover,
+        html[data-theme="gotham"] #menu-close:hover,
+        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover,
+        html[data-theme="gotham"] #mobile-lang-toggle:hover {
+            background: #000000 !important;
+            color: #ffffff !important;
+            border: 1px solid #ffffff !important;
+        }
+
+        html[data-theme="gotham"] .btn-solid-lime:hover span,
+        html[data-theme="gotham"] .btn-solid-lime:hover i,
+        html[data-theme="gotham"] .btn-solid-lime:hover svg,
+        html[data-theme="gotham"] .btn-solid-white:hover span,
+        html[data-theme="gotham"] .btn-solid-white:hover i,
+        html[data-theme="gotham"] .btn-solid-white:hover svg,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover span,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover i,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover svg,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover span,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover i,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime:hover span,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white:hover span,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white:hover svg,
+        html[data-theme="gotham"] #nav-inner #theme-toggle-btn:hover svg,
+        html[data-theme="gotham"] #nav-inner #lang-toggle:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #theme-toggle-btn:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #lang-toggle:hover svg,
+        html[data-theme="gotham"] #menu-close:hover svg,
+        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover span,
+        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover svg,
+        html[data-theme="gotham"] #mobile-lang-toggle:hover span,
+        html[data-theme="gotham"] #mobile-lang-toggle:hover svg {
+            color: #ffffff !important;
+            stroke: #ffffff !important;
+        }
+
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-1,
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-2,
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-3,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-1,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-2,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-3,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover .menu-line-1,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover .menu-line-2,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover .menu-line-3,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover .menu-line-1,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover .menu-line-2,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover .menu-line-3 {
+            background-color: #ffffff !important;
+        }
+
+        html[data-theme="gotham"] .theme-option:hover,
+        html[data-theme="gotham"] .theme-option.active,
+        html[data-theme="gotham"] .mobile-theme-option:hover,
+        html[data-theme="gotham"] .mobile-theme-option.active,
+        html[data-theme="gotham"] footer a.group:hover > div:first-child {
+            background: #ffffff !important;
+            color: #000000 !important;
+        }
+
+        html[data-theme="panycandy"] .btn-solid-lime:hover,
+        html[data-theme="panycandy"] .btn-solid-white:hover {
+            color: #000000 !important;
+        }
+
+        html[data-theme="panycandy"] .btn-solid-lime:hover *,
+        html[data-theme="panycandy"] .btn-solid-white:hover * {
+            color: #000000 !important;
+            stroke: #000000 !important;
+        }
+
+        html[data-theme="arancia"] .btn-solid-lime:hover span,
+        html[data-theme="arancia"] .btn-solid-white:hover span,
+        html[data-theme="arancia"] .btn-solid-lime:hover svg,
+        html[data-theme="arancia"] .btn-solid-white:hover svg {
+            color: #ffffff !important;
+            stroke: #ffffff !important;
+        }
 </style>
     
 
     <style>
-        /* HZP shared page transition/performance layer: preserves the original curtain design. */
         #preloader {
             opacity: 1;
             transition: visibility 0s linear 0.9s, opacity 0.2s ease;
@@ -3247,197 +3334,6 @@ Happy coding!
 
     </style>
 
-    <style id="hzp-header-visibility-layer">
-        /* Shared header contrast and interaction contract for every portfolio theme. */
-        :root {
-            --hzp-header-surface: rgba(39, 42, 33, 0.94);
-            --hzp-header-fg: #ffffff;
-            --hzp-header-button: #ffffff;
-            --hzp-header-button-fg: #111111;
-            --hzp-header-hover: #d2fc2a;
-            --hzp-header-hover-fg: #111111;
-            --hzp-header-border: rgba(210, 252, 42, 0.55);
-            --hzp-header-panel: #272a21;
-        }
-        html[data-theme="gotham"] {
-            --hzp-header-surface: #000000;
-            --hzp-header-fg: #ffffff;
-            --hzp-header-button: #ffffff;
-            --hzp-header-button-fg: #000000;
-            --hzp-header-hover: #000000;
-            --hzp-header-hover-fg: #ffffff;
-            --hzp-header-border: #ffffff;
-            --hzp-header-panel: #000000;
-        }
-        html[data-theme="panycandy"] {
-            --hzp-header-surface: #ffffff;
-            --hzp-header-fg: #000000;
-            --hzp-header-button: #ffffff;
-            --hzp-header-button-fg: #000000;
-            --hzp-header-hover: #ffb703;
-            --hzp-header-hover-fg: #000000;
-            --hzp-header-border: #000000;
-            --hzp-header-panel: #ffffff;
-        }
-        html[data-theme="glassortcele"] {
-            --hzp-header-surface: rgba(15, 23, 42, 0.9);
-            --hzp-header-fg: #f8fafc;
-            --hzp-header-button: rgba(255, 255, 255, 0.1);
-            --hzp-header-button-fg: #f8fafc;
-            --hzp-header-hover: #00f2fe;
-            --hzp-header-hover-fg: #0f172a;
-            --hzp-header-border: rgba(0, 242, 254, 0.75);
-            --hzp-header-panel: #0f172a;
-        }
-        html[data-theme="offoto"] {
-            --hzp-header-surface: #e0e5ec;
-            --hzp-header-fg: #333333;
-            --hzp-header-button: #e0e5ec;
-            --hzp-header-button-fg: #333333;
-            --hzp-header-hover: #007aff;
-            --hzp-header-hover-fg: #ffffff;
-            --hzp-header-border: #007aff;
-            --hzp-header-panel: #e0e5ec;
-        }
-        html[data-theme="arancia"] {
-            --hzp-header-surface: #f0f4f8;
-            --hzp-header-fg: #2d3436;
-            --hzp-header-button: #f0f4f8;
-            --hzp-header-button-fg: #2d3436;
-            --hzp-header-hover: #ff9f43;
-            --hzp-header-hover-fg: #ffffff;
-            --hzp-header-border: #ff9f43;
-            --hzp-header-panel: #f0f4f8;
-        }
-
-        #main-nav { z-index: 100 !important; }
-        #main-nav #nav-inner {
-            color: var(--hzp-header-fg) !important;
-        }
-        #main-nav #nav-logo,
-        #main-nav #nav-logo span,
-        #main-nav #nav-inner > a:not(.btn-solid-lime):not(.btn-solid-white) {
-            color: var(--hzp-header-fg) !important;
-            text-shadow: none;
-        }
-        #main-nav #nav-inner > .btn-solid-lime,
-        #main-nav #nav-inner > .btn-solid-white,
-        #main-nav #theme-toggle-btn,
-        #main-nav #lang-toggle,
-        #main-nav #menu-toggle,
-        #main-nav #menu-toggle-desktop {
-            position: relative;
-            isolation: isolate;
-            color: var(--hzp-header-button-fg) !important;
-            background: var(--hzp-header-button) !important;
-            border: 2px solid var(--hzp-header-border) !important;
-            box-shadow: 4px 4px 0 color-mix(in srgb, var(--hzp-header-border) 65%, transparent) !important;
-            opacity: 1 !important;
-            visibility: visible !important;
-            transition: color .25s ease, background-color .25s ease, border-color .25s ease, box-shadow .25s ease, transform .25s cubic-bezier(.34,1.56,.64,1) !important;
-        }
-        #main-nav #nav-inner > .btn-solid-lime:hover,
-        #main-nav #nav-inner > .btn-solid-white:hover,
-        #main-nav #theme-toggle-btn:hover,
-        #main-nav #lang-toggle:hover,
-        #main-nav #menu-toggle:hover,
-        #main-nav #menu-toggle-desktop:hover {
-            color: var(--hzp-header-hover-fg) !important;
-            background: var(--hzp-header-hover) !important;
-            border-color: var(--hzp-header-hover) !important;
-            box-shadow: 2px 2px 0 var(--hzp-header-border) !important;
-            transform: translate(2px, 2px) !important;
-        }
-        #main-nav #nav-inner button svg,
-        #main-nav #nav-inner button i,
-        #main-nav #nav-inner button svg * {
-            color: currentColor !important;
-            stroke: currentColor !important;
-            opacity: 1 !important;
-        }
-        #main-nav #nav-inner .menu-line-1,
-        #main-nav #nav-inner .menu-line-2,
-        #main-nav #nav-inner .menu-line-3 {
-            background-color: currentColor !important;
-        }
-        #main-nav #nav-inner .btn-solid-lime > *,
-        #main-nav #nav-inner .btn-solid-white > * {
-            color: inherit !important;
-        }
-
-        #main-nav #theme-dropdown {
-            background: var(--hzp-header-panel) !important;
-            border: 2px solid var(--hzp-header-border) !important;
-            box-shadow: 6px 6px 0 color-mix(in srgb, var(--hzp-header-border) 55%, transparent) !important;
-        }
-        #main-nav #theme-dropdown .theme-option {
-            color: var(--hzp-header-fg) !important;
-            background: transparent !important;
-            border: 0 !important;
-        }
-        #main-nav #theme-dropdown .theme-option:hover,
-        #main-nav #theme-dropdown .theme-option.active {
-            color: var(--hzp-header-hover-fg) !important;
-            background: var(--hzp-header-hover) !important;
-        }
-        #main-nav #theme-dropdown .theme-option svg,
-        #main-nav #theme-dropdown .theme-option i {
-            color: currentColor !important;
-            stroke: currentColor !important;
-        }
-
-        #mobile-menu {
-            background-color: var(--hzp-header-panel) !important;
-            color: var(--hzp-header-fg) !important;
-        }
-        #mobile-menu .mobile-nav-link {
-            color: var(--hzp-header-fg) !important;
-            text-shadow: none !important;
-        }
-        #mobile-menu .mobile-nav-link:hover,
-        #mobile-menu .mobile-nav-link:focus-visible,
-        #mobile-menu .mobile-nav-link.text-\[\#d2fc2a\] {
-            color: var(--hzp-header-hover) !important;
-        }
-        #mobile-menu #mobile-theme-toggle-btn,
-        #mobile-menu #mobile-lang-toggle,
-        #mobile-menu #menu-close {
-            color: var(--hzp-header-button-fg) !important;
-            background: var(--hzp-header-button) !important;
-            border: 2px solid var(--hzp-header-border) !important;
-            box-shadow: 4px 4px 0 color-mix(in srgb, var(--hzp-header-border) 65%, transparent) !important;
-        }
-        #mobile-menu #mobile-theme-toggle-btn:hover,
-        #mobile-menu #mobile-lang-toggle:hover,
-        #mobile-menu #menu-close:hover {
-            color: var(--hzp-header-hover-fg) !important;
-            background: var(--hzp-header-hover) !important;
-            border-color: var(--hzp-header-hover) !important;
-            box-shadow: 2px 2px 0 var(--hzp-header-border) !important;
-            transform: translate(2px, 2px) !important;
-        }
-        #mobile-menu #mobile-theme-dropdown .mobile-theme-option {
-            color: var(--hzp-header-fg) !important;
-            border-color: color-mix(in srgb, var(--hzp-header-border) 65%, transparent) !important;
-        }
-        #mobile-menu #mobile-theme-dropdown .mobile-theme-option:hover,
-        #mobile-menu #mobile-theme-dropdown .mobile-theme-option.active {
-            color: var(--hzp-header-hover-fg) !important;
-            background: var(--hzp-header-hover) !important;
-            border-color: var(--hzp-header-hover) !important;
-        }
-        #mobile-menu button svg,
-        #mobile-menu button i,
-        #mobile-menu button svg * {
-            color: currentColor !important;
-            stroke: currentColor !important;
-        }
-        @media (max-width: 767px) {
-            #main-nav #nav-inner { width: calc(100% - 24px) !important; }
-            #main-nav #menu-toggle { display: flex !important; opacity: 1 !important; visibility: visible !important; }
-        }
-    </style>
-
 </head>
 
 <body class="relative min-h-screen flex flex-col">
@@ -3486,7 +3382,7 @@ Happy coding!
                         <button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="gotham">
                             Gotham <i data-lucide="check" class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]"></i>
                         </button>
-<button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="grenomint">
+                        <button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="grenomint">
                             Grenomint <i data-lucide="check" class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]"></i>
                         </button>
                         <button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="panycandy">
@@ -3661,26 +3557,22 @@ Happy coding!
                     </div>
 
                     <h1
-                        class="text-[clamp(3.2rem,8vw,7.5rem)] font-black uppercase leading-[0.9] tracking-tighter reveal-element reveal-scale w-full relative z-10 mb-2 md:mb-4 hero-heading">
+                        class="font-black uppercase leading-[0.98] tracking-tighter reveal-element reveal-scale w-full relative z-10 mb-6 md:mb-8 hero-heading">
                         <span class="block text-white hero-heading-static" data-en="EXPERTISE &" data-mm="ကျွမ်းကျင်မှုနှင့်">EXPERTISE
                             &</span>
                         <span
-                            class="flex justify-center items-center text-outline-accent font-serif-display font-black tracking-normal min-h-[1.1em] hero-heading-dynamic">
+                            class="flex justify-center items-center text-outline-accent font-serif-display font-black tracking-normal min-h-[1.15em] hero-heading-dynamic">
                             <span id="hero-typewriter">SKILLS MATRIX</span><span
                                 class="text-[var(--accent)] font-sans font-light animate-[blink_1s_step-end_infinite] ml-1 md:ml-3">|</span>
                         </span>
                     </h1>
 
-                    <div class="mb-10 md:mb-16 text-[#d2fc2a] font-mono text-sm md:text-xl font-bold uppercase tracking-widest reveal-element reveal-up hero-typewriter-caption"
-                        style="transition-delay: 0.1s; min-height: 28px;">
-                        &gt; <span id="typewriter-text"></span><span class="animate-pulse">_</span>
-                    </div>
 
                     <p class="text-[#888d81] font-mono leading-relaxed text-sm md:text-lg max-w-2xl mx-auto mt-4 reveal-element reveal-up"
                         style="transition-delay: 0.1s;"
-                        data-en="> A comprehensive overview of my technical skills, core competencies, and professional focus areas in Software Engineering and Web Development."
-                        data-mm="> Software Engineering နှင့် Web Development နယ်ပယ်များရှိ ကျွန်ုပ်၏ နည်းပညာဆိုင်ရာ ကျွမ်းကျင်မှု၊ အဓိက စွမ်းဆောင်ရည်များနှင့် ကျွမ်းကျင်မှုများကို ပြည့်စုံစွာ ဖော်ပြထားခြင်း ဖြစ်သည်။">
-                        > A comprehensive overview of my technical skills, core competencies, and professional focus
+                        data-en="A comprehensive overview of my technical skills, core competencies, and professional focus areas in Software Engineering and Web Development."
+                        data-mm="Software Engineering နှင့် Web Development နယ်ပယ်များရှိ ကျွန်ုပ်၏ နည်းပညာဆိုင်ရာ ကျွမ်းကျင်မှု၊ အဓိက စွမ်းဆောင်ရည်များနှင့် ကျွမ်းကျင်မှုများကို ပြည့်စုံစွာ ဖော်ပြထားခြင်း ဖြစ်သည်။">
+                        A comprehensive overview of my technical skills, core competencies, and professional focus
                         areas in Software Engineering and Web Development.
                     </p>
 
@@ -3748,16 +3640,17 @@ Happy coding!
                     <div
                         class="hidden md:block absolute top-0 right-0 w-64 h-64 bg-[#d2fc2a]/5 blur-[80px] rounded-full pointer-events-none">
                     </div>
-                    <div class="flex flex-col md:flex-row gap-10 items-start">
-                        <div class="w-full md:w-1/3">
+                    <div class="overview-profile-row flex flex-col md:flex-row gap-10 items-start">
+                        <div class="overview-photo-col w-full md:w-1/3">
                             <div
-                                class="aspect-square rounded-[1.5rem] overflow-hidden border border-[rgba(210,252,42,0.1)] shadow-2xl relative">
+                                class="overview-photo-box aspect-square rounded-[1.5rem] overflow-hidden border border-[rgba(210,252,42,0.1)] shadow-2xl relative">
                                 <img src="../me-favicon.png" alt="Htet Zaw Paing" loading="lazy" decoding="async"
                                     class="w-full h-full object-cover mono-img"
+                                    style="object-position: center 20%;"
                                     onerror="this.src='https://placehold.co/600x600/111/d2fc2a?text=Profile'">
                             </div>
                         </div>
-                        <div class="w-full md:w-2/3 space-y-6">
+                        <div class="overview-text-col w-full md:w-2/3 space-y-6">
                             <div>
                                 <h2 class="text-3xl md:text-4xl font-black text-white mb-2 tracking-tighter uppercase"
                                     data-en="Htet Zaw Paing" data-mm="ထက်ဇော်ပိုင်">
@@ -3770,19 +3663,19 @@ Happy coding!
                             </div>
                             <div class="h-px w-full bg-[rgba(210,252,42,0.1)]"></div>
                             <p class="text-[#888d81] leading-relaxed text-sm md:text-base font-mono"
-                                data-en="Hello, I’m based in Yangon, Myanmar, and I’m passionate about software engineering, full-stack web development, and building useful digital solutions."
-                                data-mm="မင်္ဂလာပါ။ ကျွန်တော်က မြန်မာနိုင်ငံ၊ ရန်ကုန်မြို့မှာ အခြေစိုက်ပြီး Software Engineering၊ Full-Stack Web Development နဲ့ အသုံးဝင်တဲ့ Digital Solution တွေကို ဖန်တီးတည်ဆောက်ရတာကို ဝါသနာပါပါတယ်။">
-                                Hello, I’m based in Yangon, Myanmar, and I’m passionate about software engineering, full-stack web development, and building useful digital solutions.
+                                data-en="Hello! I’m a software engineer from Yangon, Myanmar, with a passion for building useful digital products and exploring new technologies."
+                                data-mm="မင်္ဂလာပါ။ ကျွန်တော်က မြန်မာနိုင်ငံ၊ ရန်ကုန်မြို့မှာ နေထိုင်တဲ့ Software Engineer တစ်ယောက်ဖြစ်ပြီး နည်းပညာနဲ့ အသုံးဝင်တဲ့ Digital Product တွေ ဖန်တီးရတာကို စိတ်ဝင်စားပါတယ်။">
+                                Hello! I’m a software engineer from Yangon, Myanmar, with a passion for building useful digital products and exploring new technologies.
                             </p>
                             <p class="text-[#888d81] leading-relaxed text-sm md:text-base font-mono"
-                                data-en="I hold a BSc (Hons) in Computing and Information Technology from Edinburgh Napier University, UK, and I’m planning to continue with a Master’s degree. I’m currently the Founder & CEO of MyanCode, where I work on web development, digital solutions, and technology projects with a growing team and freelance collaborators."
-                                data-mm="Edinburgh Napier University (UK) မှာ Computing and Information Technology ဘာသာရပ်နဲ့ BSc (Hons) ဘွဲ့ရရှိထားပြီး လက်ရှိမှာတော့ Master’s Degree ဆက်လက်တက်ရောက်ဖို့ စီစဉ်နေပါတယ်။ အခုလက်ရှိမှာ MyanCode ရဲ့ Founder & CEO အဖြစ် တာဝန်ယူလုပ်ကိုင်နေပြီး Web Development၊ Digital Solution နဲ့ Technology Project တွေကို အဖွဲ့သားတွေနဲ့ Freelance Collaborator တွေနဲ့အတူ လက်တွဲပြီး အကောင်အထည်ဖော်နေပါတယ်။">
-                                I hold a BSc (Hons) in Computing and Information Technology from Edinburgh Napier University, UK, and I’m planning to continue with a Master’s degree. I’m currently the Founder & CEO of MyanCode, where I work on web development, digital solutions, and technology projects with a growing team and freelance collaborators.
+                                data-en="I hold a BSc (Hons) in Computing and Information Technology from Edinburgh Napier University, UK, and plan to pursue a Master’s degree in the future. I’m the Founder & CEO of MyanCode, where I work with a growing team and freelance developers to build websites and digital solutions for different businesses and projects."
+                                data-mm="Edinburgh Napier University (UK) မှ Computing and Information Technology ဘာသာရပ်ဖြင့် BSc (Hons) ဘွဲ့ ရရှိထားပြီး အနာဂတ်မှာ Master’s Degree ဆက်လက်တက်ရောက်ဖို့လည်း ရည်ရွယ်ထားပါတယ်။ ကျွန်တော်က MyanCode ရဲ့ Founder & CEO ဖြစ်ပြီး အဖွဲ့ဝင်များနဲ့ Freelance Developer တွေနဲ့အတူ လုပ်ငန်းအမျိုးမျိုးအတွက် ဝက်ဘ်ဆိုက်များနဲ့ Digital Solution များ ဖန်တီးနေပါတယ်။">
+                                I hold a BSc (Hons) in Computing and Information Technology from Edinburgh Napier University, UK, and plan to pursue a Master’s degree in the future. I’m the Founder & CEO of MyanCode, where I work with a growing team and freelance developers to build websites and digital solutions for different businesses and projects.
                             </p>
                             <p class="text-[#888d81] leading-relaxed text-sm md:text-base font-mono"
-                                data-en="I enjoy turning ideas into practical, secure, and user-friendly products, while always exploring new technologies and better ways to build. I’m also open to working with talented freelancers and like-minded people on interesting projects."
-                                data-mm="စိတ်ကူးတွေကို လက်တွေ့အသုံးချနိုင်တဲ့၊ လုံခြုံပြီး အသုံးပြုရလွယ်ကူတဲ့ Digital Product တွေအဖြစ် ပြောင်းလဲဖန်တီးရတာကို နှစ်သက်ပါတယ်။ နည်းပညာအသစ်တွေကို လေ့လာစမ်းသပ်ရတာ၊ ပြဿနာတွေကို ဖြေရှင်းရတာနဲ့ ပိုကောင်းတဲ့နည်းလမ်းတွေကို အမြဲရှာဖွေရတာကိုလည်း သဘောကျပါတယ်။ စိတ်တူကိုယ်တူနဲ့ အတူတကွ ပရောဂျက်ကောင်းတွေ ဖန်တီးချင်တဲ့ Freelancer တွေနဲ့လည်း လက်တွဲလုပ်ကိုင်ဖို့ အမြဲဖွင့်ထားပါတယ်။">
-                                I enjoy turning ideas into practical, secure, and user-friendly products, while always exploring new technologies and better ways to build. I’m also open to working with talented freelancers and like-minded people on interesting projects.
+                                data-en="I enjoy turning ideas into practical, reliable, and user-friendly products. I’m always learning, exploring new technologies, and open to connecting and collaborating with people who share the same passion for technology."
+                                data-mm="စိတ်ကူးတွေကို လက်တွေ့အသုံးချနိုင်တဲ့၊ ယုံကြည်စိတ်ချရပြီး အသုံးပြုရလွယ်ကူတဲ့ Product တွေအဖြစ် ဖန်တီးရတာကို နှစ်သက်ပါတယ်။ နည်းပညာအသစ်တွေကိုလည်း အမြဲလေ့လာစမ်းသပ်ရင်း ကိုယ့်ရဲ့အရည်အချင်းတွေကို တိုးတက်အောင် ကြိုးစားနေပါတယ်။ နည်းပညာကို စိတ်ဝင်စားပြီး အတွေးအမြင်တူညီသူတွေနဲ့လည်း အတူတကွ လက်တွဲလုပ်ကိုင်ဖို့ အမြဲစိတ်ဝင်စားပါတယ်။">
+                                I enjoy turning ideas into practical, reliable, and user-friendly products. I’m always learning, exploring new technologies, and open to connecting and collaborating with people who share the same passion for technology.
                             </p>
                         </div>
                     </div>
@@ -4018,7 +3911,7 @@ Happy coding!
                             </div>
                         </a>
 
-                        <a href="/cdn-cgi/l/email-protection#2f4c40415b4e4c5b6f475b4a5b554e585f4e464148015c465b4a" class="flex items-center gap-6 group w-max">
+                        <a href="mailto:contact@htetzawpaing.site" class="flex items-center gap-6 group w-max">
                             <div
                                 class="w-14 h-14 rounded-2xl flex items-center justify-center border border-[rgba(210,252,42,0.2)] text-[#d2fc2a] group-hover:bg-[#d2fc2a] group-hover:text-[#111] group-hover:scale-110 group-hover:-translate-y-1 transition-all duration-400 var(--ease-bounce) shadow-sm">
                                 <i data-lucide="mail" class="w-5 h-5"></i>
@@ -4027,7 +3920,7 @@ Happy coding!
                                 <p class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#666] mb-1.5 transition-colors group-hover:text-[#d2fc2a]"
                                     data-en="Email" data-mm="အီးမေးလ်ပို့ရန်">Email</p>
                                 <p class="text-lg md:text-xl font-black tracking-widest text-white break-all">
-                                    <span class="__cf_email__" data-cfemail="1b7874756f7a786f5b736f7e6f617a6c6b7a72757c3568726f7e">[email&#160;protected]</span></p>
+                                    contact@htetzawpaing.site</p>
                             </div>
                         </a>
                     </div>
@@ -4090,7 +3983,7 @@ Happy coding!
         </div>
     </div>
 
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    <script>
         const lenis = new Lenis({
             duration: 1.0,
             easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
@@ -4550,57 +4443,6 @@ Happy coding!
             return Array.from(text);
         };
 
-        const phrases = {
-            en: [
-                "Secure Full-Stack Engineering for Modern Digital Systems.",
-                "Scalable Software Architecture Built for Reliability and Long-Term Growth.",
-                "Intelligent Web Solutions Designed Around Real-World Business Needs.",
-                "From Concept to Deployment, Every Solution Engineered with Precision."
-            ],
-            mm: [
-                "ခေတ်မီ ဒစ်ဂျစ်တယ်စနစ်များအတွက် လုံခြုံစိတ်ချရသော Full-Stack အင်ဂျင်နီယာဝန်ဆောင်မှု။",
-                "ရေရှည်တိုးတက်မှုနှင့် ယုံကြည်စိတ်ချရမှုအတွက် တည်ဆောက်ထားသော တိုးချဲ့နိုင်သည့် ဆော့ဖ်ဝဲဗိသုကာ။",
-                "လုပ်ငန်း၏ လက်တွေ့လိုအပ်ချက်များနှင့် ကိုက်ညီအောင် ဒီဇိုင်းထုတ်ထားသော ဉာဏ်ရည်မြင့် ဝဘ်ဖြေရှင်းချက်များ။",
-                "အယူအဆမှ အသုံးချအသုံးပြုနိုင်သည့်အဆင့်အထိ တိကျသေချာစွာ အင်ဂျင်နီယာပညာဖြင့် ဖန်တီးပေးသည်။"
-            ]
-        };
-        const TYPE_SPEED = 72;
-        const DELETE_SPEED = 44;
-        const PHRASE_HOLD = 2200;
-        const PHRASE_SWITCH = 450;
-        let phraseIndex = 0;
-        let charIndex = 0;
-        let isDeleting = false;
-
-        function loopTypewriter() {
-            const typewriterText = document.getElementById('typewriter-text');
-            if (!typewriterText) return;
-
-            const currentPhrases = phrases[currentLang] || phrases.en;
-            const currentPhrase = currentPhrases[phraseIndex];
-            const currentUnits = getGraphemes(currentPhrase);
-            charIndex = Math.min(charIndex, currentUnits.length);
-
-            if (isDeleting) {
-                charIndex = Math.max(0, charIndex - 1);
-            } else {
-                charIndex = Math.min(currentUnits.length, charIndex + 1);
-            }
-            typewriterText.innerText = currentUnits.slice(0, charIndex).join('');
-
-            let typingSpeed = isDeleting ? DELETE_SPEED : TYPE_SPEED;
-            if (!isDeleting && charIndex === currentUnits.length) {
-                typingSpeed = PHRASE_HOLD;
-                isDeleting = true;
-            } else if (isDeleting && charIndex === 0) {
-                isDeleting = false;
-                phraseIndex = (phraseIndex + 1) % currentPhrases.length;
-                typingSpeed = PHRASE_SWITCH;
-            }
-            setTimeout(loopTypewriter, typingSpeed);
-        }
-        setTimeout(loopTypewriter, 900);
-
         const heroPhrases = {
             en: ["RELIABLE", "SECURE", "SCALABLE", "INTELLIGENT"],
             mm: ["ယုံကြည်စိတ်ချရသော", "လုံခြုံစိတ်ချရသော", "တိုးချဲ့နိုင်သော", "ဉာဏ်ရည်မြင့်သော"]
@@ -4708,19 +4550,24 @@ Happy coding!
             }
             const mobThemeText = document.getElementById('mobile-theme-text');
             if (mobThemeText) {
-                let themeName = 'GOTHAM';
-                if (theme === 'panycandy') themeName = 'PANYCANDY';
-                if (theme === 'glassortcele') themeName = 'GLASSORTCELE';
-                if (theme === 'offoto') themeName = 'OFFOTO';
-                if (theme === 'arancia' || theme === 'gotham') themeName = 'ARANCIA';
+                const themeNames = {
+                    gotham: 'GOTHAM',
+                    grenomint: 'GRENOMINT',
+                    panycandy: 'PANYCANDY',
+                    glassortcele: 'GLASSORTCELE',
+                    offoto: 'OFFOTO',
+                    arancia: 'ARANCIA'
+                };
+                const themeName = themeNames[theme] || 'GOTHAM';
                 mobThemeText.innerText = `THEME: ${themeName}`;
             }
             themeOptions.forEach(opt => {
                 const isMatch = opt.getAttribute('data-set-theme') === theme;
                 const checkIcon = opt.querySelector('.check-icon');
                 if (checkIcon) {
-                    if (isMatch) checkIcon.classList.remove('opacity-0');
-                    else checkIcon.classList.add('opacity-0');
+                    checkIcon.classList.toggle('opacity-0', !isMatch);
+                    checkIcon.style.opacity = isMatch ? '1' : '0';
+                    checkIcon.setAttribute('aria-hidden', isMatch ? 'false' : 'true');
                 }
                 if (isMatch) {
                     opt.classList.add('active');

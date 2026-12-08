@@ -2808,7 +2808,7 @@ Happy coding!
         html, body {
             margin: 0;
             min-width: 0;
-            overflow-x: hidden;
+            overflow-x: clip;
         }
         *, *::before, *::after {
             box-sizing: border-box;
@@ -3909,11 +3909,202 @@ Happy coding!
                 min-height: 46px;
             }
         }
+
+        html:not([data-theme]) #menu-toggle:hover .menu-line-1,
+        html:not([data-theme]) #menu-toggle:hover .menu-line-2,
+        html:not([data-theme]) #menu-toggle:hover .menu-line-3 {
+            background-color: #111111 !important;
+        }
+
+        html[data-theme="gotham"] .btn-solid-lime:hover,
+        html[data-theme="gotham"] .btn-solid-white:hover,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white:hover,
+        html[data-theme="gotham"] #nav-inner #theme-toggle-btn:hover,
+        html[data-theme="gotham"] #nav-inner #lang-toggle:hover,
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #theme-toggle-btn:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #lang-toggle:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover,
+        html[data-theme="gotham"] #menu-close:hover,
+        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover,
+        html[data-theme="gotham"] #mobile-lang-toggle:hover {
+            background: #000000 !important;
+            color: #ffffff !important;
+            border: 1px solid #ffffff !important;
+        }
+
+        html[data-theme="gotham"] .btn-solid-lime:hover span,
+        html[data-theme="gotham"] .btn-solid-lime:hover i,
+        html[data-theme="gotham"] .btn-solid-lime:hover svg,
+        html[data-theme="gotham"] .btn-solid-white:hover span,
+        html[data-theme="gotham"] .btn-solid-white:hover i,
+        html[data-theme="gotham"] .btn-solid-white:hover svg,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover span,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover i,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover svg,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover span,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover i,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime:hover span,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white:hover span,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white:hover svg,
+        html[data-theme="gotham"] #nav-inner #theme-toggle-btn:hover svg,
+        html[data-theme="gotham"] #nav-inner #lang-toggle:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #theme-toggle-btn:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #lang-toggle:hover svg,
+        html[data-theme="gotham"] #menu-close:hover svg,
+        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover span,
+        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover svg,
+        html[data-theme="gotham"] #mobile-lang-toggle:hover span,
+        html[data-theme="gotham"] #mobile-lang-toggle:hover svg {
+            color: #ffffff !important;
+            stroke: #ffffff !important;
+        }
+
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-1,
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-2,
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-3,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-1,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-2,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-3,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover .menu-line-1,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover .menu-line-2,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover .menu-line-3,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover .menu-line-1,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover .menu-line-2,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover .menu-line-3 {
+            background-color: #ffffff !important;
+        }
+
+        html[data-theme="gotham"] .theme-option:hover,
+        html[data-theme="gotham"] .theme-option.active,
+        html[data-theme="gotham"] .mobile-theme-option:hover,
+        html[data-theme="gotham"] .mobile-theme-option.active,
+        html[data-theme="gotham"] footer a.group:hover > div:first-child {
+            background: #ffffff !important;
+            color: #000000 !important;
+        }
+
+        html[data-theme="panycandy"] .btn-solid-lime:hover,
+        html[data-theme="panycandy"] .btn-solid-white:hover {
+            color: #000000 !important;
+        }
+
+        html[data-theme="panycandy"] .btn-solid-lime:hover *,
+        html[data-theme="panycandy"] .btn-solid-white:hover * {
+            color: #000000 !important;
+            stroke: #000000 !important;
+        }
+
+        html[data-theme="arancia"] .btn-solid-lime:hover span,
+        html[data-theme="arancia"] .btn-solid-white:hover span,
+        html[data-theme="arancia"] .btn-solid-lime:hover svg,
+        html[data-theme="arancia"] .btn-solid-white:hover svg {
+            color: #ffffff !important;
+            stroke: #ffffff !important;
+        }
+
+        #biography {
+            overflow: visible !important;
+        }
+
+        @media (min-width: 1024px) {
+            #biography .about-details-sticky {
+                position: sticky !important;
+                top: 6.5rem !important;
+                align-self: start !important;
+                height: fit-content !important;
+            }
+        }
+
+        .timeline-line::before {
+            left: 1px !important;
+            width: 2px !important;
+        }
+
+        html[data-theme="gotham"] .timeline-line::before {
+            display: block !important;
+            left: 1px !important;
+            width: 2px !important;
+            background: linear-gradient(
+                to bottom,
+                rgba(255, 255, 255, 0.14),
+                rgba(255, 255, 255, 0.55) 20%,
+                rgba(255, 255, 255, 0.55) 80%,
+                rgba(255, 255, 255, 0.14)
+            ) !important;
+        }
+
+        html[data-theme="gotham"] .timeline-line > div > div:first-child {
+            background-color: #ffffff !important;
+            box-shadow: 0 0 0 4px #000000 !important;
+        }
+
+        html[data-theme="gotham"] .timeline-line > div > div:first-child.border-dashed {
+            background-color: #000000 !important;
+            border: 2px dashed rgba(255, 255, 255, 0.65) !important;
+            box-shadow: 0 0 0 4px #000000 !important;
+        }
+
+        html[data-theme="gotham"] .timeline-date-tag {
+            border: 1px solid rgba(255, 255, 255, 0.3) !important;
+            color: #ffffff !important;
+        }
+
+        html[data-theme="gotham"] .timeline-date-tag.bg-\[\#d2fc2a\] {
+            background-color: #ffffff !important;
+            color: #000000 !important;
+        }
+
+        #poetry-section .poetry-story-card {
+            border-left: 2px solid var(--accent);
+            padding-left: 1.5rem;
+        }
+
+        html[data-theme="gotham"] #poetry-section .poetry-story-card {
+            border-left: 2px solid rgba(255, 255, 255, 0.45) !important;
+        }
+
+        html[data-theme="gotham"] #poetry-section .poetry-divider,
+        html[data-theme="gotham"] #poetry-section .poetry-env-wrap {
+            border-top: 1px solid rgba(255, 255, 255, 0.16) !important;
+        }
+
+        html[data-theme="gotham"] #poetry-section .environment-item {
+            border: 1px solid rgba(255, 255, 255, 0.22) !important;
+            background: rgba(255, 255, 255, 0.03) !important;
+        }
+
+        html[data-theme="gotham"] #poetry-section .environment-item:hover {
+            border-color: #ffffff !important;
+            background: rgba(255, 255, 255, 0.08) !important;
+        }
+
+        html[data-theme="gotham"] #poetry-section .cas-player-trigger {
+            border: 1px solid #ffffff !important;
+            background: rgba(255, 255, 255, 0.08) !important;
+        }
+
+        html[data-theme="gotham"] #poetry-section .cas-player-trigger-action {
+            background: #ffffff !important;
+            color: #000000 !important;
+        }
+
+        html[data-theme="gotham"] #poetry-section .kbd-key {
+            border: 1px solid rgba(255, 255, 255, 0.5) !important;
+            background: #111111 !important;
+            color: #ffffff !important;
+        }
 </style>
     
 
     <style>
-        /* HZP shared page transition/performance layer: preserves the original curtain design. */
         #preloader {
             opacity: 1;
             transition: visibility 0s linear 0.9s, opacity 0.2s ease;
@@ -4043,10 +4234,9 @@ Happy coding!
                 <button id="menu-toggle-desktop"
                     class="btn-solid-white w-11 h-11 flex items-center justify-center shadow-sm group">
                     <div class="relative w-[18px] h-3 flex flex-col justify-between overflow-hidden">
-                        <span class="menu-line-1 w-full h-[2px] bg-[#111] rounded-full group-hover:bg-[#d2fc2a]"></span>
-                        <span
-                            class="menu-line-2 w-[80%] h-[2px] bg-[#111] rounded-full group-hover:bg-[#d2fc2a]"></span>
-                        <span class="menu-line-3 w-full h-[2px] bg-[#111] rounded-full group-hover:bg-[#d2fc2a]"></span>
+                        <span class="menu-line-1 w-full h-[2px] bg-[#111] rounded-full group-hover:bg-[#111]"></span>
+                        <span class="menu-line-2 w-[80%] h-[2px] bg-[#111] rounded-full group-hover:bg-[#111]"></span>
+                        <span class="menu-line-3 w-full h-[2px] bg-[#111] rounded-full group-hover:bg-[#111]"></span>
                     </div>
                 </button>
             </div>
@@ -4506,85 +4696,102 @@ Happy coding!
             </div>
         </section>
 
-        <section
-            class="py-32 md:py-48 px-6 md:px-12 relative overflow-hidden z-10 border-t border-[rgba(210,252,42,0.05)] bg-[rgba(0,0,0,0.2)]">
-            <div class="absolute inset-0 scroll-bg bg-pattern-topo opacity-50 pointer-events-none" data-speed="-0.25">
+        <section id="poetry-section"
+            class="py-24 md:py-36 px-6 md:px-12 relative overflow-hidden z-10 border-t border-[rgba(210,252,42,0.05)] bg-[rgba(0,0,0,0.2)]">
+            <div class="absolute inset-0 scroll-bg bg-pattern-topo opacity-40 pointer-events-none" data-speed="-0.25">
             </div>
 
-            <div class="max-w-7xl mx-auto relative z-20">
-                <div class="flex flex-col lg:flex-row gap-16 lg:gap-0 items-center">
-
-                    <div
-                        class="lg:w-[45%] flex flex-col items-start justify-center reveal-element reveal-right lg:pr-16">
-                        <div class="flex items-center gap-4 mb-6">
+            <div class="max-w-7xl mx-auto relative z-20 space-y-14 md:space-y-16">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal-element reveal-up">
+                    <div>
+                        <div class="flex items-center gap-4 mb-4">
                             <span class="w-8 h-[2px] bg-[#d2fc2a]"></span>
                             <span class="text-[10px] font-mono text-[#d2fc2a] tracking-[0.2em] uppercase font-bold"
-                                data-en="Written with Logic" data-mm="ယုတ္တိဗေဒဖြင့် ရေးဖွဲ့ထားသော">Written with
-                                Logic</span>
+                                data-en="Written with Logic" data-mm="ယုတ္တိဗေဒဖြင့် ရေးဖွဲ့ထားသော">Written with Logic</span>
                         </div>
-                        <h2
-                            class="text-5xl md:text-6xl lg:text-7xl font-black tracking-tighter leading-[0.9] uppercase">
-                            <span class="text-white block" data-en="Code is" data-mm="ကုဒ်ဆိုသည်မှာ">Code is</span>
-                            <span class="text-[#d2fc2a] block mt-1 font-serif-display italic tracking-normal"
+                        <h2 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tighter leading-[0.95] uppercase">
+                            <span class="text-white" data-en="Code is " data-mm="ကုဒ်ဆိုသည်မှာ ">Code is </span>
+                            <span class="text-[#d2fc2a] font-serif-display italic tracking-normal"
                                 data-en="Poetry." data-mm="ကဗျာတစ်ပုဒ်။">Poetry.</span>
                         </h2>
                     </div>
 
-                    <div class="hidden lg:block w-[1px] h-40 bg-[rgba(255,255,255,0.05)] shrink-0 mx-4"></div>
+                    <p class="font-mono text-xs text-[#888d81] uppercase tracking-[0.2em] md:text-right">
+                        <span data-en="Origin Story •" data-mm="အစပြုရာ ဇာတ်လမ်း •">Origin Story •</span>
+                        <kbd class="kbd-key ml-1">F12</kbd>
+                    </p>
+                </div>
 
-                    <div class="lg:w-[55%] flex flex-col justify-center reveal-element reveal-left lg:pl-16"
-                        style="transition-delay: 0.1s;">
-                        <div class="space-y-8 text-sm md:text-base text-[#888d81] font-mono leading-relaxed">
-                            <p data-en="My journey into software engineering began quite unexpectedly during the COVID-19 pandemic. While aimlessly exploring websites in that period of isolation, I accidentally pressed the <kbd class='kbd-key'>F12</kbd> key. Suddenly, a hidden panel of raw text and symbols emerged on my screen. I had absolutely no idea what they were, what they were for, or how they worked. I was completely mesmerized to realize that these cryptic lines—known as source code—were the invisible gears actively powering the entire website."
-                                data-mm="ကျွန်တော် Software Engineer တစ်ယောက်အဖြစ် စတင်မယ့် ပထမဆုံးအချိန်ကတော့ COVID-19 ကပ်ရောဂါတွေစဖြစ်တဲ့အချိန်ပေါ့ မမျှော်လင့်ဘဲ စတင်ခဲ့တယ်။ Website မျိုးစုံလျောကြည့်ရင်း ကွန်ပြူတာ Keyboard က <kbd class='kbd-key'>F12</kbd> ခလုပ်လေးကို မတော်တဆသွားနှိပ်မိသွားပြီးတော့ အဲ့မှာ panel တခုပေါ်လာပြီးတော့ တစ်လုံးမှနားမလည်တဲ့စာသားတွေ သင်ကေတတွေပေါ်လာရော။ အဲ့တာဘာတွေမှန်းတော့လုံးဝမသိပေမယ့် အဲ့ဒီအရာလေးတွေကို code လို့ခေါ်တာသိပြီး ဒီ code လေးတွေကဘဲ ဒီ Website ကြီးတစ်ခုလုံးကို အသက်သွင်းပေးနေတာသိသွားတယ် စိတ်ဝင်စားသွားတယ်ပေါ့။">
-                                My journey into software engineering began quite unexpectedly during the COVID-19
-                                pandemic. While aimlessly exploring websites in that period of isolation, I accidentally
-                                pressed the <kbd class='kbd-key'>F12</kbd> key. Suddenly, a hidden panel of raw text and
-                                symbols emerged on my screen. I had absolutely no idea what they were, what they were
-                                for, or how they worked. I was completely mesmerized to realize that these cryptic
-                                lines—known as source code—were the invisible gears actively powering the entire
-                                website.
-                            </p>
-                            <p data-en="That single serendipitous moment sparked a profound curiosity within me. The sheer amazement of how simple text could architect functional, interactive digital worlds quickly evolved into a dedicated pursuit of learning. It transformed a simple accident into the foundation of my career as a software engineer today."
-                                data-mm="အဲ့မထင်မှတ်ဘဲဖြစ်သွားတဲ့အရာလေးကဘဲ ကျွန်တော့်ရဲ့ ဒီ code တွေအပေါ် စူးစမ်းလေ့လာလိုစိတ်ကိုနှိုးဆွပေးခဲ့တယ်။ ဒီစာသားလေးတွေ အားလုံးကဘဲ အပြန်အလှန်တုံ့ပြန်နိုင်တဲ့ Digital World ကြီးကို ဘယ်လိုတည်ဆောင်ပြီး ဘယ်လို အလုပ်လုပ်တယ်ဆိုတာ နားလည်ချင်လာခဲ့ပြီး အဲ့ဒီအရာကဘဲ လက်ရှိအချိန် ယနေ့ Software Engineer တစ်ယောက်ဖြစ်လာဖို့အတွက် အဓိကအရာဖြစ်လာခဲ့ပါတယ်ဗျ။">
-                                That single serendipitous moment sparked a profound curiosity within me. The sheer
-                                amazement of how simple text could architect functional, interactive digital worlds
-                                quickly evolved into a dedicated pursuit of learning. It transformed a simple accident
-                                into the foundation of my career as a software engineer today.
-                            </p>
-                        </div>
-
-                        <div class="mt-12 pt-8 border-t border-[rgba(255,255,255,0.05)]">
-                            <p class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#666] mb-5"
-                                data-en="Environment" data-mm="လုပ်ငန်းခွင် ပတ်ဝန်းကျင်">Environment</p>
-                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                                <div class="environment-item flex flex-col items-start justify-between gap-3">
-                                    <i data-lucide="code-2" class="w-4 h-4 text-[#d2fc2a]"></i>
-                                    <span class="text-white font-mono font-bold text-[10px] tracking-wide">VS Code</span>
-                                </div>
-                                <div class="environment-item flex flex-col items-start justify-between gap-3">
-                                    <i data-lucide="coffee" class="w-4 h-4 text-[#d2fc2a]"></i>
-                                    <span class="text-white font-mono font-bold text-[10px] tracking-wide">Cafè</span>
-                                </div>
-                                <div class="environment-item flex flex-col items-start justify-between gap-3">
-                                    <i data-lucide="cup-soda" class="w-4 h-4 text-[#d2fc2a]"></i>
-                                    <span class="text-white font-mono font-bold text-[10px] tracking-wide">Americano</span>
-                                </div>
-                                <button type="button" id="cas-player-trigger" aria-haspopup="dialog" aria-controls="cas-player-modal" aria-label="Open Cigarettes After Sex player"
-                                    class="cas-player-trigger environment-item group col-span-2 sm:col-span-1 flex flex-col items-start justify-between gap-3">
-                                    <span class="flex items-center justify-between gap-2 w-full">
-                                        <i data-lucide="music-2" class="w-4 h-4 text-[#d2fc2a]"></i>
-                                        <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-[#666] transition-colors group-hover:text-white"></i>
-                                    </span>
-                                    <span class="text-white font-mono font-bold text-[10px] tracking-wide">Cigarettes After Sex</span>
-                                    <span class="cas-player-trigger-action" data-en="Open player" data-mm="သီချင်းဖွင့်ရန်">Open player</span>
-                                </button>
-                            </div>
-                        </div>
-                        </div>
+                <div class="poetry-divider pt-10 md:pt-12 border-t border-[rgba(255,255,255,0.08)] grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
+                    <div class="poetry-story-card space-y-4 reveal-element reveal-up" style="transition-delay: 0.06s;">
+                        <p class="text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-[#d2fc2a]"
+                            data-en="01 — The Spark" data-mm="၀၁ — စတင်စိတ်ဝင်စားခဲ့ပုံ">01 — The Spark</p>
+                        <p class="text-sm md:text-base text-[#888d81] font-mono leading-relaxed"
+                            data-en="My journey into software engineering began quite unexpectedly during the COVID-19 pandemic. While aimlessly exploring websites in that period of isolation, I accidentally pressed the <kbd class='kbd-key'>F12</kbd> key. Suddenly, a hidden panel of raw text and symbols emerged on my screen. I had absolutely no idea what they were, what they were for, or how they worked. I was completely mesmerized to realize that these cryptic lines—known as source code—were the invisible gears actively powering the entire website."
+                            data-mm="ကျွန်တော် Software Engineer တစ်ယောက်အဖြစ် စတင်မယ့် ပထမဆုံးအချိန်ကတော့ COVID-19 ကပ်ရောဂါတွေစဖြစ်တဲ့အချိန်ပေါ့ မမျှော်လင့်ဘဲ စတင်ခဲ့တယ်။ Website မျိုးစုံလျောကြည့်ရင်း ကွန်ပြူတာ Keyboard က <kbd class='kbd-key'>F12</kbd> ခလုပ်လေးကို မတော်တဆသွားနှိပ်မိသွားပြီးတော့ အဲ့မှာ panel တခုပေါ်လာပြီးတော့ တစ်လုံးမှနားမလည်တဲ့စာသားတွေ သင်ကေတတွေပေါ်လာရော။ အဲ့တာဘာတွေမှန်းတော့လုံးဝမသိပေမယ့် အဲ့ဒီအရာလေးတွေကို code လို့ခေါ်တာသိပြီး ဒီ code လေးတွေကဘဲ ဒီ Website ကြီးတစ်ခုလုံးကို အသက်သွင်းပေးနေတာသိသွားတယ် စိတ်ဝင်စားသွားတယ်ပေါ့။">
+                            My journey into software engineering began quite unexpectedly during the COVID-19
+                            pandemic. While aimlessly exploring websites in that period of isolation, I accidentally
+                            pressed the <kbd class='kbd-key'>F12</kbd> key. Suddenly, a hidden panel of raw text and
+                            symbols emerged on my screen. I had absolutely no idea what they were, what they were
+                            for, or how they worked. I was completely mesmerized to realize that these cryptic
+                            lines—known as source code—were the invisible gears actively powering the entire
+                            website.
+                        </p>
                     </div>
 
+                    <div class="poetry-story-card space-y-4 reveal-element reveal-up" style="transition-delay: 0.14s;">
+                        <p class="text-[10px] font-mono font-bold uppercase tracking-[0.2em] text-[#d2fc2a]"
+                            data-en="02 — The Craft" data-mm="၀၂ — လက်တွေ့ဖန်တီးမှုဆီသို့">02 — The Craft</p>
+                        <p class="text-sm md:text-base text-[#888d81] font-mono leading-relaxed"
+                            data-en="That single serendipitous moment sparked a profound curiosity within me. The sheer amazement of how simple text could architect functional, interactive digital worlds quickly evolved into a dedicated pursuit of learning. It transformed a simple accident into the foundation of my career as a software engineer today."
+                            data-mm="အဲ့မထင်မှတ်ဘဲဖြစ်သွားတဲ့အရာလေးကဘဲ ကျွန်တော့်ရဲ့ ဒီ code တွေအပေါ် စူးစမ်းလေ့လာလိုစိတ်ကိုနှိုးဆွပေးခဲ့တယ်။ ဒီစာသားလေးတွေ အားလုံးကဘဲ အပြန်အလှန်တုံ့ပြန်နိုင်တဲ့ Digital World ကြီးကို ဘယ်လိုတည်ဆောင်ပြီး ဘယ်လို အလုပ်လုပ်တယ်ဆိုတာ နားလည်ချင်လာခဲ့ပြီး အဲ့ဒီအရာကဘဲ လက်ရှိအချိန် ယနေ့ Software Engineer တစ်ယောက်ဖြစ်လာဖို့အတွက် အဓိကအရာဖြစ်လာခဲ့ပါတယ်ဗျ။">
+                            That single serendipitous moment sparked a profound curiosity within me. The sheer
+                            amazement of how simple text could architect functional, interactive digital worlds
+                            quickly evolved into a dedicated pursuit of learning. It transformed a simple accident
+                            into the foundation of my career as a software engineer today.
+                        </p>
+                    </div>
                 </div>
+
+                <div class="poetry-env-wrap pt-10 border-t border-[rgba(255,255,255,0.08)] reveal-element reveal-up" style="transition-delay: 0.18s;">
+                    <p class="text-[10px] font-mono font-bold uppercase tracking-[0.22em] text-[#888d81] mb-6"
+                        data-en="Daily Environment" data-mm="လုပ်ငန်းခွင် ပတ်ဝန်းကျင်">Daily Environment</p>
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="environment-item flex flex-col items-start justify-between gap-4 p-5">
+                            <i data-lucide="code-2" class="w-5 h-5 text-[#d2fc2a]"></i>
+                            <div>
+                                <span class="block text-white font-mono font-bold text-xs tracking-wide">VS Code</span>
+                                <span class="block text-[10px] font-mono text-[#888d81] mt-0.5" data-en="Primary Editor" data-mm="အဓိက Editor">Primary Editor</span>
+                            </div>
+                        </div>
+                        <div class="environment-item flex flex-col items-start justify-between gap-4 p-5">
+                            <i data-lucide="coffee" class="w-5 h-5 text-[#d2fc2a]"></i>
+                            <div>
+                                <span class="block text-white font-mono font-bold text-xs tracking-wide">Cafè</span>
+                                <span class="block text-[10px] font-mono text-[#888d81] mt-0.5" data-en="Workspace Vibe" data-mm="အလုပ်လုပ်ရာနေရာ">Workspace Vibe</span>
+                            </div>
+                        </div>
+                        <div class="environment-item flex flex-col items-start justify-between gap-4 p-5">
+                            <i data-lucide="cup-soda" class="w-5 h-5 text-[#d2fc2a]"></i>
+                            <div>
+                                <span class="block text-white font-mono font-bold text-xs tracking-wide">Americano</span>
+                                <span class="block text-[10px] font-mono text-[#888d81] mt-0.5" data-en="Daily Fuel" data-mm="နေ့စဉ်အားအင်">Daily Fuel</span>
+                            </div>
+                        </div>
+                        <button type="button" id="cas-player-trigger" aria-haspopup="dialog" aria-controls="cas-player-modal" aria-label="Open Cigarettes After Sex player"
+                            class="cas-player-trigger environment-item group col-span-2 lg:col-span-1 flex flex-col items-start justify-between gap-4 p-5">
+                            <span class="flex items-center justify-between gap-2 w-full">
+                                <i data-lucide="music-2" class="w-5 h-5 text-[#d2fc2a]"></i>
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-[#888d81] transition-transform group-hover:translate-x-1"></i>
+                            </span>
+                            <div class="space-y-2 w-full">
+                                <span class="block text-white font-mono font-bold text-xs tracking-wide">Cigarettes After Sex</span>
+                                <span class="cas-player-trigger-action" data-en="Open player" data-mm="သီချင်းဖွင့်ရန်">Open player</span>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <div id="cas-player-modal" class="cas-player-modal fixed inset-0 z-[100001] hidden items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="cas-player-title">
@@ -4717,7 +4924,7 @@ Happy coding!
                             </div>
                         </a>
 
-                        <a href="/cdn-cgi/l/email-protection#84e7ebeaf0e5e7f0c4ecf0e1f0fee5f3f4e5edeae3aaf7edf0e1" class="flex items-center gap-6 group w-max">
+                        <a href="mailto:contact@htetzawpaing.site" class="flex items-center gap-6 group w-max">
                             <div
                                 class="w-14 h-14 rounded-2xl flex items-center justify-center border border-[rgba(210,252,42,0.2)] text-[#d2fc2a] group-hover:bg-[#d2fc2a] group-hover:text-[#111] group-hover:scale-110 group-hover:-translate-y-1 transition-all duration-400 var(--ease-bounce) shadow-sm">
                                 <i data-lucide="mail" class="w-5 h-5"></i>
@@ -4726,7 +4933,7 @@ Happy coding!
                                 <p class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#666] mb-1.5 transition-colors group-hover:text-[#d2fc2a]"
                                     data-en="Email" data-mm="အီးမေးလ်ပို့ရန်">Email</p>
                                 <p class="text-lg md:text-xl font-black tracking-widest text-white break-all">
-                                    <span class="__cf_email__" data-cfemail="294a46475d484a5d69415d4c5d53485e594840474e075a405d4c">[email&#160;protected]</span></p>
+                                    contact@htetzawpaing.site</p>
                             </div>
                         </a>
                     </div>
@@ -4789,7 +4996,7 @@ Happy coding!
         </div>
     </div>
 
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    <script>
 
         const lenis = new Lenis({
             duration: 1.0,
@@ -5221,12 +5428,15 @@ Happy coding!
 
             const mobThemeText = document.getElementById('mobile-theme-text');
             if (mobThemeText) {
-                let themeName = 'GOTHAM';
-                if (theme === 'panycandy') themeName = 'PANYCANDY';
-                if (theme === 'glassortcele') themeName = 'GLASSORTCELE';
-                if (theme === 'offoto') themeName = 'OFFOTO';
-                if (theme === 'arancia') themeName = 'ARANCIA';
-                if (theme === 'gotham') themeName = 'GOTHAM';
+                const themeNames = {
+                    gotham: 'GOTHAM',
+                    grenomint: 'GRENOMINT',
+                    panycandy: 'PANYCANDY',
+                    glassortcele: 'GLASSORTCELE',
+                    offoto: 'OFFOTO',
+                    arancia: 'ARANCIA'
+                };
+                const themeName = themeNames[theme] || 'GOTHAM';
                 mobThemeText.innerText = `THEME: ${themeName}`;
             }
 

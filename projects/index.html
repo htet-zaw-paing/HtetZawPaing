@@ -2163,28 +2163,38 @@ Happy coding!
             position: absolute;
             top: 50%;
             transform: translateY(-50%);
-            z-index: 10;
-            background: rgba(0, 0, 0, 0.5);
-            backdrop-filter: blur(4px);
-            border: 1px solid rgba(210, 252, 42, 0.2);
+            z-index: 60 !important;
+            width: 44px;
+            height: 44px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.78);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1.5px solid rgba(255, 255, 255, 0.55);
             color: var(--accent);
-            padding: 8px;
+            padding: 0;
             border-radius: 50%;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
             cursor: pointer;
+            pointer-events: auto;
             transition: all 0.3s ease;
         }
 
         .carousel-btn:hover {
             background: var(--accent);
             color: #111;
+            border-color: var(--accent);
+            transform: translateY(-50%) scale(1.08);
         }
 
         .carousel-prev {
-            left: 16px;
+            left: 14px;
         }
 
         .carousel-next {
-            right: 16px;
+            right: 14px;
         }
 
         .view-btn {
@@ -2348,7 +2358,10 @@ Happy coding!
             background-size: 220% 100%;
         }
 
-        
+        /* ============================================================
+           EDITORIAL PROJECT SHOWCASE (Standard 2-Column & Flagship)
+           Cleaned & scoped to #projects-list for all 6 themes
+           ============================================================ */
         #projects-list .ps-section {
             position: relative;
             padding: 4.5rem 1.25rem;
@@ -2360,51 +2373,52 @@ Happy coding!
                 padding: 6rem 3rem;
             }
         }
-
         #projects-list .ps-shell {
             max-width: 80rem;
             margin: 0 auto;
         }
 
+        /* --- Standard 2-Column: 50/50 Top-Aligned + Sticky Media + Full-Width Features --- */
+        #projects-list .ps-standard-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+        }
         #projects-list .ps-grid-standard {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 2.25rem;
-            align-items: center;
-        }
-        @media (min-width: 1024px) {
-            #projects-list .ps-grid-standard {
-                grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-                gap: 4rem;
-            }
-            #projects-list .ps-grid-standard.is-reversed {
-                grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-            }
-            #projects-list .ps-grid-standard.is-reversed .ps-col-media {
-                order: 1;
-            }
-            #projects-list .ps-grid-standard.is-reversed .ps-col-details {
-                order: 2;
-            }
+            gap: 2rem;
+            align-items: start;
         }
         #projects-list .ps-col-details {
             order: 2;
             display: flex;
             flex-direction: column;
-            gap: 1.5rem;
+            gap: 1.15rem;
         }
         #projects-list .ps-col-media {
             order: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
         }
         @media (min-width: 1024px) {
-            #projects-list .ps-grid-standard:not(.is-reversed) .ps-col-details {
-                order: 1;
+            #projects-list .ps-grid-standard {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 3.5rem;
+                align-items: start;
             }
-            #projects-list .ps-grid-standard:not(.is-reversed) .ps-col-media {
-                order: 2;
+            #projects-list .ps-col-media {
+                position: sticky;
+                top: 7.5rem;
             }
+            #projects-list .ps-grid-standard:not(.is-reversed) .ps-col-details { order: 1; }
+            #projects-list .ps-grid-standard:not(.is-reversed) .ps-col-media { order: 2; }
+            #projects-list .ps-grid-standard.is-reversed .ps-col-media { order: 1; }
+            #projects-list .ps-grid-standard.is-reversed .ps-col-details { order: 2; }
         }
 
+        /* --- Meta, Titles & Prose --- */
         #projects-list .ps-meta-row {
             display: inline-flex;
             align-items: center;
@@ -2449,7 +2463,6 @@ Happy coding!
             border-radius: 9999px;
             background: var(--accent);
         }
-
         #projects-list .ps-title,
         #projects-list .ps-flagship-title {
             font-family: 'Inter', 'Noto Sans Myanmar', sans-serif !important;
@@ -2467,23 +2480,21 @@ Happy coding!
         #projects-list .ps-flagship-title {
             font-size: clamp(2.25rem, 4.2vw, 3.75rem);
         }
-
         #projects-list .ps-subtitle {
             font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
             font-size: clamp(1rem, 1.3vw, 1.2rem);
             font-weight: 500;
             line-height: 1.45;
             color: var(--accent);
-            margin-top: 0.4rem;
+            margin-top: 0.25rem;
         }
-
         #projects-list .ps-desc {
             font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
             font-size: 0.96rem;
             line-height: 1.78;
             color: #c9cec2;
             font-weight: 400;
-            max-width: 58ch;
+            max-width: none;
         }
         @media (min-width: 768px) {
             #projects-list .ps-desc {
@@ -2491,19 +2502,20 @@ Happy coding!
             }
         }
 
-        
+        /* --- Headings & Bullet-Dot Key Features --- */
         #projects-list .ps-features-wrap {
-            padding-top: 1.25rem;
+            padding-top: 1.5rem;
             border-top: 1px solid rgba(255, 255, 255, 0.1);
             display: flex;
             flex-direction: column;
-            gap: 1.1rem;
+            gap: 1.15rem;
         }
         #projects-list .ps-features-heading {
             font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
-            font-size: clamp(1.2rem, 1.6vw, 1.5rem);
+            font-size: clamp(1.35rem, 1.9vw, 1.75rem);
             font-weight: 800;
-            letter-spacing: 0.04em;
+            letter-spacing: 0.03em;
+            line-height: 1.2;
             text-transform: uppercase;
             color: #ffffff;
             margin: 0;
@@ -2511,7 +2523,7 @@ Happy coding!
         #projects-list .ps-features-columns {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 1rem 2rem;
+            gap: 0.9rem 2.5rem;
         }
         @media (min-width: 640px) {
             #projects-list .ps-features-columns.cols-2,
@@ -2531,23 +2543,33 @@ Happy coding!
         #projects-list .ps-features-list {
             display: flex;
             flex-direction: column;
-            gap: 0.65rem;
+            gap: 0.7rem;
             list-style: none;
             margin: 0;
             padding: 0;
         }
         #projects-list .ps-feature-item {
             position: relative;
-            padding-left: 0.9rem;
-            border-left: 2px solid var(--accent);
+            border-left: none !important;
+            padding-left: 1.15rem;
             font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
-            font-size: 0.9rem;
-            line-height: 1.5;
+            font-size: 0.92rem;
+            line-height: 1.55;
             color: #eef1ea;
             font-weight: 500;
         }
+        #projects-list .ps-feature-item::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0.56em;
+            width: 6px;
+            height: 6px;
+            border-radius: 9999px;
+            background-color: var(--accent);
+        }
 
-        
+        /* --- Flagship Hero + Description (Left 7fr) & Key Features (Right 5fr) --- */
         #projects-list .ps-flagship-wrap {
             display: flex;
             flex-direction: column;
@@ -2555,6 +2577,7 @@ Happy coding!
         }
         #projects-list .ps-flagship-hero {
             position: relative;
+            isolation: isolate;
             width: 100%;
             min-height: clamp(460px, 64vh, 680px);
             border-radius: 20px;
@@ -2571,6 +2594,10 @@ Happy coding!
             inset: 0;
             width: 100%;
             height: 100%;
+            z-index: auto;
+        }
+        #projects-list .ps-flagship-hero-media .carousel-track {
+            position: relative;
             z-index: 1;
         }
         #projects-list .ps-flagship-hero-media .slide-main-img {
@@ -2594,8 +2621,14 @@ Happy coding!
             );
         }
         #projects-list .ps-flagship-hero .carousel-btn {
-            top: 34%;
-            z-index: 18;
+            top: 44%;
+            z-index: 60 !important;
+            pointer-events: auto;
+        }
+        @media (max-width: 767px) {
+            #projects-list .ps-flagship-hero .carousel-btn {
+                top: 38%;
+            }
         }
         #projects-list .ps-flagship-hero .view-btn {
             top: 18px;
@@ -2607,7 +2640,8 @@ Happy coding!
             padding: 8px 15px;
             border-radius: 9999px;
             font-size: 10px;
-            z-index: 20;
+            z-index: 60 !important;
+            pointer-events: auto;
         }
         #projects-list .ps-flagship-hero .view-btn:hover {
             transform: translateY(-2px);
@@ -2620,24 +2654,12 @@ Happy coding!
             pointer-events: none;
             display: flex;
             flex-direction: column;
-            gap: 1rem;
+            gap: 0.75rem;
         }
         @media (min-width: 768px) {
             #projects-list .ps-flagship-hero-content {
-                padding: 7rem 3rem 2.75rem;
-                gap: 1.25rem;
-            }
-        }
-        #projects-list .ps-flagship-hero-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 1.25rem;
-            align-items: end;
-        }
-        @media (min-width: 1024px) {
-            #projects-list .ps-flagship-hero-grid {
-                grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
-                gap: 3rem;
+                padding: 7rem 3rem 2.5rem;
+                gap: 1rem;
             }
         }
         #projects-list .ps-flagship-hero-content .ps-flagship-label,
@@ -2654,20 +2676,31 @@ Happy coding!
         #projects-list .ps-flagship-hero-content .ps-subtitle {
             color: #d4d4d8 !important;
         }
-        #projects-list .ps-flagship-hero-content .ps-desc {
-            color: #e4e4e7 !important;
-            max-width: 62ch;
+        #projects-list .ps-flagship-body {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            align-items: start;
         }
-        #projects-list .ps-flagship-hero-content .ps-tag {
-            background: rgba(255, 255, 255, 0.1) !important;
-            border: 1px solid rgba(255, 255, 255, 0.24) !important;
-            color: #ffffff !important;
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
-            box-shadow: none !important;
+        #projects-list .ps-flagship-info-col {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+        @media (min-width: 1024px) {
+            #projects-list .ps-flagship-body:not(.is-single-col) {
+                grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+                gap: 3.5rem;
+            }
+            #projects-list .ps-flagship-info-col { order: 1; }
+            #projects-list .ps-flagship-features-col { order: 2; }
+            #projects-list .ps-flagship-features-col .ps-features-wrap {
+                padding-top: 0 !important;
+                border-top: none !important;
+            }
         }
 
-        
+        /* --- Tech Stack Tags --- */
         #projects-list .ps-tags-row {
             display: flex;
             flex-wrap: wrap;
@@ -2688,7 +2721,7 @@ Happy coding!
             border: 1px solid rgba(255, 255, 255, 0.12);
         }
 
-        
+        /* --- Standard Media Viewport --- */
         #projects-list .ps-media-viewport {
             width: 100%;
             border-radius: 20px;
@@ -2704,14 +2737,6 @@ Happy coding!
         }
         #projects-list .ps-aspect-standard {
             aspect-ratio: 16 / 10;
-        }
-        #projects-list .ps-aspect-flagship {
-            aspect-ratio: 16 / 9;
-        }
-        @media (min-width: 768px) {
-            #projects-list .ps-aspect-flagship {
-                aspect-ratio: 21 / 10;
-            }
         }
         #projects-list .ps-media-viewport .slide-main-img {
             filter: none !important;
@@ -2734,185 +2759,74 @@ Happy coding!
             transform: translateY(-2px);
         }
 
-        
-        html[data-theme="gotham"] #projects-list .ps-section {
-            border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
-        }
+        /* --- Theme: GOTHAM --- */
+        html[data-theme="gotham"] #projects-list .ps-section,
+        html[data-theme="gotham"] #projects-list .ps-features-wrap { border-top: 1px solid rgba(255, 255, 255, 0.14) !important; }
         html[data-theme="gotham"] #projects-list .ps-index-num,
-        html[data-theme="gotham"] #projects-list .ps-flagship-label {
-            color: #ffffff !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-flagship-dot {
-            background: #ffffff !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-badge-text {
-            color: #a1a1aa !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-features-heading {
-            color: #ffffff !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-subtitle {
-            color: #a1a1aa !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-desc {
-            color: #d4d4d8 !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-features-wrap {
-            border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-feature-item {
-            color: #f4f4f5 !important;
-            border-left: 2px solid #ffffff !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-flagship-feature {
-            border-top: 1px solid rgba(255, 255, 255, 0.18) !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-flagship-feature-title {
-            color: #f4f4f5 !important;
-        }
+        html[data-theme="gotham"] #projects-list .ps-flagship-label,
+        html[data-theme="gotham"] #projects-list .ps-features-heading { color: #ffffff !important; }
+        html[data-theme="gotham"] #projects-list .ps-flagship-dot,
+        html[data-theme="gotham"] #projects-list .ps-feature-item::before { background-color: #ffffff !important; }
+        html[data-theme="gotham"] #projects-list .ps-badge-text,
+        html[data-theme="gotham"] #projects-list .ps-subtitle { color: #a1a1aa !important; }
+        html[data-theme="gotham"] #projects-list .ps-desc { color: #d4d4d8 !important; }
+        html[data-theme="gotham"] #projects-list .ps-feature-item { color: #f4f4f5 !important; }
         html[data-theme="gotham"] #projects-list .ps-tag {
             background: #0d0d0d !important;
             color: #e4e4e7 !important;
             border: 1px solid rgba(255, 255, 255, 0.2) !important;
             border-radius: 6px !important;
         }
-        html[data-theme="gotham"] #projects-list .ps-media-viewport {
-            background: #0a0a0a !important;
-            border: 1px solid rgba(255, 255, 255, 0.2) !important;
-            border-radius: 12px !important;
-            box-shadow: none !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-media-viewport:hover {
-            border-color: rgba(255, 255, 255, 0.45) !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-media-viewport .view-btn {
-            background: #ffffff !important;
-            color: #000000 !important;
-            border: 1px solid #ffffff !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-media-viewport .view-btn * {
-            color: #000000 !important;
-            stroke: #000000 !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-media-viewport .view-btn:hover {
-            background: #000000 !important;
-            color: #ffffff !important;
-            border: 1px solid #ffffff !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-media-viewport .view-btn:hover * {
-            color: #ffffff !important;
-            stroke: #ffffff !important;
-        }
+        html[data-theme="gotham"] #projects-list .ps-media-viewport,
         html[data-theme="gotham"] #projects-list .ps-flagship-hero {
+            background: #0a0a0a !important;
             border: 1px solid rgba(255, 255, 255, 0.22) !important;
             border-radius: 12px !important;
             box-shadow: none !important;
         }
-        html[data-theme="gotham"] #projects-list .ps-flagship-hero .view-btn {
-            background: #ffffff !important;
-            color: #000000 !important;
-            border: 1px solid #ffffff !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-flagship-hero .view-btn * {
-            color: #000000 !important;
-            stroke: #000000 !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-flagship-hero .view-btn:hover {
-            background: #000000 !important;
-            color: #ffffff !important;
-            border: 1px solid #ffffff !important;
-        }
-        html[data-theme="gotham"] #projects-list .ps-flagship-hero .view-btn:hover * {
-            color: #ffffff !important;
-            stroke: #ffffff !important;
-        }
+        html[data-theme="gotham"] #projects-list .ps-media-viewport:hover { border-color: rgba(255, 255, 255, 0.45) !important; }
+        html[data-theme="gotham"] #projects-list .view-btn { background: #ffffff !important; color: #000000 !important; border: 1px solid #ffffff !important; }
+        html[data-theme="gotham"] #projects-list .view-btn * { color: #000000 !important; stroke: #000000 !important; }
+        html[data-theme="gotham"] #projects-list .view-btn:hover { background: #000000 !important; color: #ffffff !important; border: 1px solid #ffffff !important; }
+        html[data-theme="gotham"] #projects-list .view-btn:hover * { color: #ffffff !important; stroke: #ffffff !important; }
 
-        
-        html[data-theme="panycandy"] #projects-list .ps-section {
-            border-top: 3px solid #000000 !important;
-        }
+        /* --- Theme: PANYCANDY --- */
+        html[data-theme="panycandy"] #projects-list .ps-section { border-top: 3px solid #000000 !important; }
+        html[data-theme="panycandy"] #projects-list .ps-features-wrap { border-top: 2px solid #000000 !important; }
         html[data-theme="panycandy"] #projects-list .ps-title,
-        html[data-theme="panycandy"] #projects-list .ps-flagship-title {
-            color: #000000 !important;
-        }
+        html[data-theme="panycandy"] #projects-list .ps-flagship-title,
+        html[data-theme="panycandy"] #projects-list .ps-features-heading { color: #000000 !important; }
         html[data-theme="panycandy"] #projects-list .ps-index-num,
         html[data-theme="panycandy"] #projects-list .ps-flagship-label,
-        html[data-theme="panycandy"] #projects-list .ps-subtitle {
-            color: #d9045a !important;
-        }
-        html[data-theme="panycandy"] #projects-list .ps-flagship-dot {
-            background: #d9045a !important;
-        }
-        html[data-theme="panycandy"] #projects-list .ps-badge-text {
-            color: #111111 !important;
-        }
-        html[data-theme="panycandy"] #projects-list .ps-features-heading {
-            color: #000000 !important;
-        }
-        html[data-theme="panycandy"] #projects-list .ps-desc {
-            color: #1f2937 !important;
-            font-weight: 500 !important;
-        }
-        html[data-theme="panycandy"] #projects-list .ps-features-wrap {
-            border-top: 2px solid #000000 !important;
-        }
-        html[data-theme="panycandy"] #projects-list .ps-feature-item {
-            color: #111111 !important;
-            font-weight: 600 !important;
-            border-left: 3px solid #ffb703 !important;
-        }
-        html[data-theme="panycandy"] #projects-list .ps-flagship-feature {
-            border-top: 2px solid #000000 !important;
-        }
-        html[data-theme="panycandy"] #projects-list .ps-flagship-feature-title {
-            color: #111111 !important;
-            font-weight: 600 !important;
-        }
+        html[data-theme="panycandy"] #projects-list .ps-subtitle { color: #d9045a !important; }
+        html[data-theme="panycandy"] #projects-list .ps-flagship-dot { background: #d9045a !important; }
+        html[data-theme="panycandy"] #projects-list .ps-feature-item::before { background-color: #000000 !important; }
+        html[data-theme="panycandy"] #projects-list .ps-badge-text,
+        html[data-theme="panycandy"] #projects-list .ps-feature-item { color: #111111 !important; font-weight: 600 !important; }
+        html[data-theme="panycandy"] #projects-list .ps-desc { color: #1f2937 !important; font-weight: 500 !important; }
         html[data-theme="panycandy"] #projects-list .ps-tag {
             background: #ffffff !important;
             color: #000000 !important;
             border: 2px solid #000000 !important;
             border-radius: 0 !important;
         }
-        html[data-theme="panycandy"] #projects-list .ps-media-viewport {
-            border: 3px solid #000000 !important;
-            border-radius: 0 !important;
-            box-shadow: 7px 7px 0 #000000 !important;
-        }
+        html[data-theme="panycandy"] #projects-list .ps-media-viewport,
         html[data-theme="panycandy"] #projects-list .ps-flagship-hero {
             border: 3px solid #000000 !important;
             border-radius: 0 !important;
             box-shadow: 8px 8px 0 #000000 !important;
         }
 
-        
-        html[data-theme="glassortcele"] #projects-list .ps-section {
-            border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
-        }
+        /* --- Theme: GLASSORTCELE --- */
+        html[data-theme="glassortcele"] #projects-list .ps-section { border-top: 1px solid rgba(255, 255, 255, 0.08) !important; }
         html[data-theme="glassortcele"] #projects-list .ps-index-num,
         html[data-theme="glassortcele"] #projects-list .ps-flagship-label,
-        html[data-theme="glassortcele"] #projects-list .ps-subtitle {
-            color: #00f2fe !important;
-        }
-        html[data-theme="glassortcele"] #projects-list .ps-flagship-dot {
-            background: #00f2fe !important;
-        }
-        html[data-theme="glassortcele"] #projects-list .ps-features-heading {
-            color: #f8fafc !important;
-        }
-        html[data-theme="glassortcele"] #projects-list .ps-desc {
-            color: #cbd5e1 !important;
-        }
-        html[data-theme="glassortcele"] #projects-list .ps-feature-item {
-            color: #f1f5f9 !important;
-            border-left-color: #00f2fe !important;
-        }
-        html[data-theme="glassortcele"] #projects-list .ps-flagship-feature {
-            border-top-color: rgba(255, 255, 255, 0.14) !important;
-        }
-        html[data-theme="glassortcele"] #projects-list .ps-flagship-feature-title {
-            color: #f1f5f9 !important;
-        }
+        html[data-theme="glassortcele"] #projects-list .ps-subtitle { color: #00f2fe !important; }
+        html[data-theme="glassortcele"] #projects-list .ps-flagship-dot,
+        html[data-theme="glassortcele"] #projects-list .ps-feature-item::before { background-color: #00f2fe !important; }
+        html[data-theme="glassortcele"] #projects-list .ps-features-heading { color: #f8fafc !important; }
+        html[data-theme="glassortcele"] #projects-list .ps-desc { color: #cbd5e1 !important; }
+        html[data-theme="glassortcele"] #projects-list .ps-feature-item { color: #f1f5f9 !important; }
         html[data-theme="glassortcele"] #projects-list .ps-tag {
             background: rgba(255, 255, 255, 0.06) !important;
             border-color: rgba(255, 255, 255, 0.16) !important;
@@ -2923,109 +2837,211 @@ Happy coding!
             box-shadow: 0 24px 55px -20px rgba(0, 0, 0, 0.6) !important;
         }
 
-        
-        html[data-theme="offoto"] #projects-list .ps-section {
-            border-top: 1px solid rgba(163, 177, 198, 0.35) !important;
-        }
+        /* --- Theme: OFFOTO --- */
+        html[data-theme="offoto"] #projects-list .ps-section { border-top: 1px solid rgba(163, 177, 198, 0.35) !important; }
+        html[data-theme="offoto"] #projects-list .ps-features-wrap { border-top: 1px solid rgba(163, 177, 198, 0.45) !important; }
         html[data-theme="offoto"] #projects-list .ps-title,
-        html[data-theme="offoto"] #projects-list .ps-flagship-title {
-            color: #1e293b !important;
-        }
+        html[data-theme="offoto"] #projects-list .ps-flagship-title,
+        html[data-theme="offoto"] #projects-list .ps-feature-item { color: #1e293b !important; }
         html[data-theme="offoto"] #projects-list .ps-index-num,
         html[data-theme="offoto"] #projects-list .ps-flagship-label,
-        html[data-theme="offoto"] #projects-list .ps-subtitle {
-            color: #007aff !important;
-        }
-        html[data-theme="offoto"] #projects-list .ps-flagship-dot {
-            background: #007aff !important;
-        }
-        html[data-theme="offoto"] #projects-list .ps-badge-text {
-            color: #64748b !important;
-        }
-        html[data-theme="offoto"] #projects-list .ps-features-heading {
-            color: #0f172a !important;
-        }
-        html[data-theme="offoto"] #projects-list .ps-desc {
-            color: #475569 !important;
-        }
-        html[data-theme="offoto"] #projects-list .ps-features-wrap {
-            border-top: 1px solid rgba(163, 177, 198, 0.45) !important;
-        }
-        html[data-theme="offoto"] #projects-list .ps-feature-item {
-            color: #1e293b !important;
-            border-left-color: #007aff !important;
-        }
-        html[data-theme="offoto"] #projects-list .ps-flagship-feature {
-            border-top: 1px solid rgba(163, 177, 198, 0.5) !important;
-        }
-        html[data-theme="offoto"] #projects-list .ps-flagship-feature-title {
-            color: #1e293b !important;
-        }
+        html[data-theme="offoto"] #projects-list .ps-subtitle { color: #007aff !important; }
+        html[data-theme="offoto"] #projects-list .ps-flagship-dot,
+        html[data-theme="offoto"] #projects-list .ps-feature-item::before { background-color: #007aff !important; }
+        html[data-theme="offoto"] #projects-list .ps-badge-text { color: #64748b !important; }
+        html[data-theme="offoto"] #projects-list .ps-features-heading { color: #0f172a !important; }
+        html[data-theme="offoto"] #projects-list .ps-desc { color: #475569 !important; }
         html[data-theme="offoto"] #projects-list .ps-tag {
             background: #e0e5ec !important;
             color: #334155 !important;
             border: none !important;
             box-shadow: 3px 3px 6px rgba(163, 177, 198, 0.55), -3px -3px 6px rgba(255, 255, 255, 0.85) !important;
         }
-        html[data-theme="offoto"] #projects-list .ps-media-viewport {
+        html[data-theme="offoto"] #projects-list .ps-media-viewport,
+        html[data-theme="offoto"] #projects-list .ps-flagship-hero {
             border: none !important;
             box-shadow: 12px 12px 24px rgba(163, 177, 198, 0.6), -12px -12px 24px rgba(255, 255, 255, 0.85) !important;
         }
-        html[data-theme="offoto"] #projects-list .ps-flagship-hero {
-            border: none !important;
-            box-shadow: 14px 14px 28px rgba(163, 177, 198, 0.65), -12px -12px 24px rgba(255, 255, 255, 0.85) !important;
-        }
 
-        
-        html[data-theme="arancia"] #projects-list .ps-section {
-            border-top: 1px solid rgba(166, 180, 200, 0.35) !important;
-        }
+        /* --- Theme: ARANCIA --- */
+        html[data-theme="arancia"] #projects-list .ps-section,
+        html[data-theme="arancia"] #projects-list .ps-features-wrap { border-top: 1px solid rgba(166, 180, 200, 0.35) !important; }
         html[data-theme="arancia"] #projects-list .ps-title,
-        html[data-theme="arancia"] #projects-list .ps-flagship-title {
-            color: #1e293b !important;
-        }
+        html[data-theme="arancia"] #projects-list .ps-flagship-title,
+        html[data-theme="arancia"] #projects-list .ps-feature-item { color: #1e293b !important; }
         html[data-theme="arancia"] #projects-list .ps-index-num,
         html[data-theme="arancia"] #projects-list .ps-flagship-label,
-        html[data-theme="arancia"] #projects-list .ps-subtitle {
-            color: #ea580c !important;
-        }
-        html[data-theme="arancia"] #projects-list .ps-flagship-dot {
-            background: #ea580c !important;
-        }
-        html[data-theme="arancia"] #projects-list .ps-badge-text {
-            color: #64748b !important;
-        }
-        html[data-theme="arancia"] #projects-list .ps-features-heading {
-            color: #0f172a !important;
-        }
-        html[data-theme="arancia"] #projects-list .ps-desc {
-            color: #475569 !important;
-        }
-        html[data-theme="arancia"] #projects-list .ps-features-wrap {
-            border-top: 1px solid rgba(166, 180, 200, 0.35) !important;
-        }
-        html[data-theme="arancia"] #projects-list .ps-feature-item {
-            color: #1e293b !important;
-            border-left-color: #ff9f43 !important;
-        }
-        html[data-theme="arancia"] #projects-list .ps-flagship-feature {
-            border-top: 1px solid rgba(166, 180, 200, 0.45) !important;
-        }
-        html[data-theme="arancia"] #projects-list .ps-flagship-feature-title {
-            color: #1e293b !important;
-        }
+        html[data-theme="arancia"] #projects-list .ps-subtitle { color: #ea580c !important; }
+        html[data-theme="arancia"] #projects-list .ps-flagship-dot { background: #ea580c !important; }
+        html[data-theme="arancia"] #projects-list .ps-feature-item::before { background-color: #ff9f43 !important; }
+        html[data-theme="arancia"] #projects-list .ps-badge-text { color: #64748b !important; }
+        html[data-theme="arancia"] #projects-list .ps-features-heading { color: #0f172a !important; }
+        html[data-theme="arancia"] #projects-list .ps-desc { color: #475569 !important; }
         html[data-theme="arancia"] #projects-list .ps-tag {
             background: #ffffff !important;
             color: #334155 !important;
             border: 1px solid rgba(166, 180, 200, 0.35) !important;
         }
-        html[data-theme="arancia"] #projects-list .ps-media-viewport {
+        html[data-theme="arancia"] #projects-list .ps-media-viewport,
+        html[data-theme="arancia"] #projects-list .ps-flagship-hero {
             border: 1px solid rgba(166, 180, 200, 0.35) !important;
             box-shadow: 12px 12px 26px rgba(166, 180, 200, 0.35), -8px -8px 20px rgba(255, 255, 255, 0.9) !important;
         }
-        html[data-theme="arancia"] #projects-list .ps-flagship-hero {
-            border: 1px solid rgba(166, 180, 200, 0.35) !important;
-            box-shadow: 14px 14px 30px rgba(166, 180, 200, 0.4), -8px -8px 20px rgba(255, 255, 255, 0.9) !important;
+
+        /* --- Lightbox Touch & Mobile Optimization --- */
+        #lightbox-modal,
+        #lightbox-img-container,
+        #lightbox-img {
+            touch-action: none;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+        #lightbox-img {
+            will-change: transform;
+            transform-origin: center center;
+        }
+        #lightbox-modal .zoom-toolbar {
+            bottom: max(20px, env(safe-area-inset-bottom, 20px));
+            padding: 6px 14px;
+            gap: 10px;
+            align-items: center;
+        }
+        #lightbox-modal .zoom-btn {
+            min-width: 40px;
+            min-height: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #lightbox-zoom-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--accent);
+            min-width: 44px;
+            text-align: center;
+        }
+        @media (max-width: 640px) {
+            #lightbox-modal .zoom-toolbar {
+                gap: 6px;
+                padding: 6px 10px;
+            }
+            #lightbox-modal > button[onclick*="navigateLightbox"] {
+                padding: 10px !important;
+            }
+        }
+
+        /* 1. Flagship Desktop: Description & Tags (Left, 7fr) + Key Features (Right, 5fr) */
+        @media (min-width: 1024px) {
+            #projects-list .ps-flagship-body:not(.is-single-col) {
+                grid-template-columns: minmax(0, 7fr) minmax(0, 5fr) !important;
+                gap: 3.5rem !important;
+            }
+            #projects-list .ps-flagship-info-col {
+                order: 1 !important;
+            }
+            #projects-list .ps-flagship-features-col {
+                order: 2 !important;
+            }
+            #projects-list .ps-flagship-info-col .ps-desc {
+                max-width: none !important;
+            }
+            html #projects-list .ps-flagship-features-col .ps-features-wrap,
+            html[data-theme] #projects-list .ps-flagship-features-col .ps-features-wrap {
+                padding-top: 0 !important;
+                border-top: none !important;
+            }
+        }
+
+        /* 2. Slightly bigger, balanced headings for Description & Key Features */
+        #projects-list .ps-features-heading {
+            font-size: clamp(1.35rem, 1.9vw, 1.75rem) !important;
+            font-weight: 800 !important;
+            letter-spacing: 0.03em !important;
+            line-height: 1.2 !important;
+        }
+
+        /* 3. Key Features: remove theme left-border bar & show clean bullet dots */
+        html #projects-list .ps-feature-item,
+        html[data-theme] #projects-list .ps-feature-item {
+            position: relative !important;
+            border-left: none !important;
+            padding-left: 1.15rem !important;
+        }
+        #projects-list .ps-feature-item::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0.55em;
+            width: 6px;
+            height: 6px;
+            border-radius: 9999px;
+            background-color: var(--accent);
+        }
+
+        /* Theme-matched bullet dot colors */
+        html[data-theme="gotham"] #projects-list .ps-feature-item::before {
+            background-color: #ffffff !important;
+        }
+        html[data-theme="panycandy"] #projects-list .ps-feature-item::before {
+            background-color: #000000 !important;
+        }
+        html[data-theme="glassortcele"] #projects-list .ps-feature-item::before {
+            background-color: #00f2fe !important;
+        }
+        html[data-theme="offoto"] #projects-list .ps-feature-item::before {
+            background-color: #007aff !important;
+        }
+        html[data-theme="arancia"] #projects-list .ps-feature-item::before {
+            background-color: #ff9f43 !important;
+        }
+
+        /* Lightbox Touch & Mobile Optimization */
+        #lightbox-modal,
+        #lightbox-img-container,
+        #lightbox-img {
+            touch-action: none;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        #lightbox-img {
+            will-change: transform;
+            transform-origin: center center;
+        }
+
+        #lightbox-modal .zoom-toolbar {
+            bottom: max(20px, env(safe-area-inset-bottom, 20px));
+            padding: 6px 14px;
+            gap: 10px;
+            align-items: center;
+        }
+
+        #lightbox-modal .zoom-btn {
+            min-width: 40px;
+            min-height: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #lightbox-zoom-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--accent);
+            min-width: 44px;
+            text-align: center;
+        }
+
+        @media (max-width: 640px) {
+            #lightbox-modal .zoom-toolbar {
+                gap: 6px;
+                padding: 6px 10px;
+            }
+            #lightbox-modal > button[onclick*="navigateLightbox"] {
+                padding: 10px !important;
+            }
         }
 
     </style>
@@ -4051,14 +4067,6 @@ Happy coding!
         }
         @media (max-width: 768px) {
             #home .hero-heading {
-                width: 100%;
-                font-size: clamp(2.1rem, 7.2vw, 3.8rem) !important;
-                line-height: 1.02 !important;
-                letter-spacing: -0.04em !important;
-            }
-        }
-        @media (max-width: 768px) {
-            #home .hero-heading {
                 width: min(92vw, 590px);
                 font-size: clamp(2rem, 8vw, 4.2rem) !important;
                 line-height: 0.96 !important;
@@ -4066,7 +4074,7 @@ Happy coding!
             }
         }
 
-        
+        /* Full-width cookie consent bar */
         #cookie-consent {
             box-sizing: border-box !important;
             left: 0 !important;
@@ -4132,7 +4140,7 @@ Happy coding!
             }
         }
 
-        
+        /* Hover visibility & contrast safeguards across all themes */
         html:not([data-theme]) #menu-toggle:hover .menu-line-1,
         html:not([data-theme]) #menu-toggle:hover .menu-line-2,
         html:not([data-theme]) #menu-toggle:hover .menu-line-3 {
@@ -4218,15 +4226,11 @@ Happy coding!
             color: #000000 !important;
         }
 
-        html[data-theme="gotham"] .theme-option:hover *,
-        html[data-theme="gotham"] .theme-option.active *,
-        html[data-theme="gotham"] .carousel-btn:hover *,
-        html[data-theme="gotham"] .view-btn:hover *,
-        html[data-theme="gotham"] .zoom-btn:hover *,
-        html[data-theme="gotham"] #lightbox-modal button:hover *,
-        html[data-theme="gotham"] footer a.group:hover > div:first-child * {
-            color: #000000 !important;
-            stroke: #000000 !important;
+        html[data-theme="gotham"] #projects-list .carousel-btn {
+            background: rgba(0, 0, 0, 0.85) !important;
+            color: #ffffff !important;
+            border: 1.5px solid rgba(255, 255, 255, 0.75) !important;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7) !important;
         }
 
         html[data-theme="panycandy"] .btn-solid-lime:hover,
@@ -4252,259 +4256,64 @@ Happy coding!
             stroke: #ffffff !important;
         }
 </style>
-    
-
-    <style>
-        
+    <style id="hzp-project-transition-only">
+        /* HZP project-page transition-only patch: no other page systems are changed. */
         #preloader {
             opacity: 1;
             transition: visibility 0s linear 0.9s, opacity 0.2s ease;
         }
 
-        body.page-exit #preloader,
-        body.page-exit.system-ready #preloader {
+        body.hzp-project-exit #preloader {
             display: flex !important;
             visibility: visible !important;
-            opacity: 1;
-            pointer-events: auto;
-            transition: none;
+            opacity: 1 !important;
+            pointer-events: auto !important;
+            transition: none !important;
         }
 
-        body.page-exit.system-ready .curtain-top,
-        body.page-exit .curtain-top {
+        body.hzp-project-exit .curtain-top,
+        body.hzp-project-exit.system-ready .curtain-top {
             transform: translateY(0) !important;
-            transition: transform 0.52s cubic-bezier(0.76, 0, 0.24, 1) !important;
+            transition: transform 0.58s cubic-bezier(0.76, 0, 0.24, 1) !important;
         }
 
-        body.page-exit.system-ready .curtain-bottom,
-        body.page-exit .curtain-bottom {
+        body.hzp-project-exit .curtain-bottom,
+        body.hzp-project-exit.system-ready .curtain-bottom {
             transform: translateY(0) !important;
-            transition: transform 0.52s cubic-bezier(0.76, 0, 0.24, 1) !important;
+            transition: transform 0.58s cubic-bezier(0.76, 0, 0.24, 1) !important;
         }
 
-        body.page-exit .curtain-seam {
-            width: 100%;
-            height: 2px;
-            opacity: 1;
-            background: var(--accent);
-            box-shadow: 0 0 24px var(--accent), 0 0 10px #fff;
-            transition: width 0.32s ease, opacity 0.18s ease 0.34s;
+        body.hzp-project-exit .curtain-seam {
+            width: 100% !important;
+            height: 2px !important;
+            opacity: 1 !important;
+            background: var(--accent) !important;
+            box-shadow: 0 0 24px var(--accent), 0 0 10px #fff !important;
+            transition: width 0.34s ease, opacity 0.18s ease 0.38s !important;
         }
 
-        body.page-exit .loader-terminal {
-            opacity: 0;
-            transform: scale(0.86) translateY(8px);
-            filter: blur(4px);
-            transition: opacity 0.22s ease, transform 0.3s ease, filter 0.22s ease;
+        body.hzp-project-exit .loader-terminal {
+            opacity: 0 !important;
+            transform: scale(0.86) translateY(8px) !important;
+            filter: blur(4px) !important;
+            transition: opacity 0.22s ease, transform 0.3s ease, filter 0.22s ease !important;
         }
 
-        body.page-exit #main-content-wrapper {
-            pointer-events: none;
-            user-select: none;
+        body.hzp-project-exit #main-content-wrapper {
+            pointer-events: none !important;
+            user-select: none !important;
         }
 
         @media (prefers-reduced-motion: reduce) {
-            body.page-exit .curtain-top,
-            body.page-exit .curtain-bottom,
-            body.page-exit .curtain-seam {
+            body.hzp-project-exit .curtain-top,
+            body.hzp-project-exit .curtain-bottom,
+            body.hzp-project-exit .curtain-seam,
+            body.hzp-project-exit .loader-terminal {
                 transition-duration: 0.01ms !important;
             }
         }
-
     </style>
-
-    <style id="hzp-header-visibility-layer">
-        
-        :root {
-            --hzp-header-surface: rgba(39, 42, 33, 0.94);
-            --hzp-header-fg: #ffffff;
-            --hzp-header-button: #ffffff;
-            --hzp-header-button-fg: #111111;
-            --hzp-header-hover: #d2fc2a;
-            --hzp-header-hover-fg: #111111;
-            --hzp-header-border: rgba(210, 252, 42, 0.55);
-            --hzp-header-panel: #272a21;
-        }
-        html[data-theme="gotham"] {
-            --hzp-header-surface: #000000;
-            --hzp-header-fg: #ffffff;
-            --hzp-header-button: #ffffff;
-            --hzp-header-button-fg: #000000;
-            --hzp-header-hover: #000000;
-            --hzp-header-hover-fg: #ffffff;
-            --hzp-header-border: #ffffff;
-            --hzp-header-panel: #000000;
-        }
-        html[data-theme="panycandy"] {
-            --hzp-header-surface: #ffffff;
-            --hzp-header-fg: #000000;
-            --hzp-header-button: #ffffff;
-            --hzp-header-button-fg: #000000;
-            --hzp-header-hover: #ffb703;
-            --hzp-header-hover-fg: #000000;
-            --hzp-header-border: #000000;
-            --hzp-header-panel: #ffffff;
-        }
-        html[data-theme="glassortcele"] {
-            --hzp-header-surface: rgba(15, 23, 42, 0.9);
-            --hzp-header-fg: #f8fafc;
-            --hzp-header-button: rgba(255, 255, 255, 0.1);
-            --hzp-header-button-fg: #f8fafc;
-            --hzp-header-hover: #00f2fe;
-            --hzp-header-hover-fg: #0f172a;
-            --hzp-header-border: rgba(0, 242, 254, 0.75);
-            --hzp-header-panel: #0f172a;
-        }
-        html[data-theme="offoto"] {
-            --hzp-header-surface: #e0e5ec;
-            --hzp-header-fg: #333333;
-            --hzp-header-button: #e0e5ec;
-            --hzp-header-button-fg: #333333;
-            --hzp-header-hover: #007aff;
-            --hzp-header-hover-fg: #ffffff;
-            --hzp-header-border: #007aff;
-            --hzp-header-panel: #e0e5ec;
-        }
-        html[data-theme="arancia"] {
-            --hzp-header-surface: #f0f4f8;
-            --hzp-header-fg: #2d3436;
-            --hzp-header-button: #f0f4f8;
-            --hzp-header-button-fg: #2d3436;
-            --hzp-header-hover: #ff9f43;
-            --hzp-header-hover-fg: #ffffff;
-            --hzp-header-border: #ff9f43;
-            --hzp-header-panel: #f0f4f8;
-        }
-
-        #main-nav { z-index: 100 !important; }
-        #main-nav #nav-inner {
-            color: var(--hzp-header-fg) !important;
-        }
-        #main-nav #nav-logo,
-        #main-nav #nav-logo span,
-        #main-nav #nav-inner > a:not(.btn-solid-lime):not(.btn-solid-white) {
-            color: var(--hzp-header-fg) !important;
-            text-shadow: none;
-        }
-        #main-nav #nav-inner > .btn-solid-lime,
-        #main-nav #nav-inner > .btn-solid-white,
-        #main-nav #theme-toggle-btn,
-        #main-nav #lang-toggle,
-        #main-nav #menu-toggle,
-        #main-nav #menu-toggle-desktop {
-            position: relative;
-            isolation: isolate;
-            color: var(--hzp-header-button-fg) !important;
-            background: var(--hzp-header-button) !important;
-            border: 2px solid var(--hzp-header-border) !important;
-            box-shadow: 4px 4px 0 color-mix(in srgb, var(--hzp-header-border) 65%, transparent) !important;
-            opacity: 1 !important;
-            visibility: visible !important;
-            transition: color .25s ease, background-color .25s ease, border-color .25s ease, box-shadow .25s ease, transform .25s cubic-bezier(.34,1.56,.64,1) !important;
-        }
-        #main-nav #nav-inner > .btn-solid-lime:hover,
-        #main-nav #nav-inner > .btn-solid-white:hover,
-        #main-nav #theme-toggle-btn:hover,
-        #main-nav #lang-toggle:hover,
-        #main-nav #menu-toggle:hover,
-        #main-nav #menu-toggle-desktop:hover {
-            color: var(--hzp-header-hover-fg) !important;
-            background: var(--hzp-header-hover) !important;
-            border-color: var(--hzp-header-hover) !important;
-            box-shadow: 2px 2px 0 var(--hzp-header-border) !important;
-            transform: translate(2px, 2px) !important;
-        }
-        #main-nav #nav-inner button svg,
-        #main-nav #nav-inner button i,
-        #main-nav #nav-inner button svg * {
-            color: currentColor !important;
-            stroke: currentColor !important;
-            opacity: 1 !important;
-        }
-        #main-nav #nav-inner .menu-line-1,
-        #main-nav #nav-inner .menu-line-2,
-        #main-nav #nav-inner .menu-line-3 {
-            background-color: currentColor !important;
-        }
-        #main-nav #nav-inner .btn-solid-lime > *,
-        #main-nav #nav-inner .btn-solid-white > * {
-            color: inherit !important;
-        }
-
-        #main-nav #theme-dropdown {
-            background: var(--hzp-header-panel) !important;
-            border: 2px solid var(--hzp-header-border) !important;
-            box-shadow: 6px 6px 0 color-mix(in srgb, var(--hzp-header-border) 55%, transparent) !important;
-        }
-        #main-nav #theme-dropdown .theme-option {
-            color: var(--hzp-header-fg) !important;
-            background: transparent !important;
-            border: 0 !important;
-        }
-        #main-nav #theme-dropdown .theme-option:hover,
-        #main-nav #theme-dropdown .theme-option.active {
-            color: var(--hzp-header-hover-fg) !important;
-            background: var(--hzp-header-hover) !important;
-        }
-        #main-nav #theme-dropdown .theme-option svg,
-        #main-nav #theme-dropdown .theme-option i {
-            color: currentColor !important;
-            stroke: currentColor !important;
-        }
-
-        #mobile-menu {
-            background-color: var(--hzp-header-panel) !important;
-            color: var(--hzp-header-fg) !important;
-        }
-        #mobile-menu .mobile-nav-link {
-            color: var(--hzp-header-fg) !important;
-            text-shadow: none !important;
-        }
-        #mobile-menu .mobile-nav-link:hover,
-        #mobile-menu .mobile-nav-link:focus-visible,
-        #mobile-menu .mobile-nav-link.text-\[\#d2fc2a\] {
-            color: var(--hzp-header-hover) !important;
-        }
-        #mobile-menu #mobile-theme-toggle-btn,
-        #mobile-menu #mobile-lang-toggle,
-        #mobile-menu #menu-close {
-            color: var(--hzp-header-button-fg) !important;
-            background: var(--hzp-header-button) !important;
-            border: 2px solid var(--hzp-header-border) !important;
-            box-shadow: 4px 4px 0 color-mix(in srgb, var(--hzp-header-border) 65%, transparent) !important;
-        }
-        #mobile-menu #mobile-theme-toggle-btn:hover,
-        #mobile-menu #mobile-lang-toggle:hover,
-        #mobile-menu #menu-close:hover {
-            color: var(--hzp-header-hover-fg) !important;
-            background: var(--hzp-header-hover) !important;
-            border-color: var(--hzp-header-hover) !important;
-            box-shadow: 2px 2px 0 var(--hzp-header-border) !important;
-            transform: translate(2px, 2px) !important;
-        }
-        #mobile-menu #mobile-theme-dropdown .mobile-theme-option {
-            color: var(--hzp-header-fg) !important;
-            border-color: color-mix(in srgb, var(--hzp-header-border) 65%, transparent) !important;
-        }
-        #mobile-menu #mobile-theme-dropdown .mobile-theme-option:hover,
-        #mobile-menu #mobile-theme-dropdown .mobile-theme-option.active {
-            color: var(--hzp-header-hover-fg) !important;
-            background: var(--hzp-header-hover) !important;
-            border-color: var(--hzp-header-hover) !important;
-        }
-        #mobile-menu button svg,
-        #mobile-menu button i,
-        #mobile-menu button svg * {
-            color: currentColor !important;
-            stroke: currentColor !important;
-        }
-        @media (max-width: 767px) {
-            #main-nav #nav-inner { width: calc(100% - 24px) !important; }
-            #main-nav #menu-toggle { display: flex !important; opacity: 1 !important; visibility: visible !important; }
-        }
-    </style>
-
-</head>
+    </head>
 
 <body class="relative min-h-screen flex flex-col">
 
@@ -4695,7 +4504,8 @@ Happy coding!
                     style="left: 45%; animation-delay: -12s;">&gt;_</span>
                 <span class="code-symbol code-anim-1 text-2xl lg:text-4xl"
                     style="left: 65%; animation-delay: -2s;">()=&gt;</span>
-                <span class="code-symbol code-anim-2 text-xl lg:text-3xl" style="left: 85%; animation-delay: -8s;"></span>
+                <span class="code-symbol code-anim-2 text-xl lg:text-3xl" style="left: 85%; animation-delay: -8s;">/*
+                    */</span>
                 <span class="code-symbol code-anim-3 text-2xl lg:text-3xl"
                     style="left: 15%; animation-delay: -15s;">if()</span>
                 <span class="code-symbol code-anim-1 text-lg lg:text-2xl" style="left: 75%; animation-delay: -4s;">[
@@ -4999,7 +4809,7 @@ Happy coding!
         </div>
     </div>
 
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    <script>
         const lenis = new Lenis({
             duration: 1.0,
             easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
@@ -5145,10 +4955,6 @@ Happy coding!
         resizeHeroParticles();
 
         function raf(time) {
-            if (document.hidden) {
-                requestAnimationFrame(raf);
-                return;
-            }
             lenis.raf(time);
 
             glowX += (mouseX - glowX) * 0.15;
@@ -5623,55 +5429,206 @@ Happy coding!
         let currentLightboxImages = [];
         let currentLightboxIndex = 0;
         let zoomLevel = 1;
+        const MIN_ZOOM = 0.4; // Can minimize down to 40% of original size
+        const MAX_ZOOM = 4;   // Can zoom up to 400%
+        const ZOOM_STEP = 0.25;
+
         let isDragging = false;
-        let startX, startY;
+        let startX = 0, startY = 0;
         let currentTranslateX = 0;
         let currentTranslateY = 0;
 
+        // Touch gesture state (pinch, swipe, double-tap)
+        let isPinching = false;
+        let pinchStartDist = 0;
+        let pinchStartZoom = 1;
+        let swipeStartX = 0;
+        let swipeStartY = 0;
+        let swipeDeltaX = 0;
+        let lastTapTime = 0;
+
         const lightboxModal = document.getElementById('lightbox-modal');
+        const lightboxContainer = document.getElementById('lightbox-img-container');
         const lightboxImg = document.getElementById('lightbox-img');
         const lightboxCounter = document.getElementById('lightbox-counter');
 
-        lightboxImg.addEventListener('mousedown', dragStart);
-        lightboxImg.addEventListener('touchstart', dragStart, { passive: false });
+        // Inject live zoom % readout into existing zoom toolbar (no HTML edit needed)
+        const zoomToolbar = lightboxModal?.querySelector('.zoom-toolbar');
+        let zoomLabelEl = document.getElementById('lightbox-zoom-label');
+        if (zoomToolbar && !zoomLabelEl) {
+            zoomLabelEl = document.createElement('span');
+            zoomLabelEl.id = 'lightbox-zoom-label';
+            zoomLabelEl.textContent = '100%';
+            const resetBtn = zoomToolbar.querySelector('[onclick*="resetZoom"]');
+            if (resetBtn) resetBtn.after(zoomLabelEl);
+            else zoomToolbar.appendChild(zoomLabelEl);
+        }
 
-        window.addEventListener('mousemove', drag);
-        window.addEventListener('touchmove', drag, { passive: false });
+        function clampZoom(val) {
+            return Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, Math.round(val * 100) / 100));
+        }
 
-        window.addEventListener('mouseup', dragEnd);
-        window.addEventListener('touchend', dragEnd);
-        window.addEventListener('mouseleave', dragEnd);
+        function getTouchDistance(touches) {
+            const dx = touches[0].clientX - touches[1].clientX;
+            const dy = touches[0].clientY - touches[1].clientY;
+            return Math.hypot(dx, dy);
+        }
 
-        function dragStart(e) {
+        // Mouse pan (when zoomed in)
+        lightboxImg.addEventListener('mousedown', (e) => {
             if (zoomLevel <= 1) return;
+            e.preventDefault();
             isDragging = true;
             lightboxImg.style.transition = 'none';
+            startX = e.clientX - currentTranslateX;
+            startY = e.clientY - currentTranslateY;
+        });
 
-            let clientX = e.type.includes('mouse') ? e.clientX : e.touches[0].clientX;
-            let clientY = e.type.includes('mouse') ? e.clientY : e.touches[0].clientY;
-
-            startX = clientX - currentTranslateX;
-            startY = clientY - currentTranslateY;
-        }
-
-        function drag(e) {
+        window.addEventListener('mousemove', (e) => {
             if (!isDragging || zoomLevel <= 1) return;
             e.preventDefault();
-
-            let clientX = e.type.includes('mouse') ? e.clientX : e.touches[0].clientX;
-            let clientY = e.type.includes('mouse') ? e.clientY : e.touches[0].clientY;
-
-            currentTranslateX = clientX - startX;
-            currentTranslateY = clientY - startY;
-
+            currentTranslateX = e.clientX - startX;
+            currentTranslateY = e.clientY - startY;
             updateZoom();
-        }
+        });
 
-        function dragEnd() {
+        window.addEventListener('mouseup', () => {
             if (!isDragging) return;
             isDragging = false;
-            lightboxImg.style.transition = 'transform 0.3s ease-out';
-        }
+            lightboxImg.style.transition = 'transform 0.25s ease-out';
+        });
+
+        // Mouse wheel zoom (desktop)
+        lightboxContainer.addEventListener('wheel', (e) => {
+            if (!lightboxModal.classList.contains('active')) return;
+            e.preventDefault();
+            const delta = e.deltaY < 0 ? 0.2 : -0.2;
+            zoomLevel = clampZoom(zoomLevel + delta);
+            if (zoomLevel <= 1) {
+                currentTranslateX = 0;
+                currentTranslateY = 0;
+            }
+            lightboxImg.style.transition = 'transform 0.15s ease-out';
+            updateZoom();
+        }, { passive: false });
+
+        // Touch gestures: Pinch-to-Zoom, One-Finger Pan, Swipe Left/Right, Double-Tap
+        lightboxContainer.addEventListener('touchstart', (e) => {
+            if (!lightboxModal.classList.contains('active')) return;
+
+            if (e.touches.length === 2) {
+                isPinching = true;
+                isDragging = false;
+                pinchStartDist = getTouchDistance(e.touches);
+                pinchStartZoom = zoomLevel;
+                lightboxImg.style.transition = 'none';
+                return;
+            }
+
+            if (e.touches.length === 1) {
+                const now = Date.now();
+                const touch = e.touches[0];
+
+                // Double-tap toggles between 1x and 2x (or resets to 1x if minimized)
+                if (now - lastTapTime < 280) {
+                    e.preventDefault();
+                    lastTapTime = 0;
+                    lightboxImg.style.transition = 'transform 0.28s ease-out';
+                    if (zoomLevel !== 1) {
+                        resetZoom();
+                    } else {
+                        zoomLevel = 2;
+                        currentTranslateX = 0;
+                        currentTranslateY = 0;
+                        updateZoom();
+                    }
+                    return;
+                }
+                lastTapTime = now;
+
+                if (zoomLevel > 1) {
+                    // Pan zoomed image
+                    isDragging = true;
+                    lightboxImg.style.transition = 'none';
+                    startX = touch.clientX - currentTranslateX;
+                    startY = touch.clientY - currentTranslateY;
+                } else {
+                    // Track horizontal swipe for next/prev image
+                    swipeStartX = touch.clientX;
+                    swipeStartY = touch.clientY;
+                    swipeDeltaX = 0;
+                    lightboxImg.style.transition = 'none';
+                }
+            }
+        }, { passive: false });
+
+        lightboxContainer.addEventListener('touchmove', (e) => {
+            if (!lightboxModal.classList.contains('active')) return;
+
+            if (isPinching && e.touches.length === 2) {
+                e.preventDefault();
+                const dist = getTouchDistance(e.touches);
+                if (pinchStartDist > 0) {
+                    zoomLevel = clampZoom(pinchStartZoom * (dist / pinchStartDist));
+                    if (zoomLevel <= 1) {
+                        currentTranslateX = 0;
+                        currentTranslateY = 0;
+                    }
+                    updateZoom();
+                }
+                return;
+            }
+
+            if (e.touches.length === 1) {
+                const touch = e.touches[0];
+                if (isDragging && zoomLevel > 1) {
+                    e.preventDefault();
+                    currentTranslateX = touch.clientX - startX;
+                    currentTranslateY = touch.clientY - startY;
+                    updateZoom();
+                } else if (zoomLevel <= 1 && currentLightboxImages.length > 1) {
+                    const dx = touch.clientX - swipeStartX;
+                    const dy = touch.clientY - swipeStartY;
+                    if (Math.abs(dx) > Math.abs(dy)) {
+                        e.preventDefault();
+                        swipeDeltaX = dx;
+                        lightboxImg.style.transform = `translate(${dx * 0.45}px, 0px) scale(${zoomLevel})`;
+                    }
+                }
+            }
+        }, { passive: false });
+
+        lightboxContainer.addEventListener('touchend', (e) => {
+            if (isPinching && e.touches.length < 2) {
+                isPinching = false;
+                lightboxImg.style.transition = 'transform 0.25s ease-out';
+                updateZoom();
+                return;
+            }
+
+            if (isDragging) {
+                isDragging = false;
+                lightboxImg.style.transition = 'transform 0.25s ease-out';
+                return;
+            }
+
+            if (zoomLevel <= 1 && Math.abs(swipeDeltaX) > 55 && currentLightboxImages.length > 1) {
+                const dir = swipeDeltaX < 0 ? 1 : -1;
+                swipeDeltaX = 0;
+                navigateLightbox(dir);
+            } else if (swipeDeltaX !== 0) {
+                swipeDeltaX = 0;
+                lightboxImg.style.transition = 'transform 0.25s ease-out';
+                updateZoom();
+            }
+        });
+
+        // Tap dark backdrop outside image to close
+        lightboxContainer.addEventListener('click', (e) => {
+            if (e.target === lightboxContainer && zoomLevel <= 1) {
+                closeFullscreen();
+            }
+        });
 
         window.openFullscreen = function (carouselId) {
             const container = document.getElementById(carouselId);
@@ -5687,7 +5644,7 @@ Happy coding!
             lightboxModal.classList.add('active');
             document.body.style.overflow = 'hidden';
             lenis.stop();
-        }
+        };
 
         window.closeFullscreen = function () {
             lightboxModal.classList.remove('active');
@@ -5695,7 +5652,7 @@ Happy coding!
             document.body.style.overflow = 'auto';
             resetZoom();
             lenis.start();
-        }
+        };
 
         window.navigateLightbox = function (direction) {
             currentLightboxIndex += direction;
@@ -5703,7 +5660,7 @@ Happy coding!
             if (currentLightboxIndex >= currentLightboxImages.length) currentLightboxIndex = 0;
             resetZoom();
             updateLightboxContent();
-        }
+        };
 
         function updateLightboxContent() {
             lightboxImg.classList.remove('image-loaded');
@@ -5715,35 +5672,33 @@ Happy coding!
 
         function updateZoom() {
             lightboxImg.style.transform = `translate(${currentTranslateX}px, ${currentTranslateY}px) scale(${zoomLevel})`;
+            lightboxImg.style.cursor = zoomLevel > 1 ? 'grab' : 'default';
+            if (zoomLabelEl) zoomLabelEl.textContent = `${Math.round(zoomLevel * 100)}%`;
         }
 
         window.zoomIn = function () {
-            if (zoomLevel < 3) {
-                zoomLevel += 0.25;
-                lightboxImg.style.transition = 'transform 0.3s ease-out';
-                updateZoom();
-            }
-        }
+            zoomLevel = clampZoom(zoomLevel + ZOOM_STEP);
+            lightboxImg.style.transition = 'transform 0.25s ease-out';
+            updateZoom();
+        };
 
         window.zoomOut = function () {
-            if (zoomLevel > 1) {
-                zoomLevel -= 0.25;
-                if (zoomLevel <= 1) {
-                    resetZoom();
-                } else {
-                    lightboxImg.style.transition = 'transform 0.3s ease-out';
-                    updateZoom();
-                }
+            zoomLevel = clampZoom(zoomLevel - ZOOM_STEP);
+            if (zoomLevel <= 1) {
+                currentTranslateX = 0;
+                currentTranslateY = 0;
             }
-        }
+            lightboxImg.style.transition = 'transform 0.25s ease-out';
+            updateZoom();
+        };
 
         window.resetZoom = function () {
             zoomLevel = 1;
             currentTranslateX = 0;
             currentTranslateY = 0;
-            lightboxImg.style.transition = 'transform 0.3s ease-out';
+            lightboxImg.style.transition = 'transform 0.25s ease-out';
             updateZoom();
-        }
+        };
 
         document.addEventListener('keydown', function (e) {
             if (!lightboxModal.classList.contains('active')) return;
@@ -5752,6 +5707,7 @@ Happy coding!
             if (e.key === 'ArrowRight') navigateLightbox(1);
             if (e.key === '+' || e.key === '=') zoomIn();
             if (e.key === '-') zoomOut();
+            if (e.key === '0') resetZoom();
         });
 
         const themeOptions = document.querySelectorAll('.theme-option, .mobile-theme-option');
@@ -5797,11 +5753,15 @@ Happy coding!
             }
             const mobThemeText = document.getElementById('mobile-theme-text');
             if (mobThemeText) {
-                let themeName = 'GOTHAM';
-                if (theme === 'panycandy') themeName = 'PANYCANDY';
-                if (theme === 'glassortcele') themeName = 'GLASSORTCELE';
-                if (theme === 'offoto') themeName = 'OFFOTO';
-                if (theme === 'arancia' || theme === 'gotham') themeName = 'ARANCIA';
+                const themeNames = {
+                    gotham: 'GOTHAM',
+                    grenomint: 'GRENOMINT',
+                    panycandy: 'PANYCANDY',
+                    glassortcele: 'GLASSORTCELE',
+                    offoto: 'OFFOTO',
+                    arancia: 'ARANCIA'
+                };
+                const themeName = themeNames[theme] || 'GOTHAM';
                 mobThemeText.innerText = `THEME: ${themeName}`;
             }
             themeOptions.forEach(opt => {
@@ -6082,6 +6042,27 @@ Happy coding!
             `;
         }
 
+        function buildBalancedFeaturesHTML(features = []) {
+            if (!features.length) return "";
+            const colCount = features.length <= 5 ? 1 : features.length <= 12 ? 2 : features.length <= 21 ? 3 : 4;
+            const perCol = Math.ceil(features.length / colCount);
+            const columns = [];
+            for (let i = 0; i < features.length; i += perCol) {
+                columns.push(features.slice(i, i + perCol));
+            }
+            return `
+                <div class="ps-features-columns cols-${columns.length}">
+                    ${columns.map(col => `
+                        <ul class="ps-features-list">
+                            ${col.map(f => `
+                                <li class="ps-feature-item" data-en="${escapeHtml(f.en || '')}" data-mm="${escapeHtml(f.mm || f.en || '')}">${escapeHtml(f.en || '')}</li>
+                            `).join("")}
+                        </ul>
+                    `).join("")}
+                </div>
+            `;
+        }
+
         function renderStandardProject(p, idx) {
             const carouselId = `carousel-dyn-${idx + 1}`;
             const isEven = idx % 2 === 0;
@@ -6112,18 +6093,10 @@ Happy coding!
                         </div>
                     </div>
 
-                    <p class="ps-desc reveal-element reveal-up" style="transition-delay: 0.06s;"
-                        data-en="${escapeHtml(descEn)}" data-mm="${escapeHtml(descMm)}">${escapeHtml(descEn)}</p>
-
-                    ${features.length ? `
-                    <div class="ps-features-wrap reveal-element reveal-up" style="transition-delay: 0.12s;">
-                        <h4 class="ps-features-heading" data-en="${escapeHtml(featuresTitleEn)}" data-mm="${escapeHtml(featuresTitleMm)}">${escapeHtml(featuresTitleEn)}</h4>
-                        ${buildFeatureColumnsHTML(features)}
-                    </div>` : ""}
-
-                    ${tags.length ? `
-                    <div class="ps-tags-row reveal-element reveal-up" style="transition-delay: 0.18s;">
-                        ${tags.map(t => `<span class="ps-tag">${escapeHtml(t)}</span>`).join("")}
+                    ${descEn ? `
+                    <div class="flex flex-col gap-3 pt-2 reveal-element reveal-up" style="transition-delay: 0.06s;">
+                        <h4 class="ps-features-heading" data-en="Description" data-mm="အကြောင်းအရာ">Description</h4>
+                        <p class="ps-desc" data-en="${escapeHtml(descEn)}" data-mm="${escapeHtml(descMm)}">${escapeHtml(descEn)}</p>
                     </div>` : ""}
                 </div>
             `;
@@ -6133,16 +6106,26 @@ Happy coding!
                     <div class="ps-media-viewport ps-aspect-standard">
                         ${buildCarouselHTML(carouselId, p.images, false, idx < 2)}
                     </div>
+                    ${tags.length ? `
+                    <div class="ps-tags-row">
+                        ${tags.map(t => `<span class="ps-tag">${escapeHtml(t)}</span>`).join("")}
+                    </div>` : ""}
                 </div>
             `;
 
             return `
                 <section class="project-section-cv ps-section">
-                    <div class="ps-shell">
+                    <div class="ps-shell ps-standard-wrap">
                         <article class="ps-grid-standard ${isEven ? '' : 'is-reversed'}">
                             ${detailsCol}
                             ${mediaCol}
                         </article>
+
+                        ${features.length ? `
+                        <div class="ps-features-wrap reveal-element reveal-up" style="transition-delay: 0.12s;">
+                            <h4 class="ps-features-heading" data-en="${escapeHtml(featuresTitleEn)}" data-mm="${escapeHtml(featuresTitleMm)}">${escapeHtml(featuresTitleEn)}</h4>
+                            ${buildBalancedFeaturesHTML(features)}
+                        </div>` : ""}
                     </div>
                 </section>
             `;
@@ -6162,6 +6145,8 @@ Happy coding!
             const featuresTitleMm = p.featuresTitleMm || featuresTitleEn;
             const features = Array.isArray(p.features) ? p.features : [];
             const tags = Array.isArray(p.tags) ? p.tags : [];
+            const hasInfo = Boolean(descEn || tags.length);
+            const isSingleCol = !hasInfo || !features.length;
 
             return `
                 <section class="project-section-cv ps-section">
@@ -6173,35 +6158,40 @@ Happy coding!
                                 </div>
                                 <div class="ps-flagship-hero-scrim" aria-hidden="true"></div>
                                 <div class="ps-flagship-hero-content">
-                                    <div class="ps-flagship-hero-grid">
-                                        <div class="space-y-3">
-                                            <div class="ps-flagship-label">
-                                                <span class="ps-flagship-dot" aria-hidden="true"></span>
-                                                <span>${escapeHtml(orderNum)}</span>
-                                                <span class="ps-meta-sep" aria-hidden="true"></span>
-                                                <span data-en="${escapeHtml(rawBadgeEn)}" data-mm="${escapeHtml(rawBadgeMm)}">${escapeHtml(rawBadgeEn)}</span>
-                                            </div>
-                                            <div>
-                                                <h2 class="ps-flagship-title">${escapeHtml(titleMain)}</h2>
-                                                ${titleSubEn ? `<p class="ps-subtitle" data-en="${escapeHtml(titleSubEn)}" data-mm="${escapeHtml(titleSubMm)}">${escapeHtml(titleSubEn)}</p>` : ""}
-                                            </div>
+                                    <div class="space-y-3">
+                                        <div class="ps-flagship-label">
+                                            <span class="ps-flagship-dot" aria-hidden="true"></span>
+                                            <span>${escapeHtml(orderNum)}</span>
+                                            <span class="ps-meta-sep" aria-hidden="true"></span>
+                                            <span data-en="${escapeHtml(rawBadgeEn)}" data-mm="${escapeHtml(rawBadgeMm)}">${escapeHtml(rawBadgeEn)}</span>
                                         </div>
-
-                                        <div class="space-y-4">
-                                            ${descEn ? `<p class="ps-desc" data-en="${escapeHtml(descEn)}" data-mm="${escapeHtml(descMm)}">${escapeHtml(descEn)}</p>` : ""}
-                                            ${tags.length ? `
-                                            <div class="ps-tags-row">
-                                                ${tags.map(t => `<span class="ps-tag">${escapeHtml(t)}</span>`).join("")}
-                                            </div>` : ""}
+                                        <div>
+                                            <h2 class="ps-flagship-title">${escapeHtml(titleMain)}</h2>
+                                            ${titleSubEn ? `<p class="ps-subtitle" data-en="${escapeHtml(titleSubEn)}" data-mm="${escapeHtml(titleSubMm)}">${escapeHtml(titleSubEn)}</p>` : ""}
                                         </div>
                                     </div>
                                 </div>
                             </div>
 
-                            ${features.length ? `
-                            <div class="ps-features-wrap reveal-element reveal-up" style="transition-delay: 0.1s;">
-                                <h4 class="ps-features-heading" data-en="${escapeHtml(featuresTitleEn)}" data-mm="${escapeHtml(featuresTitleMm)}">${escapeHtml(featuresTitleEn)}</h4>
-                                ${buildFeatureColumnsHTML(features)}
+                            ${(hasInfo || features.length) ? `
+                            <div class="ps-flagship-body${isSingleCol ? ' is-single-col' : ''}">
+                                ${hasInfo ? `
+                                <div class="ps-flagship-info-col reveal-element reveal-up" style="transition-delay: 0.06s;">
+                                    <h4 class="ps-features-heading" data-en="Description" data-mm="အကြောင်းအရာ">Description</h4>
+                                    ${descEn ? `<p class="ps-desc" data-en="${escapeHtml(descEn)}" data-mm="${escapeHtml(descMm)}">${escapeHtml(descEn)}</p>` : ""}
+                                    ${tags.length ? `
+                                    <div class="ps-tags-row">
+                                        ${tags.map(t => `<span class="ps-tag">${escapeHtml(t)}</span>`).join("")}
+                                    </div>` : ""}
+                                </div>` : ""}
+
+                                ${features.length ? `
+                                <div class="ps-flagship-features-col reveal-element reveal-up" style="transition-delay: 0.12s;">
+                                    <div class="ps-features-wrap">
+                                        <h4 class="ps-features-heading" data-en="${escapeHtml(featuresTitleEn)}" data-mm="${escapeHtml(featuresTitleMm)}">${escapeHtml(featuresTitleEn)}</h4>
+                                        ${buildFeatureColumnsHTML(features)}
+                                    </div>
+                                </div>` : ""}
                             </div>` : ""}
                         </article>
                     </div>
@@ -6340,98 +6330,63 @@ Happy coding!
 
         loadDynamicProjects();
     </script>
-
-
-    <script>
+    <script id="hzp-project-transition-only-script">
         (() => {
             'use strict';
 
+            /* HZP project-page transition-only patch: same-site links close the curtain first. */
             const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            const pageExitDuration = reduceMotion ? 0 : 540;
-            const sameOrigin = location.origin;
+            const exitDuration = reduceMotion ? 0 : 620;
+            const sameOrigin = window.location.origin;
             let navigating = false;
 
-            const isSafePageLink = (anchor, event) => {
-                if (!anchor || !anchor.href || navigating) return false;
-                if (event && (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) return false;
+            const getAnchor = event => {
+                const path = event.composedPath?.() || [];
+                return path.find(node => node instanceof HTMLAnchorElement) || event.target?.closest?.('a[href]');
+            };
+
+            const isSameSitePageLink = (anchor, event) => {
+                if (!anchor || navigating || !anchor.href) return false;
+                if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return false;
                 if (anchor.target && anchor.target !== '_self') return false;
-                if (anchor.hasAttribute('download')) return false;
-                if (anchor.dataset.noTransition !== undefined) return false;
-                if (anchor.closest('[data-no-transition]')) return false;
+                if (anchor.hasAttribute('download') || anchor.dataset.noTransition !== undefined || anchor.closest('[data-no-transition]')) return false;
 
                 let url;
-                try { url = new URL(anchor.href, location.href); } catch { return false; }
-                if (url.origin !== sameOrigin) return false;
-                if (url.protocol !== 'http:' && url.protocol !== 'https:') return false;
-                if (url.pathname === location.pathname && url.search === location.search) return false;
+                try { url = new URL(anchor.href, window.location.href); } catch { return false; }
+                if (url.origin !== sameOrigin || !/^https?:$/.test(url.protocol)) return false;
+                if (url.pathname === window.location.pathname && url.search === window.location.search) return false;
+                if (url.hash && url.pathname === window.location.pathname) return false;
                 return true;
             };
 
-            const prefetch = anchor => {
-                if (!anchor || anchor.dataset.hzpPrefetched) return;
-                let url;
-                try { url = new URL(anchor.href, location.href); } catch { return; }
-                if (url.origin !== sameOrigin || url.protocol === 'mailto:' || url.protocol === 'tel:') return;
-                const link = document.createElement('link');
-                link.rel = 'prefetch';
-                link.as = 'document';
-                link.href = url.href;
-                document.head.appendChild(link);
-                anchor.dataset.hzpPrefetched = 'true';
-            };
-
-            document.addEventListener('pointerover', event => {
-                const anchor = event.target.closest?.('a[href]');
-                if (anchor && isSafePageLink(anchor)) prefetch(anchor);
-            }, { passive: true });
-
             window.addEventListener('click', event => {
-                const anchor = event.composedPath?.().find(node => node instanceof HTMLAnchorElement) || event.target.closest?.('a[href]');
-                if (!isSafePageLink(anchor, event)) return;
+                const anchor = getAnchor(event);
+                if (!isSameSitePageLink(anchor, event)) return;
 
                 event.preventDefault();
                 event.stopImmediatePropagation();
                 navigating = true;
-                document.documentElement.classList.add('is-page-transitioning');
-                document.body.classList.add('page-exit');
+                document.documentElement.classList.add('hzp-project-transitioning');
+                document.body.classList.add('hzp-project-exit');
                 document.body.setAttribute('aria-busy', 'true');
 
-                window.setTimeout(() => window.location.assign(anchor.href), pageExitDuration);
+                window.setTimeout(() => {
+                    window.location.assign(anchor.href);
+                }, exitDuration);
             }, { capture: true });
 
-
-
-            const startFastEntry = () => {
-                if (document.body.classList.contains('page-exit')) return;
-                document.body.classList.remove('is-booting');
-                document.body.classList.add('system-ready');
-                document.body.removeAttribute('aria-busy');
-            };
-
-            if (document.readyState === 'loading') {
-                document.addEventListener('DOMContentLoaded', () => {
-                    window.setTimeout(startFastEntry, reduceMotion ? 0 : 90);
-                }, { once: true });
-            } else {
-                window.setTimeout(startFastEntry, reduceMotion ? 0 : 90);
-            }
-
-            window.addEventListener('pageshow', event => {
-                if (!event.persisted) return;
+            window.addEventListener('pageshow', () => {
                 navigating = false;
-                document.documentElement.classList.remove('is-page-transitioning');
-                document.body.classList.remove('page-exit');
-                document.body.classList.add('system-ready');
+                document.documentElement.classList.remove('hzp-project-transitioning', 'hzp-project-page-hidden');
+                document.body.classList.remove('hzp-project-exit');
                 document.body.removeAttribute('aria-busy');
             });
 
-
             document.addEventListener('visibilitychange', () => {
-                document.documentElement.classList.toggle('hzp-page-hidden', document.hidden);
+                document.documentElement.classList.toggle('hzp-project-page-hidden', document.hidden);
             }, { passive: true });
         })();
     </script>
-
 </body>
 
 </html>
