@@ -88,7 +88,7 @@ Happy coding!
     <link rel="icon" type="image/png" sizes="16x16" href="/me-favicon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/me-favicon.png">
     <link rel="icon" type="image/png" sizes="48x48" href="/me-favicon.png">
-    <link rel="icon" type="image/png" sizes="512x512" href="/me-favicon.png"/>
+    <link rel="icon" type="image/png" sizes="512x512" href="/me-favicon.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/me-favicon.png">
     <link rel="canonical" href="https://www.htetzawpaing.site/projects/">
 
@@ -272,10 +272,13 @@ Happy coding!
         }
 
         @keyframes hero-frame-float {
-            0%, 100% {
+
+            0%,
+            100% {
                 transform: translate3d(0, 0, 0);
                 filter: drop-shadow(0 0 18px rgba(210, 252, 42, 0.18));
             }
+
             50% {
                 transform: translate3d(0, -5px, 0);
                 filter: drop-shadow(0 0 30px rgba(210, 252, 42, 0.34));
@@ -308,18 +311,23 @@ Happy coding!
             0% {
                 box-shadow: 0 0 0 rgba(210, 252, 42, 0);
             }
+
             35% {
                 box-shadow: 0 0 42px rgba(210, 252, 42, 0.18), inset 0 0 28px rgba(210, 252, 42, 0.04);
             }
+
             100% {
                 box-shadow: 0 0 0 rgba(210, 252, 42, 0);
             }
         }
 
         @keyframes language-switch-control {
-            0%, 100% {
+
+            0%,
+            100% {
                 transform: scale(1);
             }
+
             35% {
                 transform: scale(1.08);
                 box-shadow: 0 0 22px rgba(210, 252, 42, 0.36);
@@ -327,6 +335,7 @@ Happy coding!
         }
 
         @media (prefers-reduced-motion: reduce) {
+
             body.language-switching #main-content-wrapper,
             body.language-switching #lang-toggle,
             body.language-switching #theme-toggle-btn,
@@ -1153,7 +1162,7 @@ Happy coding!
             }
         }
 
-        
+
         html.lenis {
             height: auto;
         }
@@ -1190,22 +1199,23 @@ Happy coding!
             visibility: visible !important;
         }
 
-        
+
         .theme-option.active {
-            background-color: rgba(210,252,42,0.1);
-            color: #d2fc2a;
-        }
-        .mobile-theme-option.active {
-            background-color: rgba(210,252,42,0.1);
-            border-color: rgba(210,252,42,0.3);
+            background-color: rgba(210, 252, 42, 0.1);
             color: #d2fc2a;
         }
 
-        
+        .mobile-theme-option.active {
+            background-color: rgba(210, 252, 42, 0.1);
+            border-color: rgba(210, 252, 42, 0.3);
+            color: #d2fc2a;
+        }
+
+
         html[data-theme="panycandy"] {
-            --bg-lime: #ff006e; 
-            --bg-olive: #ffffff; 
-            --accent: #ffb703; 
+            --bg-lime: #ff006e;
+            --bg-olive: #ffffff;
+            --accent: #ffb703;
             --text-main: #000000;
             --text-muted: #111111;
             --logo-color: #000;
@@ -1279,7 +1289,7 @@ Happy coding!
         html[data-theme="panycandy"] p {
             color: #000 !important;
         }
-        
+
         html[data-theme="panycandy"] .btn-solid-lime .text-white,
         html[data-theme="panycandy"] button .text-white,
         html[data-theme="panycandy"] .btn-solid-lime span,
@@ -1291,13 +1301,14 @@ Happy coding!
         html[data-theme="panycandy"] .text-outline-accent {
             color: var(--accent) !important;
         }
-        
+
         html[data-theme="panycandy"] .text-outline-accent {
             -webkit-text-stroke: 2px #000;
             text-shadow: 6px 6px 0px #000;
         }
 
-        html[data-theme="panycandy"] h1, html[data-theme="panycandy"] h2 {
+        html[data-theme="panycandy"] h1,
+        html[data-theme="panycandy"] h2 {
             text-shadow: 4px 4px 0px var(--bg-lime);
         }
 
@@ -1306,13 +1317,13 @@ Happy coding!
             border-bottom: 4px solid #000;
             border-radius: 0 !important;
         }
-        
+
         html[data-theme="panycandy"] #specialization {
             background-color: var(--accent) !important;
             border-top: 5px solid #000 !important;
             border-bottom: 5px solid #000 !important;
         }
-        
+
         html[data-theme="panycandy"] section {
             border-color: #000 !important;
         }
@@ -1324,7 +1335,7 @@ Happy coding!
             color: #000 !important;
             box-shadow: 6px 6px 0px #000 !important;
         }
-        
+
         html[data-theme="panycandy"] .input-minimal:focus {
             box-shadow: 2px 2px 0px #000 !important;
             transform: translate(4px, 4px) !important;
@@ -1358,7 +1369,7 @@ Happy coding!
             background-color: var(--bg-lime) !important;
             border-left: 5px solid #000 !important;
         }
-        
+
         html[data-theme="panycandy"] .mobile-nav-link {
             color: #000 !important;
             text-shadow: 3px 3px 0px #fff;
@@ -1369,7 +1380,7 @@ Happy coding!
             background-color: var(--accent) !important;
             background-image: none !important;
         }
-        
+
         html[data-theme="panycandy"] .loader-terminal {
             color: #fff !important;
             background: #000;
@@ -1389,7 +1400,7 @@ Happy coding!
             background: #000 !important;
             width: 4px !important;
         }
-        
+
         html[data-theme="panycandy"] .w-8.h-\[2px\].bg-\[\#d2fc2a\],
         html[data-theme="panycandy"] .w-8.h-\[2px\].bg-\[\#888d81\] {
             background-color: #000 !important;
@@ -1413,13 +1424,16 @@ Happy coding!
             box-shadow: 6px 6px 0px #000 !important;
             border-radius: 0 !important;
         }
+
         html[data-theme="panycandy"] .theme-option {
             color: #000 !important;
             border-bottom: 2px solid #000;
         }
+
         html[data-theme="panycandy"] .theme-option:last-child {
             border-bottom: none;
         }
+
         html[data-theme="panycandy"] .theme-option:hover,
         html[data-theme="panycandy"] .theme-option.active {
             background-color: var(--accent) !important;
@@ -1433,6 +1447,7 @@ Happy coding!
             border-radius: 0 !important;
             box-shadow: 4px 4px 0px #000 !important;
         }
+
         html[data-theme="panycandy"] .mobile-theme-option:hover,
         html[data-theme="panycandy"] .mobile-theme-option.active {
             background: var(--accent) !important;
@@ -1440,23 +1455,24 @@ Happy coding!
             transform: translate(2px, 2px) !important;
             box-shadow: 2px 2px 0px #000 !important;
         }
-        
+
         html[data-theme="panycandy"] .menu-line-1,
         html[data-theme="panycandy"] .menu-line-2,
         html[data-theme="panycandy"] .menu-line-3 {
             background-color: #000 !important;
         }
 
-        
+
         html[data-theme="panycandy"] .text-\[\#d2fc2a\]\/70 {
             color: #000 !important;
             font-weight: 900 !important;
         }
+
         html[data-theme="panycandy"] .group:hover .group-hover\:text-\[\#d2fc2a\] {
             color: var(--accent) !important;
         }
 
-        
+
         html[data-theme="panycandy"] .bg-\[rgba\(255\,255\,255\,0\.05\)\] {
             background-color: #fff !important;
             border: 3px solid #000 !important;
@@ -1465,33 +1481,36 @@ Happy coding!
             overflow: visible !important;
             box-shadow: 4px 4px 0px #000 !important;
         }
+
         html[data-theme="panycandy"] .bg-\[\#d2fc2a\] {
             background-color: var(--accent) !important;
             border-right: 3px solid #000 !important;
             border-radius: 0 !important;
             height: 100% !important;
-            top: -3px !important; 
+            top: -3px !important;
             left: -3px !important;
             bottom: -3px !important;
             box-sizing: content-box !important;
         }
 
-        
+
         html[data-theme="glassortcele"] {
-            --bg-lime: #0f172a; 
+            --bg-lime: #0f172a;
             --bg-olive: rgba(255, 255, 255, 0.03);
-            --accent: #00f2fe; 
+            --accent: #00f2fe;
             --text-main: #f8fafc;
             --text-muted: #94a3b8;
             --logo-color: #f8fafc;
         }
+
         html[data-theme="glassortcele"] body {
             background: radial-gradient(circle at 15% 50%, rgba(76, 29, 149, 0.25), transparent 40%),
-                        radial-gradient(circle at 85% 30%, rgba(6, 182, 212, 0.3), transparent 40%),
-                        radial-gradient(circle at 50% 80%, rgba(14, 165, 233, 0.25), transparent 40%),
-                        #0f172a !important;
+                radial-gradient(circle at 85% 30%, rgba(6, 182, 212, 0.3), transparent 40%),
+                radial-gradient(circle at 50% 80%, rgba(14, 165, 233, 0.25), transparent 40%),
+                #0f172a !important;
             background-attachment: fixed !important;
         }
+
         html[data-theme="glassortcele"] #main-content-wrapper {
             background: rgba(255, 255, 255, 0.02) !important;
             backdrop-filter: blur(40px) saturate(150%) !important;
@@ -1499,8 +1518,8 @@ Happy coding!
             border: 1px solid rgba(255, 255, 255, 0.08) !important;
             box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
         }
-        
-        
+
+
         html[data-theme="glassortcele"] #main-nav.scrolled-nav #nav-inner {
             background: rgba(20, 20, 25, 0.45) !important;
             backdrop-filter: blur(30px) saturate(200%) !important;
@@ -1508,6 +1527,7 @@ Happy coding!
             border: 1px solid rgba(255, 255, 255, 0.1) !important;
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
         }
+
         html[data-theme="glassortcele"] #main-nav.scrolled-nav #nav-logo span {
             color: #fff !important;
         }
@@ -1522,6 +1542,7 @@ Happy coding!
             border-radius: 28px !important;
             overflow: hidden !important;
         }
+
         html[data-theme="glassortcele"] .glass-card:hover,
         html[data-theme="glassortcele"] .news-card:hover {
             background: rgba(255, 255, 255, 0.06) !important;
@@ -1529,7 +1550,7 @@ Happy coding!
             transform: translateY(-6px) scale(1.02) !important;
             box-shadow: 0 15px 40px 0 rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.15) !important;
         }
-        
+
         html[data-theme="glassortcele"] .btn-solid-lime,
         html[data-theme="glassortcele"] .btn-solid-white,
         html[data-theme="glassortcele"] button:not(.theme-option):not(.mobile-theme-option) {
@@ -1539,9 +1560,10 @@ Happy coding!
             border: 1px solid rgba(255, 255, 255, 0.1) !important;
             color: #fff !important;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
-            border-radius: 999px !important; 
+            border-radius: 999px !important;
             transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
         }
+
         html[data-theme="glassortcele"] .btn-solid-lime {
             background: rgba(0, 242, 254, 0.1) !important;
             border-color: rgba(0, 242, 254, 0.3) !important;
@@ -1549,6 +1571,7 @@ Happy coding!
             box-shadow: 0 4px 15px rgba(0, 242, 254, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
             text-shadow: 0 0 8px rgba(0, 242, 254, 0.5) !important;
         }
+
         html[data-theme="glassortcele"] .btn-solid-lime:hover,
         html[data-theme="glassortcele"] .btn-solid-white:hover,
         html[data-theme="glassortcele"] button:not(.theme-option):not(.mobile-theme-option):hover {
@@ -1563,60 +1586,68 @@ Happy coding!
             border: 1px solid rgba(255, 255, 255, 0.08) !important;
             backdrop-filter: blur(12px) !important;
             border-radius: 16px !important;
-            box-shadow: inset 0 2px 5px rgba(0,0,0,0.2) !important;
+            box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2) !important;
         }
+
         html[data-theme="glassortcele"] .input-minimal:focus {
             background: rgba(0, 0, 0, 0.25) !important;
             border-color: rgba(0, 242, 254, 0.4) !important;
-            box-shadow: inset 0 2px 5px rgba(0,0,0,0.2), 0 0 15px rgba(0, 242, 254, 0.15) !important;
+            box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2), 0 0 15px rgba(0, 242, 254, 0.15) !important;
         }
 
         html[data-theme="glassortcele"] .bg-\[\#111\] {
-            background: rgba(0,0,0,0.4) !important;
+            background: rgba(0, 0, 0, 0.4) !important;
         }
-        
+
         html[data-theme="glassortcele"] .text-\[\#d2fc2a\],
         html[data-theme="glassortcele"] .text-outline-accent {
             color: var(--accent) !important;
             text-shadow: 0 0 15px rgba(0, 242, 254, 0.4) !important;
         }
+
         html[data-theme="glassortcele"] .text-outline-accent {
             -webkit-text-stroke: 1.5px var(--accent);
             color: transparent !important;
         }
-        
+
         html[data-theme="glassortcele"] .scroll-bg {
             opacity: 0.15 !important;
             filter: hue-rotate(110deg) !important;
         }
+
         html[data-theme="glassortcele"] .wrapper-svg-container {
             display: none !important;
         }
+
         html[data-theme="glassortcele"] .w-8.h-\[2px\].bg-\[\#d2fc2a\],
         html[data-theme="glassortcele"] .w-8.h-\[2px\].bg-\[\#888d81\] {
             background-color: var(--accent) !important;
             box-shadow: 0 0 8px var(--accent) !important;
         }
+
         html[data-theme="glassortcele"] .shadow-\[0_0_20px_rgba\(210\,252\,42\,0\.8\)\] {
             box-shadow: 0 0 20px rgba(0, 242, 254, 0.6) !important;
         }
+
         html[data-theme="glassortcele"] .shadow-\[0_0_15px_rgba\(210\,252\,42\,0\.9\)\] {
             box-shadow: 0 0 15px rgba(0, 242, 254, 0.6) !important;
         }
+
         html[data-theme="glassortcele"] .text-\[\#d2fc2a\]\/70 {
             color: rgba(0, 242, 254, 0.8) !important;
         }
-        
-        
+
+
         html[data-theme="glassortcele"] #theme-dropdown {
             background: rgba(20, 20, 25, 0.5) !important;
             backdrop-filter: blur(20px) saturate(150%) !important;
             -webkit-backdrop-filter: blur(20px) saturate(150%) !important;
-            border: 1px solid rgba(255,255,255,0.1) !important;
+            border: 1px solid rgba(255, 255, 255, 0.1) !important;
             border-radius: 20px !important;
             padding: 8px !important;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.1) !important;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
         }
+
         html[data-theme="glassortcele"] .theme-option {
             background: transparent !important;
             border: none !important;
@@ -1629,10 +1660,12 @@ Happy coding!
             padding: 10px 16px !important;
             margin-bottom: 4px !important;
         }
+
         html[data-theme="glassortcele"] .theme-option:last-child {
             border-bottom: none !important;
             margin-bottom: 0 !important;
         }
+
         html[data-theme="glassortcele"] .theme-option:hover,
         html[data-theme="glassortcele"] .theme-option.active {
             background-color: rgba(255, 255, 255, 0.1) !important;
@@ -1640,59 +1673,68 @@ Happy coding!
             transform: none !important;
             box-shadow: none !important;
         }
+
         html[data-theme="glassortcele"] #mobile-menu {
             background: rgba(15, 23, 42, 0.85) !important;
             backdrop-filter: blur(40px) saturate(200%) !important;
             -webkit-backdrop-filter: blur(40px) saturate(200%) !important;
         }
+
         html[data-theme="glassortcele"] .mobile-nav-link {
             text-shadow: 0 0 15px rgba(0, 242, 254, 0.3) !important;
         }
+
         html[data-theme="glassortcele"] .mobile-theme-option {
-            background: rgba(255,255,255,0.03) !important;
-            border: 1px solid rgba(255,255,255,0.08) !important;
+            background: rgba(255, 255, 255, 0.03) !important;
+            border: 1px solid rgba(255, 255, 255, 0.08) !important;
             border-radius: 16px !important;
         }
+
         html[data-theme="glassortcele"] .mobile-theme-option.active,
         html[data-theme="glassortcele"] .mobile-theme-option:hover {
             background: rgba(255, 255, 255, 0.1) !important;
-            border-color: rgba(255,255,255,0.2) !important;
+            border-color: rgba(255, 255, 255, 0.2) !important;
             color: var(--accent) !important;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2) !important;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
         }
+
         html[data-theme="glassortcele"] .text-\[\#111\] {
             color: #fff !important;
         }
+
         html[data-theme="glassortcele"] .menu-line-1,
         html[data-theme="glassortcele"] .menu-line-2,
         html[data-theme="glassortcele"] .menu-line-3 {
             background-color: #fff !important;
-            box-shadow: 0 0 5px rgba(0,0,0,0.5) !important;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.5) !important;
         }
 
-        
+
         html[data-theme="glassortcele"] .bg-\[\#d2fc2a\] {
             background-color: var(--accent) !important;
         }
 
-        
+
         html[data-theme="offoto"] {
             --bg-lime: #e0e5ec;
             --bg-olive: #e0e5ec;
-            --accent: #007aff; 
+            --accent: #007aff;
             --text-main: #333333;
             --text-muted: #666666;
             --logo-color: #333333;
         }
+
         html[data-theme="offoto"] body,
         html[data-theme="offoto"] #main-content-wrapper {
             background-color: var(--bg-lime) !important;
             color: var(--text-main) !important;
             box-shadow: none !important;
         }
+
         html[data-theme="offoto"] #main-content-wrapper {
             border: none !important;
         }
+
         html[data-theme="offoto"] .text-white,
         html[data-theme="offoto"] h1,
         html[data-theme="offoto"] h2,
@@ -1701,33 +1743,38 @@ Happy coding!
         html[data-theme="offoto"] span {
             color: var(--text-main) !important;
         }
+
         html[data-theme="offoto"] .text-\[\#888d81\] {
             color: var(--text-muted) !important;
         }
+
         html[data-theme="offoto"] .text-\[\#d2fc2a\] {
             color: var(--accent) !important;
         }
+
         html[data-theme="offoto"] .text-outline-accent {
             -webkit-text-stroke: 1.5px var(--accent);
             color: transparent !important;
         }
+
         html[data-theme="offoto"] .glass-card,
         html[data-theme="offoto"] .news-card {
             background-color: var(--bg-lime) !important;
             border: none !important;
             border-radius: 32px !important;
-            box-shadow: 12px 12px 24px rgb(163,177,198,0.6), -12px -12px 24px rgba(255,255,255, 0.8) !important;
+            box-shadow: 12px 12px 24px rgb(163, 177, 198, 0.6), -12px -12px 24px rgba(255, 255, 255, 0.8) !important;
             backdrop-filter: none !important;
             transition: box-shadow 0.3s ease, transform 0.3s ease !important;
             overflow: hidden !important;
         }
+
         html[data-theme="offoto"] .glass-card:hover,
         html[data-theme="offoto"] .news-card:hover {
             transform: translateY(-4px) !important;
-            box-shadow: 16px 16px 32px rgb(163,177,198,0.7), -16px -16px 32px rgba(255,255,255, 0.9) !important;
+            box-shadow: 16px 16px 32px rgb(163, 177, 198, 0.7), -16px -16px 32px rgba(255, 255, 255, 0.9) !important;
         }
-        
-        
+
+
         html[data-theme="offoto"] .overflow-hidden:has(#projects-track),
         html[data-theme="offoto"] .overflow-hidden:has(#news-track) {
             width: calc(100% + 80px) !important;
@@ -1750,148 +1797,175 @@ Happy coding!
             background-color: var(--bg-lime) !important;
             color: var(--accent) !important;
             border: none !important;
-            box-shadow: 5px 5px 10px rgb(163,177,198,0.6), -5px -5px 10px rgba(255,255,255, 0.8) !important;
+            box-shadow: 5px 5px 10px rgb(163, 177, 198, 0.6), -5px -5px 10px rgba(255, 255, 255, 0.8) !important;
             border-radius: 12px !important;
             transition: box-shadow 0.2s ease, transform 0.2s ease !important;
         }
+
         html[data-theme="offoto"] .btn-solid-lime:hover,
         html[data-theme="offoto"] .btn-solid-white:hover,
         html[data-theme="offoto"] button.w-14:hover {
-            box-shadow: inset 4px 4px 8px rgb(163,177,198,0.6), inset -4px -4px 8px rgba(255,255,255, 0.8) !important;
+            box-shadow: inset 4px 4px 8px rgb(163, 177, 198, 0.6), inset -4px -4px 8px rgba(255, 255, 255, 0.8) !important;
             transform: scale(0.98) !important;
         }
+
         html[data-theme="offoto"] .input-minimal {
             background-color: var(--bg-lime) !important;
             border: none !important;
-            box-shadow: inset 4px 4px 8px rgb(163,177,198,0.6), inset -4px -4px 8px rgba(255,255,255, 0.8) !important;
+            box-shadow: inset 4px 4px 8px rgb(163, 177, 198, 0.6), inset -4px -4px 8px rgba(255, 255, 255, 0.8) !important;
             color: var(--text-main) !important;
         }
+
         html[data-theme="offoto"] .input-minimal:focus {
-            box-shadow: inset 6px 6px 12px rgb(163,177,198,0.7), inset -6px -6px 12px rgba(255,255,255, 0.9) !important;
+            box-shadow: inset 6px 6px 12px rgb(163, 177, 198, 0.7), inset -6px -6px 12px rgba(255, 255, 255, 0.9) !important;
         }
+
         html[data-theme="offoto"] #main-nav.scrolled-nav #nav-inner {
             background-color: var(--bg-lime) !important;
-            box-shadow: 9px 9px 16px rgb(163,177,198,0.6), -9px -9px 16px rgba(255,255,255, 0.8) !important;
+            box-shadow: 9px 9px 16px rgb(163, 177, 198, 0.6), -9px -9px 16px rgba(255, 255, 255, 0.8) !important;
             border: none !important;
         }
+
         html[data-theme="offoto"] .bg-\[\#111\] {
             background-color: var(--bg-lime) !important;
-            box-shadow: inset 6px 6px 12px rgb(163,177,198,0.6), inset -6px -6px 12px rgba(255,255,255, 0.8) !important;
+            box-shadow: inset 6px 6px 12px rgb(163, 177, 198, 0.6), inset -6px -6px 12px rgba(255, 255, 255, 0.8) !important;
             border-radius: 24px !important;
             padding: 8px !important;
         }
+
         html[data-theme="offoto"] .glass-card img {
             border-radius: 18px !important;
         }
+
         html[data-theme="offoto"] #mobile-menu {
             background-color: var(--bg-lime) !important;
         }
+
         html[data-theme="offoto"] .curtain {
             background-color: var(--bg-lime) !important;
             background-image: none !important;
         }
+
         html[data-theme="offoto"] .loader-terminal {
             color: var(--text-main) !important;
         }
+
         html[data-theme="offoto"] .scroll-bg,
         html[data-theme="offoto"] #cursor-glow,
         html[data-theme="offoto"] .wrapper-svg-container,
         html[data-theme="offoto"] #hero-particles {
             display: none !important;
         }
+
         html[data-theme="offoto"] .border-\[rgba\(210\,252\,42\,0\.05\)\],
         html[data-theme="offoto"] .border-\[rgba\(210\,252\,42\,0\.1\)\] {
-            border-color: rgba(163,177,198,0.3) !important;
+            border-color: rgba(163, 177, 198, 0.3) !important;
         }
+
         html[data-theme="offoto"] .w-8.h-\[2px\].bg-\[\#d2fc2a\],
         html[data-theme="offoto"] .w-8.h-\[2px\].bg-\[\#888d81\] {
             background-color: var(--accent) !important;
         }
+
         html[data-theme="offoto"] .code-symbol {
-            color: rgba(163,177,198,0.8) !important;
+            color: rgba(163, 177, 198, 0.8) !important;
             mix-blend-mode: normal !important;
         }
+
         html[data-theme="offoto"] .timeline-line::before {
-            background: rgb(163,177,198,0.4) !important;
+            background: rgb(163, 177, 198, 0.4) !important;
         }
+
         html[data-theme="offoto"] #theme-dropdown {
             background-color: var(--bg-lime) !important;
             border: none !important;
-            box-shadow: 9px 9px 16px rgb(163,177,198,0.6), -9px -9px 16px rgba(255,255,255, 0.8) !important;
+            box-shadow: 9px 9px 16px rgb(163, 177, 198, 0.6), -9px -9px 16px rgba(255, 255, 255, 0.8) !important;
         }
+
         html[data-theme="offoto"] .theme-option {
             color: var(--text-main) !important;
         }
+
         html[data-theme="offoto"] .theme-option:hover,
         html[data-theme="offoto"] .theme-option.active {
-            background-color: rgba(163,177,198,0.2) !important;
+            background-color: rgba(163, 177, 198, 0.2) !important;
             color: var(--accent) !important;
         }
+
         html[data-theme="offoto"] .mobile-nav-link {
             color: var(--text-main) !important;
             text-shadow: none !important;
         }
+
         html[data-theme="offoto"] .mobile-theme-option {
             background-color: var(--bg-lime) !important;
             border: none !important;
-            box-shadow: 5px 5px 10px rgb(163,177,198,0.6), -5px -5px 10px rgba(255,255,255, 0.8) !important;
+            box-shadow: 5px 5px 10px rgb(163, 177, 198, 0.6), -5px -5px 10px rgba(255, 255, 255, 0.8) !important;
             color: var(--text-main) !important;
         }
+
         html[data-theme="offoto"] .mobile-theme-option.active,
         html[data-theme="offoto"] .mobile-theme-option:hover {
-            box-shadow: inset 4px 4px 8px rgb(163,177,198,0.6), inset -4px -4px 8px rgba(255,255,255, 0.8) !important;
+            box-shadow: inset 4px 4px 8px rgb(163, 177, 198, 0.6), inset -4px -4px 8px rgba(255, 255, 255, 0.8) !important;
             color: var(--accent) !important;
             transform: scale(0.98) !important;
         }
+
         html[data-theme="offoto"] .text-\[\#111\] {
             color: var(--text-main) !important;
         }
+
         html[data-theme="offoto"] .menu-line-1,
         html[data-theme="offoto"] .menu-line-2,
         html[data-theme="offoto"] .menu-line-3 {
             background-color: var(--text-main) !important;
         }
-        
-        
+
+
         html[data-theme="offoto"] .text-\[\#d2fc2a\]\/70 {
             color: var(--text-muted) !important;
             font-weight: 800 !important;
         }
+
         html[data-theme="offoto"] .group:hover .group-hover\:text-\[\#d2fc2a\] {
             color: var(--accent) !important;
         }
 
-        
+
         html[data-theme="offoto"] .bg-\[rgba\(255\,255\,255\,0\.05\)\] {
             background-color: var(--bg-lime) !important;
-            box-shadow: inset 4px 4px 8px rgb(163,177,198,0.6), inset -4px -4px 8px rgba(255,255,255, 0.8) !important;
+            box-shadow: inset 4px 4px 8px rgb(163, 177, 198, 0.6), inset -4px -4px 8px rgba(255, 255, 255, 0.8) !important;
             border-radius: 10px !important;
             height: 10px !important;
         }
+
         html[data-theme="offoto"] .bg-\[\#d2fc2a\] {
             background-color: var(--accent) !important;
             border-radius: 10px !important;
             height: 10px !important;
         }
 
-        
+
         html[data-theme="arancia"] {
-            --bg-lime: #f0f4f8; 
+            --bg-lime: #f0f4f8;
             --bg-olive: #ffffff;
-            --accent: #ff9f43; 
+            --accent: #ff9f43;
             --text-main: #2d3436;
             --text-muted: #636e72;
             --logo-color: #2d3436;
         }
+
         html[data-theme="arancia"] body,
         html[data-theme="arancia"] #main-content-wrapper {
             background-color: var(--bg-lime) !important;
             color: var(--text-main) !important;
             box-shadow: none !important;
         }
+
         html[data-theme="arancia"] #main-content-wrapper {
             border: none !important;
         }
+
         html[data-theme="arancia"] .text-white,
         html[data-theme="arancia"] h1,
         html[data-theme="arancia"] h2,
@@ -1900,38 +1974,43 @@ Happy coding!
         html[data-theme="arancia"] span {
             color: var(--text-main) !important;
         }
+
         html[data-theme="arancia"] .text-\[\#888d81\] {
             color: var(--text-muted) !important;
         }
+
         html[data-theme="arancia"] .text-\[\#d2fc2a\] {
             color: var(--accent) !important;
         }
+
         html[data-theme="arancia"] .text-outline-accent {
             -webkit-text-stroke: 1.5px var(--accent);
             color: transparent !important;
         }
+
         html[data-theme="arancia"] .glass-card,
         html[data-theme="arancia"] .news-card {
             background-color: #f0f4f8 !important;
             border: none !important;
-            border-radius: 36px !important; 
-            box-shadow: 10px 10px 20px rgba(166, 180, 200, 0.4), 
-                        -10px -10px 20px rgba(255, 255, 255, 0.9), 
-                        inset 4px 4px 10px rgba(255, 255, 255, 0.9), 
-                        inset -4px -4px 10px rgba(166, 180, 200, 0.2) !important;
+            border-radius: 36px !important;
+            box-shadow: 10px 10px 20px rgba(166, 180, 200, 0.4),
+                -10px -10px 20px rgba(255, 255, 255, 0.9),
+                inset 4px 4px 10px rgba(255, 255, 255, 0.9),
+                inset -4px -4px 10px rgba(166, 180, 200, 0.2) !important;
             backdrop-filter: none !important;
             transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease !important;
         }
+
         html[data-theme="arancia"] .glass-card:hover,
         html[data-theme="arancia"] .news-card:hover {
             transform: translateY(-8px) scale(1.02) !important;
-            box-shadow: 15px 15px 30px rgba(166, 180, 200, 0.3), 
-                        -15px -15px 30px rgba(255, 255, 255, 0.9), 
-                        inset 6px 6px 15px rgba(255, 255, 255, 0.9), 
-                        inset -6px -6px 15px rgba(166, 180, 200, 0.2) !important;
+            box-shadow: 15px 15px 30px rgba(166, 180, 200, 0.3),
+                -15px -15px 30px rgba(255, 255, 255, 0.9),
+                inset 6px 6px 15px rgba(255, 255, 255, 0.9),
+                inset -6px -6px 15px rgba(166, 180, 200, 0.2) !important;
         }
-        
-        
+
+
         html[data-theme="arancia"] .overflow-hidden:has(#projects-track),
         html[data-theme="arancia"] .overflow-hidden:has(#news-track) {
             width: calc(100% + 80px) !important;
@@ -1955,112 +2034,131 @@ Happy coding!
             color: #fff !important;
             border: none !important;
             border-radius: 999px !important;
-            box-shadow: 6px 6px 12px rgba(255, 159, 67, 0.4), 
-                        -6px -6px 12px rgba(255, 255, 255, 0.8), 
-                        inset 3px 3px 6px rgba(255, 255, 255, 0.4), 
-                        inset -3px -3px 6px rgba(0, 0, 0, 0.1) !important;
+            box-shadow: 6px 6px 12px rgba(255, 159, 67, 0.4),
+                -6px -6px 12px rgba(255, 255, 255, 0.8),
+                inset 3px 3px 6px rgba(255, 255, 255, 0.4),
+                inset -3px -3px 6px rgba(0, 0, 0, 0.1) !important;
             transition: all 0.2s ease !important;
         }
+
         html[data-theme="arancia"] .btn-solid-lime:hover,
         html[data-theme="arancia"] .btn-solid-white:hover,
         html[data-theme="arancia"] button.w-14:hover {
             transform: translateY(2px) scale(0.97) !important;
-            box-shadow: 2px 2px 5px rgba(255, 159, 67, 0.4), 
-                        -2px -2px 5px rgba(255, 255, 255, 0.8), 
-                        inset 4px 4px 8px rgba(0, 0, 0, 0.1), 
-                        inset -4px -4px 8px rgba(255, 255, 255, 0.4) !important; 
+            box-shadow: 2px 2px 5px rgba(255, 159, 67, 0.4),
+                -2px -2px 5px rgba(255, 255, 255, 0.8),
+                inset 4px 4px 8px rgba(0, 0, 0, 0.1),
+                inset -4px -4px 8px rgba(255, 255, 255, 0.4) !important;
         }
+
         html[data-theme="arancia"] .input-minimal {
             background-color: #f0f4f8 !important;
             border: none !important;
             border-radius: 20px !important;
-            box-shadow: inset 6px 6px 12px rgba(166, 180, 200, 0.4), 
-                        inset -6px -6px 12px rgba(255, 255, 255, 0.9) !important;
+            box-shadow: inset 6px 6px 12px rgba(166, 180, 200, 0.4),
+                inset -6px -6px 12px rgba(255, 255, 255, 0.9) !important;
             color: var(--text-main) !important;
         }
+
         html[data-theme="arancia"] .input-minimal:focus {
-            box-shadow: inset 8px 8px 16px rgba(166, 180, 200, 0.5), 
-                        inset -8px -8px 16px rgba(255, 255, 255, 1),
-                        0 0 0 4px rgba(255, 159, 67, 0.3) !important;
+            box-shadow: inset 8px 8px 16px rgba(166, 180, 200, 0.5),
+                inset -8px -8px 16px rgba(255, 255, 255, 1),
+                0 0 0 4px rgba(255, 159, 67, 0.3) !important;
         }
+
         html[data-theme="arancia"] #main-nav.scrolled-nav #nav-inner {
             background-color: #f0f4f8 !important;
-            box-shadow: 10px 10px 20px rgba(166, 180, 200, 0.4), 
-                        -10px -10px 20px rgba(255, 255, 255, 0.9),
-                        inset 4px 4px 10px rgba(255, 255, 255, 0.9), 
-                        inset -4px -4px 10px rgba(166, 180, 200, 0.2) !important;
+            box-shadow: 10px 10px 20px rgba(166, 180, 200, 0.4),
+                -10px -10px 20px rgba(255, 255, 255, 0.9),
+                inset 4px 4px 10px rgba(255, 255, 255, 0.9),
+                inset -4px -4px 10px rgba(166, 180, 200, 0.2) !important;
             border: none !important;
             backdrop-filter: none !important;
         }
+
         html[data-theme="arancia"] .bg-\[\#111\] {
             background-color: #e2e8f0 !important;
             box-shadow: inset 4px 4px 8px rgba(166, 180, 200, 0.4), inset -4px -4px 8px rgba(255, 255, 255, 0.9) !important;
             border-radius: 24px !important;
             padding: 10px !important;
         }
+
         html[data-theme="arancia"] .glass-card img {
             border-radius: 16px !important;
         }
+
         html[data-theme="arancia"] #mobile-menu {
             background-color: var(--bg-lime) !important;
         }
+
         html[data-theme="arancia"] .curtain {
             background-color: var(--bg-lime) !important;
             background-image: none !important;
         }
+
         html[data-theme="arancia"] .loader-terminal {
             color: var(--text-main) !important;
         }
+
         html[data-theme="arancia"] .scroll-bg,
         html[data-theme="arancia"] #cursor-glow,
         html[data-theme="arancia"] .wrapper-svg-container,
         html[data-theme="arancia"] #hero-particles {
             display: none !important;
         }
+
         html[data-theme="arancia"] .border-\[rgba\(210\,252\,42\,0\.05\)\],
         html[data-theme="arancia"] .border-\[rgba\(210\,252\,42\,0\.1\)\] {
             border-color: rgba(166, 180, 200, 0.3) !important;
         }
+
         html[data-theme="arancia"] .w-8.h-\[2px\].bg-\[\#d2fc2a\],
         html[data-theme="arancia"] .w-8.h-\[2px\].bg-\[\#888d81\] {
             background-color: var(--accent) !important;
             height: 4px !important;
             border-radius: 4px !important;
         }
+
         html[data-theme="arancia"] .code-symbol {
             color: rgba(166, 180, 200, 0.6) !important;
             mix-blend-mode: normal !important;
         }
+
         html[data-theme="arancia"] .timeline-line::before {
             background: rgba(166, 180, 200, 0.4) !important;
             width: 4px !important;
             border-radius: 4px !important;
         }
+
         html[data-theme="arancia"] #theme-dropdown {
             background-color: #f0f4f8 !important;
             border: none !important;
             border-radius: 24px !important;
-            box-shadow: 10px 10px 20px rgba(166, 180, 200, 0.4), 
-                        -10px -10px 20px rgba(255, 255, 255, 0.9),
-                        inset 2px 2px 5px rgba(255, 255, 255, 0.9), 
-                        inset -2px -2px 5px rgba(166, 180, 200, 0.2) !important;
+            box-shadow: 10px 10px 20px rgba(166, 180, 200, 0.4),
+                -10px -10px 20px rgba(255, 255, 255, 0.9),
+                inset 2px 2px 5px rgba(255, 255, 255, 0.9),
+                inset -2px -2px 5px rgba(166, 180, 200, 0.2) !important;
             padding: 10px !important;
         }
+
         html[data-theme="arancia"] .theme-option {
             color: var(--text-main) !important;
             border: none !important;
             border-radius: 16px !important;
         }
+
         html[data-theme="arancia"] .theme-option:hover,
         html[data-theme="arancia"] .theme-option.active {
             background-color: var(--accent) !important;
             color: #fff !important;
             box-shadow: inset 2px 2px 5px rgba(255, 255, 255, 0.4), inset -2px -2px 5px rgba(0, 0, 0, 0.1) !important;
         }
+
         html[data-theme="arancia"] .mobile-nav-link {
             color: var(--text-main) !important;
             text-shadow: none !important;
         }
+
         html[data-theme="arancia"] .mobile-theme-option {
             background: #f0f4f8 !important;
             border: none !important;
@@ -2069,37 +2167,42 @@ Happy coding!
             color: var(--text-main) !important;
             margin-bottom: 8px !important;
         }
+
         html[data-theme="arancia"] .mobile-theme-option.active,
         html[data-theme="arancia"] .mobile-theme-option:hover {
             background: var(--accent) !important;
             color: #fff !important;
             box-shadow: inset 4px 4px 8px rgba(0, 0, 0, 0.1), inset -4px -4px 8px rgba(255, 255, 255, 0.4) !important;
         }
+
         html[data-theme="arancia"] .text-\[\#111\] {
             color: var(--text-main) !important;
         }
+
         html[data-theme="arancia"] .menu-line-1,
         html[data-theme="arancia"] .menu-line-2,
         html[data-theme="arancia"] .menu-line-3 {
             background-color: var(--text-main) !important;
         }
-        
-        
+
+
         html[data-theme="arancia"] .text-\[\#d2fc2a\]\/70 {
             color: var(--text-muted) !important;
             font-weight: 800 !important;
         }
+
         html[data-theme="arancia"] .group:hover .group-hover\:text-\[\#d2fc2a\] {
             color: var(--accent) !important;
         }
 
-        
+
         html[data-theme="arancia"] .bg-\[rgba\(255\,255\,255\,0\.05\)\] {
             background-color: #f0f4f8 !important;
             box-shadow: inset 4px 4px 8px rgba(166, 180, 200, 0.4), inset -4px -4px 8px rgba(255, 255, 255, 0.9) !important;
             border-radius: 999px !important;
             height: 16px !important;
         }
+
         html[data-theme="arancia"] .bg-\[\#d2fc2a\] {
             background-color: var(--accent) !important;
             border-radius: 999px !important;
@@ -2129,7 +2232,7 @@ Happy coding!
             align-items: center;
             justify-content: center;
             overflow: hidden;
-            background-color: #111;
+            background: linear-gradient(110deg, rgba(210, 252, 42, 0.06), rgba(17, 17, 17, 0.98), rgba(210, 252, 42, 0.04));
         }
 
         .carousel-slide .slide-bg-blur {
@@ -2297,10 +2400,6 @@ Happy coding!
             background: rgba(210, 252, 42, 0.05);
         }
 
-        .carousel-slide {
-            background: linear-gradient(110deg, rgba(210, 252, 42, 0.06), rgba(17, 17, 17, 0.98), rgba(210, 252, 42, 0.04));
-        }
-
         .carousel-slide img,
         #lightbox-img {
             position: relative;
@@ -2320,13 +2419,23 @@ Happy coding!
         }
 
         @keyframes image-shimmer {
-            from { background-position: 200% 0; }
-            to { background-position: -20% 0; }
+            from {
+                background-position: 200% 0;
+            }
+
+            to {
+                background-position: -20% 0;
+            }
         }
 
         @keyframes image-loaded-in {
-            from { opacity: 0.42; }
-            to { opacity: 1; }
+            from {
+                opacity: 0.42;
+            }
+
+            to {
+                opacity: 1;
+            }
         }
 
         .project-section-cv {
@@ -2335,12 +2444,10 @@ Happy coding!
         }
 
         .skeleton-block {
-            background: linear-gradient(
-                110deg,
-                rgba(255, 255, 255, 0.05) 8%,
-                rgba(255, 255, 255, 0.14) 18%,
-                rgba(255, 255, 255, 0.05) 33%
-            );
+            background: linear-gradient(110deg,
+                    rgba(255, 255, 255, 0.05) 8%,
+                    rgba(255, 255, 255, 0.14) 18%,
+                    rgba(255, 255, 255, 0.05) 33%);
             background-size: 220% 100%;
             animation: image-shimmer 1.3s linear infinite;
             border-radius: 10px;
@@ -2349,82 +2456,94 @@ Happy coding!
         html[data-theme="panycandy"] .skeleton-block,
         html[data-theme="offoto"] .skeleton-block,
         html[data-theme="arancia"] .skeleton-block {
-            background: linear-gradient(
-                110deg,
-                rgba(0, 0, 0, 0.06) 8%,
-                rgba(0, 0, 0, 0.14) 18%,
-                rgba(0, 0, 0, 0.06) 33%
-            );
+            background: linear-gradient(110deg,
+                    rgba(0, 0, 0, 0.06) 8%,
+                    rgba(0, 0, 0, 0.14) 18%,
+                    rgba(0, 0, 0, 0.06) 33%);
             background-size: 220% 100%;
         }
 
-        /* ============================================================
-           EDITORIAL PROJECT SHOWCASE (Standard 2-Column & Flagship)
-           Cleaned & scoped to #projects-list for all 6 themes
-           ============================================================ */
         #projects-list .ps-section {
             position: relative;
             padding: 4.5rem 1.25rem;
             border-top: 1px solid rgba(255, 255, 255, 0.08);
             z-index: 10;
         }
+
         @media (min-width: 768px) {
             #projects-list .ps-section {
                 padding: 6rem 3rem;
             }
         }
+
         #projects-list .ps-shell {
             max-width: 80rem;
             margin: 0 auto;
         }
 
-        /* --- Standard 2-Column: 50/50 Top-Aligned + Sticky Media + Full-Width Features --- */
         #projects-list .ps-standard-wrap {
             display: flex;
             flex-direction: column;
             gap: 2.5rem;
         }
+
         #projects-list .ps-grid-standard {
             display: grid;
             grid-template-columns: 1fr;
             gap: 2rem;
             align-items: start;
         }
+
         #projects-list .ps-col-details {
             order: 2;
             display: flex;
             flex-direction: column;
             gap: 1.15rem;
         }
+
         #projects-list .ps-col-media {
             order: 1;
             display: flex;
             flex-direction: column;
             gap: 1rem;
         }
+
         @media (min-width: 1024px) {
             #projects-list .ps-grid-standard {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
                 gap: 3.5rem;
                 align-items: start;
             }
+
             #projects-list .ps-col-media {
                 position: sticky;
                 top: 7.5rem;
             }
-            #projects-list .ps-grid-standard:not(.is-reversed) .ps-col-details { order: 1; }
-            #projects-list .ps-grid-standard:not(.is-reversed) .ps-col-media { order: 2; }
-            #projects-list .ps-grid-standard.is-reversed .ps-col-media { order: 1; }
-            #projects-list .ps-grid-standard.is-reversed .ps-col-details { order: 2; }
+
+            #projects-list .ps-grid-standard:not(.is-reversed) .ps-col-details {
+                order: 1;
+            }
+
+            #projects-list .ps-grid-standard:not(.is-reversed) .ps-col-media {
+                order: 2;
+            }
+
+            #projects-list .ps-grid-standard.is-reversed .ps-col-media {
+                order: 1;
+            }
+
+            #projects-list .ps-grid-standard.is-reversed .ps-col-details {
+                order: 2;
+            }
         }
 
-        /* --- Meta, Titles & Prose --- */
         #projects-list .ps-meta-row {
             display: inline-flex;
             align-items: center;
             gap: 0.65rem;
             flex-wrap: wrap;
         }
+
         #projects-list .ps-index-num {
             font-family: 'JetBrains Mono', monospace;
             font-size: 0.75rem;
@@ -2432,12 +2551,14 @@ Happy coding!
             letter-spacing: 0.08em;
             color: var(--accent);
         }
+
         #projects-list .ps-meta-sep {
             width: 1.5rem;
             height: 1px;
             background: currentColor;
             opacity: 0.28;
         }
+
         #projects-list .ps-badge-text {
             font-family: 'JetBrains Mono', monospace;
             font-size: 0.7rem;
@@ -2446,6 +2567,7 @@ Happy coding!
             text-transform: uppercase;
             color: var(--text-muted);
         }
+
         #projects-list .ps-flagship-label {
             display: inline-flex;
             align-items: center;
@@ -2457,12 +2579,14 @@ Happy coding!
             text-transform: uppercase;
             color: var(--accent);
         }
+
         #projects-list .ps-flagship-dot {
             width: 6px;
             height: 6px;
             border-radius: 9999px;
             background: var(--accent);
         }
+
         #projects-list .ps-title,
         #projects-list .ps-flagship-title {
             font-family: 'Inter', 'Noto Sans Myanmar', sans-serif !important;
@@ -2474,12 +2598,15 @@ Happy coding!
             text-shadow: none !important;
             margin: 0;
         }
+
         #projects-list .ps-title {
             font-size: clamp(2rem, 3.4vw, 3rem);
         }
+
         #projects-list .ps-flagship-title {
             font-size: clamp(2.25rem, 4.2vw, 3.75rem);
         }
+
         #projects-list .ps-subtitle {
             font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
             font-size: clamp(1rem, 1.3vw, 1.2rem);
@@ -2488,6 +2615,7 @@ Happy coding!
             color: var(--accent);
             margin-top: 0.25rem;
         }
+
         #projects-list .ps-desc {
             font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
             font-size: 0.96rem;
@@ -2496,13 +2624,13 @@ Happy coding!
             font-weight: 400;
             max-width: none;
         }
+
         @media (min-width: 768px) {
             #projects-list .ps-desc {
                 font-size: 1.02rem;
             }
         }
 
-        /* --- Headings & Bullet-Dot Key Features --- */
         #projects-list .ps-features-wrap {
             padding-top: 1.5rem;
             border-top: 1px solid rgba(255, 255, 255, 0.1);
@@ -2510,6 +2638,7 @@ Happy coding!
             flex-direction: column;
             gap: 1.15rem;
         }
+
         #projects-list .ps-features-heading {
             font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
             font-size: clamp(1.35rem, 1.9vw, 1.75rem);
@@ -2520,26 +2649,32 @@ Happy coding!
             color: #ffffff;
             margin: 0;
         }
+
         #projects-list .ps-features-columns {
             display: grid;
             grid-template-columns: 1fr;
             gap: 0.9rem 2.5rem;
         }
+
         @media (min-width: 640px) {
+
             #projects-list .ps-features-columns.cols-2,
             #projects-list .ps-features-columns.cols-3,
             #projects-list .ps-features-columns.cols-4 {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
             }
         }
+
         @media (min-width: 1024px) {
             #projects-list .ps-features-columns.cols-3 {
                 grid-template-columns: repeat(3, minmax(0, 1fr));
             }
+
             #projects-list .ps-features-columns.cols-4 {
                 grid-template-columns: repeat(4, minmax(0, 1fr));
             }
         }
+
         #projects-list .ps-features-list {
             display: flex;
             flex-direction: column;
@@ -2548,6 +2683,7 @@ Happy coding!
             margin: 0;
             padding: 0;
         }
+
         #projects-list .ps-feature-item {
             position: relative;
             border-left: none !important;
@@ -2558,6 +2694,7 @@ Happy coding!
             color: #eef1ea;
             font-weight: 500;
         }
+
         #projects-list .ps-feature-item::before {
             content: "";
             position: absolute;
@@ -2569,12 +2706,12 @@ Happy coding!
             background-color: var(--accent);
         }
 
-        /* --- Flagship Hero + Description (Left 7fr) & Key Features (Right 5fr) --- */
         #projects-list .ps-flagship-wrap {
             display: flex;
             flex-direction: column;
             gap: 2.25rem;
         }
+
         #projects-list .ps-flagship-hero {
             position: relative;
             isolation: isolate;
@@ -2589,6 +2726,7 @@ Happy coding!
             flex-direction: column;
             justify-content: flex-end;
         }
+
         #projects-list .ps-flagship-hero-media {
             position: absolute;
             inset: 0;
@@ -2596,40 +2734,45 @@ Happy coding!
             height: 100%;
             z-index: auto;
         }
+
         #projects-list .ps-flagship-hero-media .carousel-track {
             position: relative;
             z-index: 1;
         }
+
         #projects-list .ps-flagship-hero-media .slide-main-img {
             filter: none !important;
             transition: transform 0.7s var(--ease-cinematic);
         }
+
         #projects-list .ps-flagship-hero:hover .ps-flagship-hero-media .slide-main-img {
             transform: scale(1.02);
         }
+
         #projects-list .ps-flagship-hero-scrim {
             position: absolute;
             inset: 0;
             z-index: 5;
             pointer-events: none;
-            background: linear-gradient(
-                to top,
-                rgba(0, 0, 0, 0.94) 0%,
-                rgba(0, 0, 0, 0.74) 38%,
-                rgba(0, 0, 0, 0.24) 70%,
-                rgba(0, 0, 0, 0.06) 100%
-            );
+            background: linear-gradient(to top,
+                    rgba(0, 0, 0, 0.94) 0%,
+                    rgba(0, 0, 0, 0.74) 38%,
+                    rgba(0, 0, 0, 0.24) 70%,
+                    rgba(0, 0, 0, 0.06) 100%);
         }
+
         #projects-list .ps-flagship-hero .carousel-btn {
             top: 44%;
             z-index: 60 !important;
             pointer-events: auto;
         }
+
         @media (max-width: 767px) {
             #projects-list .ps-flagship-hero .carousel-btn {
                 top: 38%;
             }
         }
+
         #projects-list .ps-flagship-hero .view-btn {
             top: 18px;
             right: 18px;
@@ -2643,9 +2786,11 @@ Happy coding!
             z-index: 60 !important;
             pointer-events: auto;
         }
+
         #projects-list .ps-flagship-hero .view-btn:hover {
             transform: translateY(-2px);
         }
+
         #projects-list .ps-flagship-hero-content {
             position: relative;
             z-index: 12;
@@ -2656,57 +2801,72 @@ Happy coding!
             flex-direction: column;
             gap: 0.75rem;
         }
+
         @media (min-width: 768px) {
             #projects-list .ps-flagship-hero-content {
                 padding: 7rem 3rem 2.5rem;
                 gap: 1rem;
             }
         }
+
         #projects-list .ps-flagship-hero-content .ps-flagship-label,
         #projects-list .ps-flagship-hero-content .ps-flagship-label span {
             color: #e4e4e7 !important;
         }
+
         #projects-list .ps-flagship-hero-content .ps-flagship-dot {
             background: var(--accent) !important;
         }
+
         #projects-list .ps-flagship-hero-content .ps-flagship-title {
             color: #ffffff !important;
             text-shadow: 0 2px 16px rgba(0, 0, 0, 0.45) !important;
         }
+
         #projects-list .ps-flagship-hero-content .ps-subtitle {
             color: #d4d4d8 !important;
         }
+
         #projects-list .ps-flagship-body {
             display: grid;
             grid-template-columns: 1fr;
             gap: 2rem;
             align-items: start;
         }
+
         #projects-list .ps-flagship-info-col {
             display: flex;
             flex-direction: column;
             gap: 1.25rem;
         }
+
         @media (min-width: 1024px) {
             #projects-list .ps-flagship-body:not(.is-single-col) {
                 grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
                 gap: 3.5rem;
             }
-            #projects-list .ps-flagship-info-col { order: 1; }
-            #projects-list .ps-flagship-features-col { order: 2; }
+
+            #projects-list .ps-flagship-info-col {
+                order: 1;
+            }
+
+            #projects-list .ps-flagship-features-col {
+                order: 2;
+            }
+
             #projects-list .ps-flagship-features-col .ps-features-wrap {
                 padding-top: 0 !important;
                 border-top: none !important;
             }
         }
 
-        /* --- Tech Stack Tags --- */
         #projects-list .ps-tags-row {
             display: flex;
             flex-wrap: wrap;
             gap: 0.5rem;
             padding-top: 0.25rem;
         }
+
         #projects-list .ps-tag {
             display: inline-flex;
             align-items: center;
@@ -2721,7 +2881,6 @@ Happy coding!
             border: 1px solid rgba(255, 255, 255, 0.12);
         }
 
-        /* --- Standard Media Viewport --- */
         #projects-list .ps-media-viewport {
             width: 100%;
             border-radius: 20px;
@@ -2732,19 +2891,24 @@ Happy coding!
             box-shadow: 0 24px 55px -24px rgba(0, 0, 0, 0.6);
             transition: transform 0.4s var(--ease-cinematic), border-color 0.3s ease;
         }
+
         #projects-list .ps-media-viewport:hover {
             border-color: rgba(210, 252, 42, 0.35);
         }
+
         #projects-list .ps-aspect-standard {
             aspect-ratio: 16 / 10;
         }
+
         #projects-list .ps-media-viewport .slide-main-img {
             filter: none !important;
             transition: transform 0.6s var(--ease-cinematic);
         }
+
         #projects-list .ps-media-viewport:hover .slide-main-img {
             transform: scale(1.02);
         }
+
         #projects-list .ps-media-viewport .view-btn {
             left: auto;
             right: 14px;
@@ -2755,28 +2919,47 @@ Happy coding!
             border-radius: 9999px;
             font-size: 10px;
         }
+
         #projects-list .ps-media-viewport .view-btn:hover {
             transform: translateY(-2px);
         }
 
-        /* --- Theme: GOTHAM --- */
         html[data-theme="gotham"] #projects-list .ps-section,
-        html[data-theme="gotham"] #projects-list .ps-features-wrap { border-top: 1px solid rgba(255, 255, 255, 0.14) !important; }
+        html[data-theme="gotham"] #projects-list .ps-features-wrap {
+            border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
+        }
+
         html[data-theme="gotham"] #projects-list .ps-index-num,
         html[data-theme="gotham"] #projects-list .ps-flagship-label,
-        html[data-theme="gotham"] #projects-list .ps-features-heading { color: #ffffff !important; }
+        html[data-theme="gotham"] #projects-list .ps-features-heading {
+            color: #ffffff !important;
+        }
+
         html[data-theme="gotham"] #projects-list .ps-flagship-dot,
-        html[data-theme="gotham"] #projects-list .ps-feature-item::before { background-color: #ffffff !important; }
+        html[data-theme="gotham"] #projects-list .ps-feature-item::before {
+            background-color: #ffffff !important;
+        }
+
         html[data-theme="gotham"] #projects-list .ps-badge-text,
-        html[data-theme="gotham"] #projects-list .ps-subtitle { color: #a1a1aa !important; }
-        html[data-theme="gotham"] #projects-list .ps-desc { color: #d4d4d8 !important; }
-        html[data-theme="gotham"] #projects-list .ps-feature-item { color: #f4f4f5 !important; }
+        html[data-theme="gotham"] #projects-list .ps-subtitle {
+            color: #a1a1aa !important;
+        }
+
+        html[data-theme="gotham"] #projects-list .ps-desc {
+            color: #d4d4d8 !important;
+        }
+
+        html[data-theme="gotham"] #projects-list .ps-feature-item {
+            color: #f4f4f5 !important;
+        }
+
         html[data-theme="gotham"] #projects-list .ps-tag {
             background: #0d0d0d !important;
             color: #e4e4e7 !important;
             border: 1px solid rgba(255, 255, 255, 0.2) !important;
             border-radius: 6px !important;
         }
+
         html[data-theme="gotham"] #projects-list .ps-media-viewport,
         html[data-theme="gotham"] #projects-list .ps-flagship-hero {
             background: #0a0a0a !important;
@@ -2784,32 +2967,79 @@ Happy coding!
             border-radius: 12px !important;
             box-shadow: none !important;
         }
-        html[data-theme="gotham"] #projects-list .ps-media-viewport:hover { border-color: rgba(255, 255, 255, 0.45) !important; }
-        html[data-theme="gotham"] #projects-list .view-btn { background: #ffffff !important; color: #000000 !important; border: 1px solid #ffffff !important; }
-        html[data-theme="gotham"] #projects-list .view-btn * { color: #000000 !important; stroke: #000000 !important; }
-        html[data-theme="gotham"] #projects-list .view-btn:hover { background: #000000 !important; color: #ffffff !important; border: 1px solid #ffffff !important; }
-        html[data-theme="gotham"] #projects-list .view-btn:hover * { color: #ffffff !important; stroke: #ffffff !important; }
 
-        /* --- Theme: PANYCANDY --- */
-        html[data-theme="panycandy"] #projects-list .ps-section { border-top: 3px solid #000000 !important; }
-        html[data-theme="panycandy"] #projects-list .ps-features-wrap { border-top: 2px solid #000000 !important; }
+        html[data-theme="gotham"] #projects-list .ps-media-viewport:hover {
+            border-color: rgba(255, 255, 255, 0.45) !important;
+        }
+
+        html[data-theme="gotham"] #projects-list .view-btn {
+            background: #ffffff !important;
+            color: #000000 !important;
+            border: 1px solid #ffffff !important;
+        }
+
+        html[data-theme="gotham"] #projects-list .view-btn * {
+            color: #000000 !important;
+            stroke: #000000 !important;
+        }
+
+        html[data-theme="gotham"] #projects-list .view-btn:hover {
+            background: #000000 !important;
+            color: #ffffff !important;
+            border: 1px solid #ffffff !important;
+        }
+
+        html[data-theme="gotham"] #projects-list .view-btn:hover * {
+            color: #ffffff !important;
+            stroke: #ffffff !important;
+        }
+
+        html[data-theme="panycandy"] #projects-list .ps-section {
+            border-top: 3px solid #000000 !important;
+        }
+
+        html[data-theme="panycandy"] #projects-list .ps-features-wrap {
+            border-top: 2px solid #000000 !important;
+        }
+
         html[data-theme="panycandy"] #projects-list .ps-title,
         html[data-theme="panycandy"] #projects-list .ps-flagship-title,
-        html[data-theme="panycandy"] #projects-list .ps-features-heading { color: #000000 !important; }
+        html[data-theme="panycandy"] #projects-list .ps-features-heading {
+            color: #000000 !important;
+        }
+
         html[data-theme="panycandy"] #projects-list .ps-index-num,
         html[data-theme="panycandy"] #projects-list .ps-flagship-label,
-        html[data-theme="panycandy"] #projects-list .ps-subtitle { color: #d9045a !important; }
-        html[data-theme="panycandy"] #projects-list .ps-flagship-dot { background: #d9045a !important; }
-        html[data-theme="panycandy"] #projects-list .ps-feature-item::before { background-color: #000000 !important; }
+        html[data-theme="panycandy"] #projects-list .ps-subtitle {
+            color: #d9045a !important;
+        }
+
+        html[data-theme="panycandy"] #projects-list .ps-flagship-dot {
+            background: #d9045a !important;
+        }
+
+        html[data-theme="panycandy"] #projects-list .ps-feature-item::before {
+            background-color: #000000 !important;
+        }
+
         html[data-theme="panycandy"] #projects-list .ps-badge-text,
-        html[data-theme="panycandy"] #projects-list .ps-feature-item { color: #111111 !important; font-weight: 600 !important; }
-        html[data-theme="panycandy"] #projects-list .ps-desc { color: #1f2937 !important; font-weight: 500 !important; }
+        html[data-theme="panycandy"] #projects-list .ps-feature-item {
+            color: #111111 !important;
+            font-weight: 600 !important;
+        }
+
+        html[data-theme="panycandy"] #projects-list .ps-desc {
+            color: #1f2937 !important;
+            font-weight: 500 !important;
+        }
+
         html[data-theme="panycandy"] #projects-list .ps-tag {
             background: #ffffff !important;
             color: #000000 !important;
             border: 2px solid #000000 !important;
             border-radius: 0 !important;
         }
+
         html[data-theme="panycandy"] #projects-list .ps-media-viewport,
         html[data-theme="panycandy"] #projects-list .ps-flagship-hero {
             border: 3px solid #000000 !important;
@@ -2817,78 +3047,143 @@ Happy coding!
             box-shadow: 8px 8px 0 #000000 !important;
         }
 
-        /* --- Theme: GLASSORTCELE --- */
-        html[data-theme="glassortcele"] #projects-list .ps-section { border-top: 1px solid rgba(255, 255, 255, 0.08) !important; }
+        html[data-theme="glassortcele"] #projects-list .ps-section {
+            border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+        }
+
         html[data-theme="glassortcele"] #projects-list .ps-index-num,
         html[data-theme="glassortcele"] #projects-list .ps-flagship-label,
-        html[data-theme="glassortcele"] #projects-list .ps-subtitle { color: #00f2fe !important; }
+        html[data-theme="glassortcele"] #projects-list .ps-subtitle {
+            color: #00f2fe !important;
+        }
+
         html[data-theme="glassortcele"] #projects-list .ps-flagship-dot,
-        html[data-theme="glassortcele"] #projects-list .ps-feature-item::before { background-color: #00f2fe !important; }
-        html[data-theme="glassortcele"] #projects-list .ps-features-heading { color: #f8fafc !important; }
-        html[data-theme="glassortcele"] #projects-list .ps-desc { color: #cbd5e1 !important; }
-        html[data-theme="glassortcele"] #projects-list .ps-feature-item { color: #f1f5f9 !important; }
+        html[data-theme="glassortcele"] #projects-list .ps-feature-item::before {
+            background-color: #00f2fe !important;
+        }
+
+        html[data-theme="glassortcele"] #projects-list .ps-features-heading {
+            color: #f8fafc !important;
+        }
+
+        html[data-theme="glassortcele"] #projects-list .ps-desc {
+            color: #cbd5e1 !important;
+        }
+
+        html[data-theme="glassortcele"] #projects-list .ps-feature-item {
+            color: #f1f5f9 !important;
+        }
+
         html[data-theme="glassortcele"] #projects-list .ps-tag {
             background: rgba(255, 255, 255, 0.06) !important;
             border-color: rgba(255, 255, 255, 0.16) !important;
             color: #f1f5f9 !important;
         }
+
         html[data-theme="glassortcele"] #projects-list .ps-media-viewport {
             border: 1px solid rgba(255, 255, 255, 0.16) !important;
             box-shadow: 0 24px 55px -20px rgba(0, 0, 0, 0.6) !important;
         }
 
-        /* --- Theme: OFFOTO --- */
-        html[data-theme="offoto"] #projects-list .ps-section { border-top: 1px solid rgba(163, 177, 198, 0.35) !important; }
-        html[data-theme="offoto"] #projects-list .ps-features-wrap { border-top: 1px solid rgba(163, 177, 198, 0.45) !important; }
+        html[data-theme="offoto"] #projects-list .ps-section {
+            border-top: 1px solid rgba(163, 177, 198, 0.35) !important;
+        }
+
+        html[data-theme="offoto"] #projects-list .ps-features-wrap {
+            border-top: 1px solid rgba(163, 177, 198, 0.45) !important;
+        }
+
         html[data-theme="offoto"] #projects-list .ps-title,
         html[data-theme="offoto"] #projects-list .ps-flagship-title,
-        html[data-theme="offoto"] #projects-list .ps-feature-item { color: #1e293b !important; }
+        html[data-theme="offoto"] #projects-list .ps-feature-item {
+            color: #1e293b !important;
+        }
+
         html[data-theme="offoto"] #projects-list .ps-index-num,
         html[data-theme="offoto"] #projects-list .ps-flagship-label,
-        html[data-theme="offoto"] #projects-list .ps-subtitle { color: #007aff !important; }
+        html[data-theme="offoto"] #projects-list .ps-subtitle {
+            color: #007aff !important;
+        }
+
         html[data-theme="offoto"] #projects-list .ps-flagship-dot,
-        html[data-theme="offoto"] #projects-list .ps-feature-item::before { background-color: #007aff !important; }
-        html[data-theme="offoto"] #projects-list .ps-badge-text { color: #64748b !important; }
-        html[data-theme="offoto"] #projects-list .ps-features-heading { color: #0f172a !important; }
-        html[data-theme="offoto"] #projects-list .ps-desc { color: #475569 !important; }
+        html[data-theme="offoto"] #projects-list .ps-feature-item::before {
+            background-color: #007aff !important;
+        }
+
+        html[data-theme="offoto"] #projects-list .ps-badge-text {
+            color: #64748b !important;
+        }
+
+        html[data-theme="offoto"] #projects-list .ps-features-heading {
+            color: #0f172a !important;
+        }
+
+        html[data-theme="offoto"] #projects-list .ps-desc {
+            color: #475569 !important;
+        }
+
         html[data-theme="offoto"] #projects-list .ps-tag {
             background: #e0e5ec !important;
             color: #334155 !important;
             border: none !important;
             box-shadow: 3px 3px 6px rgba(163, 177, 198, 0.55), -3px -3px 6px rgba(255, 255, 255, 0.85) !important;
         }
+
         html[data-theme="offoto"] #projects-list .ps-media-viewport,
         html[data-theme="offoto"] #projects-list .ps-flagship-hero {
             border: none !important;
             box-shadow: 12px 12px 24px rgba(163, 177, 198, 0.6), -12px -12px 24px rgba(255, 255, 255, 0.85) !important;
         }
 
-        /* --- Theme: ARANCIA --- */
         html[data-theme="arancia"] #projects-list .ps-section,
-        html[data-theme="arancia"] #projects-list .ps-features-wrap { border-top: 1px solid rgba(166, 180, 200, 0.35) !important; }
+        html[data-theme="arancia"] #projects-list .ps-features-wrap {
+            border-top: 1px solid rgba(166, 180, 200, 0.35) !important;
+        }
+
         html[data-theme="arancia"] #projects-list .ps-title,
         html[data-theme="arancia"] #projects-list .ps-flagship-title,
-        html[data-theme="arancia"] #projects-list .ps-feature-item { color: #1e293b !important; }
+        html[data-theme="arancia"] #projects-list .ps-feature-item {
+            color: #1e293b !important;
+        }
+
         html[data-theme="arancia"] #projects-list .ps-index-num,
         html[data-theme="arancia"] #projects-list .ps-flagship-label,
-        html[data-theme="arancia"] #projects-list .ps-subtitle { color: #ea580c !important; }
-        html[data-theme="arancia"] #projects-list .ps-flagship-dot { background: #ea580c !important; }
-        html[data-theme="arancia"] #projects-list .ps-feature-item::before { background-color: #ff9f43 !important; }
-        html[data-theme="arancia"] #projects-list .ps-badge-text { color: #64748b !important; }
-        html[data-theme="arancia"] #projects-list .ps-features-heading { color: #0f172a !important; }
-        html[data-theme="arancia"] #projects-list .ps-desc { color: #475569 !important; }
+        html[data-theme="arancia"] #projects-list .ps-subtitle {
+            color: #ea580c !important;
+        }
+
+        html[data-theme="arancia"] #projects-list .ps-flagship-dot {
+            background: #ea580c !important;
+        }
+
+        html[data-theme="arancia"] #projects-list .ps-feature-item::before {
+            background-color: #ff9f43 !important;
+        }
+
+        html[data-theme="arancia"] #projects-list .ps-badge-text {
+            color: #64748b !important;
+        }
+
+        html[data-theme="arancia"] #projects-list .ps-features-heading {
+            color: #0f172a !important;
+        }
+
+        html[data-theme="arancia"] #projects-list .ps-desc {
+            color: #475569 !important;
+        }
+
         html[data-theme="arancia"] #projects-list .ps-tag {
             background: #ffffff !important;
             color: #334155 !important;
             border: 1px solid rgba(166, 180, 200, 0.35) !important;
         }
+
         html[data-theme="arancia"] #projects-list .ps-media-viewport,
         html[data-theme="arancia"] #projects-list .ps-flagship-hero {
             border: 1px solid rgba(166, 180, 200, 0.35) !important;
             box-shadow: 12px 12px 26px rgba(166, 180, 200, 0.35), -8px -8px 20px rgba(255, 255, 255, 0.9) !important;
         }
 
-        /* --- Lightbox Touch & Mobile Optimization --- */
         #lightbox-modal,
         #lightbox-img-container,
         #lightbox-img {
@@ -2896,16 +3191,19 @@ Happy coding!
             user-select: none;
             -webkit-user-select: none;
         }
+
         #lightbox-img {
             will-change: transform;
             transform-origin: center center;
         }
+
         #lightbox-modal .zoom-toolbar {
             bottom: max(20px, env(safe-area-inset-bottom, 20px));
             padding: 6px 14px;
             gap: 10px;
             align-items: center;
         }
+
         #lightbox-modal .zoom-btn {
             min-width: 40px;
             min-height: 40px;
@@ -2913,6 +3211,7 @@ Happy coding!
             align-items: center;
             justify-content: center;
         }
+
         #lightbox-zoom-label {
             font-family: 'JetBrains Mono', monospace;
             font-size: 11px;
@@ -2921,156 +3220,69 @@ Happy coding!
             min-width: 44px;
             text-align: center;
         }
+
         @media (max-width: 640px) {
             #lightbox-modal .zoom-toolbar {
                 gap: 6px;
                 padding: 6px 10px;
             }
-            #lightbox-modal > button[onclick*="navigateLightbox"] {
+
+            #lightbox-modal>button[onclick*="navigateLightbox"] {
                 padding: 10px !important;
             }
         }
 
-        /* 1. Flagship Desktop: Description & Tags (Left, 7fr) + Key Features (Right, 5fr) */
         @media (min-width: 1024px) {
-            #projects-list .ps-flagship-body:not(.is-single-col) {
-                grid-template-columns: minmax(0, 7fr) minmax(0, 5fr) !important;
-                gap: 3.5rem !important;
-            }
-            #projects-list .ps-flagship-info-col {
-                order: 1 !important;
-            }
-            #projects-list .ps-flagship-features-col {
-                order: 2 !important;
-            }
-            #projects-list .ps-flagship-info-col .ps-desc {
-                max-width: none !important;
-            }
-            html #projects-list .ps-flagship-features-col .ps-features-wrap,
             html[data-theme] #projects-list .ps-flagship-features-col .ps-features-wrap {
                 padding-top: 0 !important;
                 border-top: none !important;
             }
         }
-
-        /* 2. Slightly bigger, balanced headings for Description & Key Features */
-        #projects-list .ps-features-heading {
-            font-size: clamp(1.35rem, 1.9vw, 1.75rem) !important;
-            font-weight: 800 !important;
-            letter-spacing: 0.03em !important;
-            line-height: 1.2 !important;
-        }
-
-        /* 3. Key Features: remove theme left-border bar & show clean bullet dots */
-        html #projects-list .ps-feature-item,
-        html[data-theme] #projects-list .ps-feature-item {
-            position: relative !important;
-            border-left: none !important;
-            padding-left: 1.15rem !important;
-        }
-        #projects-list .ps-feature-item::before {
-            content: "";
-            position: absolute;
-            left: 0;
-            top: 0.55em;
-            width: 6px;
-            height: 6px;
-            border-radius: 9999px;
-            background-color: var(--accent);
-        }
-
-        /* Theme-matched bullet dot colors */
-        html[data-theme="gotham"] #projects-list .ps-feature-item::before {
-            background-color: #ffffff !important;
-        }
-        html[data-theme="panycandy"] #projects-list .ps-feature-item::before {
-            background-color: #000000 !important;
-        }
-        html[data-theme="glassortcele"] #projects-list .ps-feature-item::before {
-            background-color: #00f2fe !important;
-        }
-        html[data-theme="offoto"] #projects-list .ps-feature-item::before {
-            background-color: #007aff !important;
-        }
-        html[data-theme="arancia"] #projects-list .ps-feature-item::before {
-            background-color: #ff9f43 !important;
-        }
-
-        /* Lightbox Touch & Mobile Optimization */
-        #lightbox-modal,
-        #lightbox-img-container,
-        #lightbox-img {
-            touch-action: none;
-            user-select: none;
-            -webkit-user-select: none;
-        }
-
-        #lightbox-img {
-            will-change: transform;
-            transform-origin: center center;
-        }
-
-        #lightbox-modal .zoom-toolbar {
-            bottom: max(20px, env(safe-area-inset-bottom, 20px));
-            padding: 6px 14px;
-            gap: 10px;
-            align-items: center;
-        }
-
-        #lightbox-modal .zoom-btn {
-            min-width: 40px;
-            min-height: 40px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        #lightbox-zoom-label {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 11px;
-            font-weight: 700;
-            color: var(--accent);
-            min-width: 44px;
-            text-align: center;
-        }
-
-        @media (max-width: 640px) {
-            #lightbox-modal .zoom-toolbar {
-                gap: 6px;
-                padding: 6px 10px;
-            }
-            #lightbox-modal > button[onclick*="navigateLightbox"] {
-                padding: 10px !important;
-            }
-        }
-
     </style>
-<style>
-
-        html, body {
+    <style>
+        html,
+        body {
             margin: 0;
             min-width: 0;
             overflow-x: hidden;
         }
-        *, *::before, *::after {
+
+        *,
+        *::before,
+        *::after {
             box-sizing: border-box;
         }
+
         #nav-inner {
             box-sizing: border-box;
             max-width: 100vw;
         }
+
         body {
             font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
         }
-        h1, h2, h3, h4, h5, h6,
-        button, .btn-solid-lime, .btn-solid-white,
-        .side-nav-link, .mobile-nav-link, #nav-logo,
-        .theme-option, .mobile-theme-option {
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        button,
+        .btn-solid-lime,
+        .btn-solid-white,
+        .side-nav-link,
+        .mobile-nav-link,
+        #nav-logo,
+        .theme-option,
+        .mobile-theme-option {
             font-family: 'Orbitron', 'Noto Sans Myanmar', sans-serif;
         }
+
         .font-serif-display {
             font-family: 'Orbitron', 'Noto Sans Myanmar', sans-serif;
         }
+
         .theme-hint {
             position: absolute;
             top: calc(100% + 12px);
@@ -3096,11 +3308,13 @@ Happy coding!
             transition: opacity 0.3s ease, transform 0.3s ease;
             z-index: 120;
         }
+
         .theme-hint.is-visible {
             opacity: 1;
             pointer-events: auto;
             transform: translateY(0);
         }
+
         .theme-hint-close {
             flex: 0 0 auto;
             width: 20px;
@@ -3110,22 +3324,26 @@ Happy coding!
             font: 700 18px/18px sans-serif;
             opacity: 0.8;
         }
+
         .theme-hint-close:hover {
             color: var(--accent);
             opacity: 1;
         }
+
         html[data-theme="panycandy"] .theme-hint {
             color: #000000;
             background: #ffffff;
             border-color: #000000;
             box-shadow: 6px 6px 0 #000000;
         }
+
         html[data-theme="offoto"] .theme-hint,
         html[data-theme="arancia"] .theme-hint {
             color: #ffffff;
             background: #111111;
             border-color: var(--accent);
         }
+
         @media (max-width: 767px) {
             .theme-hint {
                 position: relative;
@@ -3135,83 +3353,96 @@ Happy coding!
                 margin-top: 12px;
             }
         }
-    
+
         #cookie-consent {
             position: fixed;
-            left: 20px;
-            right: 20px;
-            bottom: 20px;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            min-height: 88px;
             z-index: 10000;
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 18px;
-            max-width: 760px;
-            margin: 0 auto;
-            padding: 14px 16px 14px 18px;
+            padding: 22px clamp(22px, 5vw, 76px);
             color: #ffffff;
-            background: rgba(39, 42, 33, 0.97);
-            border: 1px solid rgba(210, 252, 42, 0.55);
-            border-radius: 14px;
-            box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35);
+            background: #000000;
+            border-top: 3px solid #ffffff;
+            box-shadow: 0 -10px 32px rgba(0, 0, 0, 0.45), 0 -3px 0 #ffffff;
             font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
-            font-size: 12px;
-            line-height: 1.45;
+            font-size: clamp(13px, 1.15vw, 16px);
+            line-height: 1.55;
             opacity: 0;
             pointer-events: none;
             transform: translateY(18px);
             transition: opacity 0.35s ease, transform 0.35s ease;
         }
+
         #cookie-consent.is-visible {
             opacity: 1;
             pointer-events: auto;
             transform: translateY(0);
         }
+
         #cookie-consent p {
             margin: 0;
+            max-width: 900px;
+            font-weight: 600;
         }
+
         #cookie-consent-accept {
             flex: 0 0 auto;
-            padding: 10px 16px;
-            color: #111111;
-            background: var(--accent, #d2fc2a);
-            border: 0;
-            border-radius: 9px;
+            min-width: 168px;
+            min-height: 48px;
+            padding: 13px 22px;
+            color: #000000;
+            background: #ffffff;
+            border: 3px solid #ffffff;
+            box-shadow: 5px 5px 0 #ffffff;
             font-family: 'Orbitron', 'Noto Sans Myanmar', sans-serif;
-            font-size: 10px;
+            font-size: 11px;
             font-weight: 800;
             letter-spacing: 0.06em;
             text-transform: uppercase;
             white-space: nowrap;
         }
+
         #cookie-consent-accept:hover {
-            background: #ffffff;
+            background: #000000;
+            color: #ffffff;
+            box-shadow: 3px 3px 0 #ffffff;
+            transform: translate(2px, 2px);
         }
+
         html[data-theme="panycandy"] #cookie-consent {
             color: #000000;
             background: #ffffff;
-            border-color: #000000;
-            box-shadow: 7px 7px 0 #000000;
+            border-top-color: #000000;
+            box-shadow: 0 -10px 32px rgba(0, 0, 0, 0.2), 0 -3px 0 #000000;
         }
-        html[data-theme="offoto"] #cookie-consent,
-        html[data-theme="arancia"] #cookie-consent {
+
+        html[data-theme="panycandy"] #cookie-consent-accept {
+            background: #000000;
             color: #ffffff;
-            background: #111111;
-            border-color: var(--accent);
+            border-color: #000000;
+            box-shadow: 5px 5px 0 #000000;
         }
+
         @media (max-width: 600px) {
             #cookie-consent {
-                left: 12px;
-                right: 12px;
-                bottom: 12px;
                 align-items: stretch;
                 flex-direction: column;
-                gap: 10px;
-                padding: 14px;
-                font-size: 11px;
+                gap: 14px;
+                padding: 18px 16px 20px;
+                min-height: 0;
+                font-size: 12px;
             }
+
             #cookie-consent-accept {
                 width: 100%;
+                min-height: 46px;
             }
         }
 
@@ -3223,180 +3454,30 @@ Happy coding!
             --text-muted: #ffffff;
             --logo-color: #ffffff;
         }
+
         html[data-theme="gotham"],
         html[data-theme="gotham"] body,
         html[data-theme="gotham"] #main-content-wrapper {
             background: #000000 !important;
             color: #ffffff !important;
+            border-radius: 0 !important;
         }
+
         html[data-theme="gotham"] ::selection {
             background: #ffffff;
             color: #000000;
         }
-        html[data-theme="gotham"] #main-content-wrapper {
-            border-color: #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: 12px 12px 0 #ffffff !important;
-        }
-        html[data-theme="gotham"] #nav-inner,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner {
-            background: #000000 !important;
-            border: 3px solid #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: 8px 8px 0 #ffffff !important;
-            backdrop-filter: none !important;
-            -webkit-backdrop-filter: none !important;
-        }
-        html[data-theme="gotham"] #nav-logo,
-        html[data-theme="gotham"] #nav-logo span,
-        html[data-theme="gotham"] h1,
-        html[data-theme="gotham"] h2,
-        html[data-theme="gotham"] h3,
-        html[data-theme="gotham"] h4,
-        html[data-theme="gotham"] h5,
-        html[data-theme="gotham"] h6,
-        html[data-theme="gotham"] p,
-        html[data-theme="gotham"] label,
-        html[data-theme="gotham"] .text-white,
-        html[data-theme="gotham"] .text-main,
-        html[data-theme="gotham"] .text-muted,
-        html[data-theme="gotham"] a {
-            color: #ffffff !important;
-            text-shadow: none !important;
-        }
-        html[data-theme="gotham"] .glass-card,
-        html[data-theme="gotham"] .news-card,
-        html[data-theme="gotham"] .skill-card,
-        html[data-theme="gotham"] .project-card {
-            background: #000000 !important;
-            border-color: #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: 8px 8px 0 #ffffff !important;
-            backdrop-filter: none !important;
-        }
-        html[data-theme="gotham"] .btn-solid-lime,
-        html[data-theme="gotham"] .btn-solid-white,
-        html[data-theme="gotham"] #theme-toggle-btn,
-        html[data-theme="gotham"] #lang-toggle,
-        html[data-theme="gotham"] #menu-toggle,
-        html[data-theme="gotham"] #menu-toggle-desktop,
-        html[data-theme="gotham"] #menu-close,
-        html[data-theme="gotham"] #mobile-theme-toggle-btn,
-        html[data-theme="gotham"] #mobile-lang-toggle {
-            background: #ffffff !important;
-            color: #000000 !important;
-            border-color: #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: 6px 6px 0 #ffffff !important;
-            text-shadow: none !important;
-        }
-        html[data-theme="gotham"] .btn-solid-lime:hover,
-        html[data-theme="gotham"] .btn-solid-white:hover,
-        html[data-theme="gotham"] #theme-toggle-btn:hover,
-        html[data-theme="gotham"] #lang-toggle:hover,
-        html[data-theme="gotham"] #menu-toggle:hover,
-        html[data-theme="gotham"] #menu-toggle-desktop:hover,
-        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover,
-        html[data-theme="gotham"] #mobile-lang-toggle:hover {
-            background: #000000 !important;
-            color: #ffffff !important;
-            border-color: #ffffff !important;
-            box-shadow: 3px 3px 0 #ffffff !important;
-            transform: translate(3px, 3px) !important;
-        }
-        html[data-theme="gotham"] #theme-dropdown,
-        html[data-theme="gotham"] #mobile-theme-dropdown {
-            background: #000000 !important;
-            border: 3px solid #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: 6px 6px 0 #ffffff !important;
-        }
-        html[data-theme="gotham"] .theme-option,
-        html[data-theme="gotham"] .mobile-theme-option {
-            background: #000000 !important;
-            color: #ffffff !important;
-            border-color: #ffffff !important;
-            border-radius: 0 !important;
-        }
-        html[data-theme="gotham"] .theme-option:hover,
-        html[data-theme="gotham"] .theme-option.active,
-        html[data-theme="gotham"] .mobile-theme-option:hover,
-        html[data-theme="gotham"] .mobile-theme-option.active {
-            background: #ffffff !important;
-            color: #000000 !important;
-        }
-        html[data-theme="gotham"] .menu-line-1,
-        html[data-theme="gotham"] .menu-line-2,
-        html[data-theme="gotham"] .menu-line-3 {
-            background-color: #ffffff !important;
+
+        html[data-theme="gotham"] * {
+            border-color: transparent !important;
             box-shadow: none !important;
         }
-        html[data-theme="gotham"] #mobile-menu {
-            background: #000000 !important;
-            background-image: none !important;
-            border-left: 4px solid #ffffff !important;
-        }
-        html[data-theme="gotham"] .input-minimal,
-        html[data-theme="gotham"] input,
-        html[data-theme="gotham"] textarea,
-        html[data-theme="gotham"] select {
-            background: #000000 !important;
-            color: #ffffff !important;
-            border-color: #ffffff !important;
-            border-radius: 0 !important;
-        }
-        html[data-theme="gotham"] .input-minimal::placeholder,
-        html[data-theme="gotham"] input::placeholder,
-        html[data-theme="gotham"] textarea::placeholder {
-            color: #ffffff !important;
-            opacity: 0.8;
-        }
-        html[data-theme="gotham"] [class*="bg-pattern-"],
-        html[data-theme="gotham"] .scroll-bg,
-        html[data-theme="gotham"] .wrapper-svg-container {
-            background-image: none !important;
+
+        html[data-theme="gotham"] [class~="border"],
+        html[data-theme="gotham"] [class*="border-"] {
+            border: none !important;
         }
 
-        html[data-theme="gotham"] {
-            --bg-lime: #000000;
-            --bg-olive: #000000;
-            --accent: #ffffff;
-            --text-main: #ffffff;
-            --text-muted: #ffffff;
-            --logo-color: #ffffff;
-        }
-
-        html[data-theme="gotham"],
-        html[data-theme="gotham"] body {
-            background: #000000 !important;
-            color: #ffffff !important;
-        }
-
-        html[data-theme="gotham"] ::selection {
-            background: #ffffff;
-            color: #000000;
-        }
-
-        html[data-theme="gotham"] #main-content-wrapper {
-            background: #000000 !important;
-            color: #ffffff !important;
-            border: 4px solid #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: 12px 12px 0 #ffffff !important;
-        }
-
-        html[data-theme="gotham"] #nav-inner,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner {
-            background: #000000 !important;
-            border: 3px solid #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: 8px 8px 0 #ffffff !important;
-            backdrop-filter: none !important;
-            -webkit-backdrop-filter: none !important;
-        }
-
-        html[data-theme="gotham"] #nav-logo,
-        html[data-theme="gotham"] #nav-logo span,
         html[data-theme="gotham"] h1,
         html[data-theme="gotham"] h2,
         html[data-theme="gotham"] h3,
@@ -3405,12 +3486,16 @@ Happy coding!
         html[data-theme="gotham"] h6,
         html[data-theme="gotham"] p,
         html[data-theme="gotham"] label,
+        html[data-theme="gotham"] a,
+        html[data-theme="gotham"] .side-nav-link,
+        html[data-theme="gotham"] .mobile-nav-link,
         html[data-theme="gotham"] .text-white,
         html[data-theme="gotham"] .text-\[\#111\],
         html[data-theme="gotham"] .text-\[\#888d81\],
         html[data-theme="gotham"] .text-\[\#d2fc2a\],
         html[data-theme="gotham"] .text-\[\#e8fb7a\] {
             color: #ffffff !important;
+            text-shadow: none !important;
         }
 
         html[data-theme="gotham"] .text-outline-accent {
@@ -3420,19 +3505,27 @@ Happy coding!
         }
 
         html[data-theme="gotham"] .glass-card,
-        html[data-theme="gotham"] .news-card {
+        html[data-theme="gotham"] #mobile-menu,
+        html[data-theme="gotham"] #theme-dropdown,
+        html[data-theme="gotham"] #mobile-theme-dropdown,
+        html[data-theme="gotham"] .theme-option,
+        html[data-theme="gotham"] .mobile-theme-option,
+        html[data-theme="gotham"] .input-minimal,
+        html[data-theme="gotham"] input,
+        html[data-theme="gotham"] textarea,
+        html[data-theme="gotham"] select,
+        html[data-theme="gotham"] .curtain,
+        html[data-theme="gotham"] .bg-\[\#111\],
+        html[data-theme="gotham"] .bg-\[\#272a21\],
+        html[data-theme="gotham"] [class*="bg-pattern-"] {
             background: #000000 !important;
-            border: 3px solid #ffffff !important;
+            background-image: none !important;
             border-radius: 0 !important;
-            box-shadow: 8px 8px 0 #ffffff !important;
             backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
         }
 
-        html[data-theme="gotham"] .glass-card:hover,
-        html[data-theme="gotham"] .news-card:hover {
-            background: #000000 !important;
-            border-color: #ffffff !important;
-            box-shadow: 4px 4px 0 #ffffff !important;
+        html[data-theme="gotham"] .glass-card:hover {
             transform: translate(4px, 4px) !important;
         }
 
@@ -3444,37 +3537,11 @@ Happy coding!
         html[data-theme="gotham"] #menu-toggle-desktop,
         html[data-theme="gotham"] #menu-close,
         html[data-theme="gotham"] #mobile-theme-toggle-btn,
-        html[data-theme="gotham"] #mobile-lang-toggle,
-        html[data-theme="gotham"] #projects-prev,
-        html[data-theme="gotham"] #projects-next,
-        html[data-theme="gotham"] #news-prev,
-        html[data-theme="gotham"] #news-next {
+        html[data-theme="gotham"] #mobile-lang-toggle {
             background: #ffffff !important;
             color: #000000 !important;
-            border: 3px solid #ffffff !important;
             border-radius: 0 !important;
-            box-shadow: 6px 6px 0 #ffffff !important;
             text-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] .btn-solid-lime:hover,
-        html[data-theme="gotham"] .btn-solid-white:hover,
-        html[data-theme="gotham"] #theme-toggle-btn:hover,
-        html[data-theme="gotham"] #lang-toggle:hover,
-        html[data-theme="gotham"] #menu-toggle:hover,
-        html[data-theme="gotham"] #menu-toggle-desktop:hover,
-        html[data-theme="gotham"] #menu-close:hover,
-        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover,
-        html[data-theme="gotham"] #mobile-lang-toggle:hover,
-        html[data-theme="gotham"] #projects-prev:hover,
-        html[data-theme="gotham"] #projects-next:hover,
-        html[data-theme="gotham"] #news-prev:hover,
-        html[data-theme="gotham"] #news-next:hover {
-            background: #000000 !important;
-            color: #ffffff !important;
-            border-color: #ffffff !important;
-            box-shadow: 3px 3px 0 #ffffff !important;
-            transform: translate(3px, 3px) !important;
         }
 
         html[data-theme="gotham"] .btn-solid-lime span,
@@ -3487,13 +3554,9 @@ Happy coding!
         html[data-theme="gotham"] #menu-toggle-desktop svg,
         html[data-theme="gotham"] #menu-close svg,
         html[data-theme="gotham"] #mobile-theme-toggle-btn svg,
-        html[data-theme="gotham"] #mobile-lang-toggle svg,
-        html[data-theme="gotham"] #projects-prev svg,
-        html[data-theme="gotham"] #projects-next svg,
-        html[data-theme="gotham"] #news-prev svg,
-        html[data-theme="gotham"] #news-next svg {
-            color: inherit !important;
-            stroke: currentColor !important;
+        html[data-theme="gotham"] #mobile-lang-toggle svg {
+            color: #000000 !important;
+            stroke: #000000 !important;
         }
 
         html[data-theme="gotham"] .menu-line-1,
@@ -3503,56 +3566,9 @@ Happy coding!
             box-shadow: none !important;
         }
 
-        html[data-theme="gotham"] #menu-toggle:hover .menu-line-1,
-        html[data-theme="gotham"] #menu-toggle:hover .menu-line-2,
-        html[data-theme="gotham"] #menu-toggle:hover .menu-line-3,
-        html[data-theme="gotham"] #menu-toggle-desktop:hover .menu-line-1,
-        html[data-theme="gotham"] #menu-toggle-desktop:hover .menu-line-2,
-        html[data-theme="gotham"] #menu-toggle-desktop:hover .menu-line-3 {
-            background-color: #ffffff !important;
-        }
-
-        html[data-theme="gotham"] .side-nav-link,
-        html[data-theme="gotham"] .mobile-nav-link,
-        html[data-theme="gotham"] a {
-            color: #ffffff !important;
-            text-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] .side-nav-link::before {
-            background-color: #ffffff !important;
-        }
-
-        html[data-theme="gotham"] #mobile-menu {
-            background: #000000 !important;
-            background-image: none !important;
-            border-left: 4px solid #ffffff !important;
-        }
-
-        html[data-theme="gotham"] #theme-dropdown,
-        html[data-theme="gotham"] #mobile-theme-dropdown {
-            background: #000000 !important;
-            border: 3px solid #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: 6px 6px 0 #ffffff !important;
-        }
-
         html[data-theme="gotham"] .theme-option,
         html[data-theme="gotham"] .mobile-theme-option {
-            background: #000000 !important;
             color: #ffffff !important;
-            border-color: #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] .theme-option:hover,
-        html[data-theme="gotham"] .theme-option.active,
-        html[data-theme="gotham"] .mobile-theme-option:hover,
-        html[data-theme="gotham"] .mobile-theme-option.active {
-            background: #ffffff !important;
-            color: #000000 !important;
-            border-color: #ffffff !important;
         }
 
         html[data-theme="gotham"] .theme-option svg,
@@ -3561,48 +3577,30 @@ Happy coding!
             stroke: currentColor !important;
         }
 
-        html[data-theme="gotham"] .input-minimal {
-            background: #000000 !important;
-            color: #ffffff !important;
-            border: 3px solid #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] .input-minimal::placeholder {
+        html[data-theme="gotham"] .input-minimal,
+        html[data-theme="gotham"] input,
+        html[data-theme="gotham"] textarea,
+        html[data-theme="gotham"] select,
+        html[data-theme="gotham"] .input-minimal::placeholder,
+        html[data-theme="gotham"] input::placeholder,
+        html[data-theme="gotham"] textarea::placeholder {
             color: #ffffff !important;
             opacity: 1 !important;
         }
 
-        html[data-theme="gotham"] .timeline-line::before {
-            background: #ffffff !important;
-            width: 3px !important;
+        html[data-theme="gotham"] .bg-\[\#d2fc2a\],
+        html[data-theme="gotham"] .bg-\[rgba\(255\,255\,255\,0\.05\)\] {
+            background-color: #ffffff !important;
+            color: #000000 !important;
         }
 
-        html[data-theme="gotham"] .bg-pattern-wave,
-        html[data-theme="gotham"] .bg-pattern-dots,
-        html[data-theme="gotham"] .bg-pattern-grid,
-        html[data-theme="gotham"] .bg-pattern-topo,
-        html[data-theme="gotham"] .scroll-bg {
-            background-image: none !important;
-        }
-
-        html[data-theme="gotham"] .code-symbol,
+        html[data-theme="gotham"] .scroll-bg,
         html[data-theme="gotham"] .wrapper-svg-container {
+            background-image: none !important;
             color: #ffffff !important;
         }
 
-        html[data-theme="gotham"] .curtain {
-            background: #000000 !important;
-            background-image: none !important;
-            border-color: #ffffff !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] .curtain-seam {
-            background: #ffffff !important;
-        }
-
+        html[data-theme="gotham"] .code-symbol,
         html[data-theme="gotham"] .loader-terminal,
         html[data-theme="gotham"] #loading-text,
         html[data-theme="gotham"] .loader-cursor,
@@ -3612,27 +3610,14 @@ Happy coding!
             text-shadow: none !important;
         }
 
-        html[data-theme="gotham"] .bg-\[\#111\],
-        html[data-theme="gotham"] .bg-\[\#272a21\],
-        html[data-theme="gotham"] [class*="bg-pattern-"] {
-            background-color: #000000 !important;
-            background-image: none !important;
-        }
-
-        html[data-theme="gotham"] .bg-\[\#d2fc2a\],
-        html[data-theme="gotham"] .bg-\[rgba\(255\,255\,255\,0\.05\)\] {
-            background-color: #ffffff !important;
-        }
-
-        html[data-theme="gotham"] .border-\[rgba\(210\,252\,42\,0\.05\)\],
-        html[data-theme="gotham"] .border-\[rgba\(210\,252\,42\,0\.1\)\] {
-            border-color: #ffffff !important;
-        }
-
-        html[data-theme="gotham"] #cursor-glow {
+        html[data-theme="gotham"] #cursor-glow,
+        html[data-theme="gotham"] .timeline-line::before,
+        html[data-theme="gotham"] .curtain-seam,
+        html[data-theme="gotham"] .side-nav-link::before,
+        html[data-theme="gotham"] .w-8.h-\[2px\].bg-\[\#d2fc2a\],
+        html[data-theme="gotham"] .w-8.h-\[2px\].bg-\[\#888d81\] {
             display: none !important;
             background: none !important;
-            mix-blend-mode: normal !important;
         }
 
         html[data-theme="gotham"] img,
@@ -3660,180 +3645,6 @@ Happy coding!
             border-radius: 0;
         }
 
-        html[data-theme="gotham"] #main-content-wrapper {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.22) !important;
-            box-shadow: 10px 10px 0 rgba(255, 255, 255, 0.12) !important;
-        }
-
-        html[data-theme="gotham"] #nav-inner,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.26) !important;
-            box-shadow: 6px 6px 0 rgba(255, 255, 255, 0.12) !important;
-        }
-
-        html[data-theme="gotham"] .glass-card,
-        html[data-theme="gotham"] .news-card {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.22) !important;
-            box-shadow: 6px 6px 0 rgba(255, 255, 255, 0.13) !important;
-        }
-
-        html[data-theme="gotham"] .glass-card:hover,
-        html[data-theme="gotham"] .news-card:hover {
-            border-color: rgba(255, 255, 255, 0.34) !important;
-            box-shadow: 3px 3px 0 rgba(255, 255, 255, 0.18) !important;
-        }
-
-        html[data-theme="gotham"] .btn-solid-lime,
-        html[data-theme="gotham"] .btn-solid-white,
-        html[data-theme="gotham"] #theme-toggle-btn,
-        html[data-theme="gotham"] #lang-toggle,
-        html[data-theme="gotham"] #menu-toggle,
-        html[data-theme="gotham"] #menu-toggle-desktop,
-        html[data-theme="gotham"] #menu-close,
-        html[data-theme="gotham"] #mobile-theme-toggle-btn,
-        html[data-theme="gotham"] #mobile-lang-toggle,
-        html[data-theme="gotham"] #projects-prev,
-        html[data-theme="gotham"] #projects-next,
-        html[data-theme="gotham"] #news-prev,
-        html[data-theme="gotham"] #news-next {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.2) !important;
-            box-shadow: 5px 5px 0 rgba(255, 255, 255, 0.12) !important;
-        }
-
-        html[data-theme="gotham"] .btn-solid-lime:hover,
-        html[data-theme="gotham"] .btn-solid-white:hover,
-        html[data-theme="gotham"] #theme-toggle-btn:hover,
-        html[data-theme="gotham"] #lang-toggle:hover,
-        html[data-theme="gotham"] #menu-toggle:hover,
-        html[data-theme="gotham"] #menu-toggle-desktop:hover,
-        html[data-theme="gotham"] #menu-close:hover,
-        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover,
-        html[data-theme="gotham"] #mobile-lang-toggle:hover,
-        html[data-theme="gotham"] #projects-prev:hover,
-        html[data-theme="gotham"] #projects-next:hover,
-        html[data-theme="gotham"] #news-prev:hover,
-        html[data-theme="gotham"] #news-next:hover {
-            border-color: rgba(255, 255, 255, 0.34) !important;
-            box-shadow: 2px 2px 0 rgba(255, 255, 255, 0.16) !important;
-        }
-
-        html[data-theme="gotham"] #mobile-menu {
-            border-left-width: 1px !important;
-            border-left-color: rgba(255, 255, 255, 0.2) !important;
-        }
-
-        html[data-theme="gotham"] #theme-dropdown,
-        html[data-theme="gotham"] #mobile-theme-dropdown {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.22) !important;
-            box-shadow: 4px 4px 0 rgba(255, 255, 255, 0.14) !important;
-        }
-
-        html[data-theme="gotham"] .theme-option,
-        html[data-theme="gotham"] .mobile-theme-option {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.18) !important;
-        }
-
-        html[data-theme="gotham"] .input-minimal {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.24) !important;
-        }
-
-        html[data-theme="gotham"] .side-nav-link::before {
-            background-color: rgba(255, 255, 255, 0.28) !important;
-        }
-
-        html[data-theme="gotham"] .timeline-line::before {
-            background: rgba(255, 255, 255, 0.24) !important;
-            width: 1px !important;
-        }
-
-        html[data-theme="gotham"] .curtain {
-            border-color: rgba(255, 255, 255, 0.2) !important;
-        }
-
-        html[data-theme="gotham"] .curtain-seam {
-            opacity: 0.45 !important;
-        }
-
-        html[data-theme="gotham"] * {
-            border-color: transparent !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] [class~="border"],
-        html[data-theme="gotham"] [class*="border-"] {
-            border: none !important;
-        }
-
-        html[data-theme="gotham"] #main-content-wrapper,
-        html[data-theme="gotham"] #nav-inner,
-        html[data-theme="gotham"] .glass-card,
-        html[data-theme="gotham"] .news-card,
-        html[data-theme="gotham"] #theme-dropdown,
-        html[data-theme="gotham"] #mobile-theme-dropdown,
-        html[data-theme="gotham"] .input-minimal,
-        html[data-theme="gotham"] .btn-solid-lime,
-        html[data-theme="gotham"] .btn-solid-white,
-        html[data-theme="gotham"] #theme-toggle-btn,
-        html[data-theme="gotham"] #lang-toggle,
-        html[data-theme="gotham"] #menu-toggle,
-        html[data-theme="gotham"] #menu-toggle-desktop,
-        html[data-theme="gotham"] #menu-close,
-        html[data-theme="gotham"] #mobile-theme-toggle-btn,
-        html[data-theme="gotham"] #mobile-lang-toggle,
-        html[data-theme="gotham"] #projects-prev,
-        html[data-theme="gotham"] #projects-next,
-        html[data-theme="gotham"] #news-prev,
-        html[data-theme="gotham"] #news-next {
-            border: none !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] .timeline-line::before,
-        html[data-theme="gotham"] .curtain-seam,
-        html[data-theme="gotham"] .side-nav-link::before,
-        html[data-theme="gotham"] .w-8.h-\[2px\].bg-\[\#d2fc2a\],
-        html[data-theme="gotham"] .w-8.h-\[2px\].bg-\[\#888d81\] {
-            display: none !important;
-            background: none !important;
-        }
-
-        html[data-theme="gotham"] .bg-\[\#d2fc2a\],
-        html[data-theme="gotham"] .bg-\[rgba\(255\,255\,255\,0\.05\)\] {
-            color: #000000 !important;
-        }
-
-        html[data-theme="gotham"] .timeline-date-tag,
-        html[data-theme="gotham"] .btn-solid-lime,
-        html[data-theme="gotham"] .btn-solid-white,
-        html[data-theme="gotham"] #theme-toggle-btn,
-        html[data-theme="gotham"] #lang-toggle,
-        html[data-theme="gotham"] #menu-toggle,
-        html[data-theme="gotham"] #menu-toggle-desktop,
-        html[data-theme="gotham"] #menu-close,
-        html[data-theme="gotham"] #mobile-theme-toggle-btn,
-        html[data-theme="gotham"] #mobile-lang-toggle,
-        html[data-theme="gotham"] #projects-prev,
-        html[data-theme="gotham"] #projects-next,
-        html[data-theme="gotham"] #news-prev,
-        html[data-theme="gotham"] #news-next {
-            color: #000000 !important;
-        }
-
-        html[data-theme="gotham"] .timeline-date-tag span,
-        html[data-theme="gotham"] .btn-solid-lime span,
-        html[data-theme="gotham"] .btn-solid-lime i,
-        html[data-theme="gotham"] .btn-solid-white span,
-        html[data-theme="gotham"] .btn-solid-white i {
-            color: #000000 !important;
-        }
-
         html[data-theme="gotham"] #main-nav,
         html[data-theme="gotham"] #nav-inner {
             background: #ffffff !important;
@@ -3846,97 +3657,6 @@ Happy coding!
             color: #000000 !important;
         }
 
-        html[data-theme="gotham"] #nav-inner .btn-solid-lime,
-        html[data-theme="gotham"] #nav-inner .btn-solid-white,
-        html[data-theme="gotham"] #nav-inner #theme-toggle-btn,
-        html[data-theme="gotham"] #nav-inner #lang-toggle,
-        html[data-theme="gotham"] #nav-inner #menu-toggle,
-        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop {
-            background: #ffffff !important;
-            color: #000000 !important;
-            border: none !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] #nav-inner .btn-solid-lime span,
-        html[data-theme="gotham"] #nav-inner .btn-solid-lime i,
-        html[data-theme="gotham"] #nav-inner .btn-solid-white span,
-        html[data-theme="gotham"] #nav-inner .btn-solid-white i,
-        html[data-theme="gotham"] #nav-inner #theme-toggle-btn svg,
-        html[data-theme="gotham"] #nav-inner #lang-toggle svg,
-        html[data-theme="gotham"] #nav-inner #menu-toggle svg,
-        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop svg {
-            color: #000000 !important;
-            stroke: #000000 !important;
-        }
-
-        html[data-theme="gotham"] #nav-inner .menu-line-1,
-        html[data-theme="gotham"] #nav-inner .menu-line-2,
-        html[data-theme="gotham"] #nav-inner .menu-line-3,
-        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-1,
-        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-2,
-        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-3,
-        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-1,
-        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-2,
-        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-3 {
-            background-color: #000000 !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav {
-            background: #ffffff !important;
-            color: #000000 !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner {
-            width: 100% !important;
-            max-width: none !important;
-            background: #ffffff !important;
-            color: #000000 !important;
-            border: none !important;
-            box-shadow: none !important;
-            backdrop-filter: none !important;
-            -webkit-backdrop-filter: none !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo span {
-            display: inline-block !important;
-            visibility: visible !important;
-            opacity: 1 !important;
-            color: #000000 !important;
-            animation: none !important;
-            text-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo span::before,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo span::after {
-            display: none !important;
-            content: none !important;
-            opacity: 0 !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #theme-toggle-btn,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #lang-toggle,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop {
-            background: #ffffff !important;
-            color: #000000 !important;
-            border: none !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner svg,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner i,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .menu-line-1,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .menu-line-2,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .menu-line-3 {
-            color: #000000 !important;
-            stroke: #000000 !important;
-            background-color: #000000 !important;
-        }
-
         html[data-theme="gotham"] #main-nav.scrolled-nav {
             background: transparent !important;
         }
@@ -3946,13 +3666,25 @@ Happy coding!
             max-width: 800px !important;
             margin-left: auto !important;
             margin-right: auto !important;
-            box-sizing: border-box !important;
             padding: 12px 32px !important;
             background: #ffffff !important;
             color: #000000 !important;
             border-radius: 999px !important;
-            border: none !important;
-            box-shadow: none !important;
+        }
+
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo span {
+            display: inline-block !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            color: #000000 !important;
+            animation: none !important;
+        }
+
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo span::before,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo span::after {
+            display: none !important;
+            content: none !important;
         }
 
         html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner svg,
@@ -3961,12 +3693,6 @@ Happy coding!
             color: #000000 !important;
             stroke: #000000 !important;
             fill: none !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .menu-line-1,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .menu-line-2,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .menu-line-3 {
-            background-color: #000000 !important;
         }
 
         @media (max-width: 768px) {
@@ -3980,38 +3706,6 @@ Happy coding!
 
         #home {
             min-height: calc(100svh - 6rem);
-        }
-
-        #home .hero-portrait {
-            position: relative;
-            width: clamp(320px, 40vw, 590px);
-            aspect-ratio: 1;
-            flex: 0 0 auto;
-            padding: 7px;
-            margin: 0 auto;
-            border: 1px solid var(--accent);
-            border-radius: 2.25rem;
-            background: rgba(255, 255, 255, 0.04);
-            overflow: hidden;
-            box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 26px 84px rgba(0, 0, 0, 0.38);
-        }
-
-        #home .hero-portrait::after {
-            content: '';
-            position: absolute;
-            inset: 6px;
-            z-index: 1;
-            border-radius: 1.65rem;
-            background: linear-gradient(180deg, rgba(0, 0, 0, 0.04) 12%, rgba(0, 0, 0, 0.46) 100%);
-            pointer-events: none;
-        }
-
-        #home .hero-portrait img {
-            display: block;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            border-radius: 1.65rem;
         }
 
         #home .hero-heading {
@@ -4032,29 +3726,6 @@ Happy coding!
             font-size: clamp(2rem, 4vw, 4.2rem);
         }
 
-        #home .hero-heading-dynamic {
-            text-shadow: 0 3px 18px rgba(0, 0, 0, 0.88);
-        }
-
-        html[data-theme="offoto"] #home .hero-heading-static,
-        html[data-theme="panycandy"] #home .hero-heading-static,
-        html[data-theme="arancia"] #home .hero-heading-static,
-        html[data-theme="gotham"] #home .hero-heading-static {
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
-            text-shadow: 0 3px 0 #000000, 0 0 16px rgba(0, 0, 0, 0.95) !important;
-        }
-
-
-        #home .hero-heading-dynamic {
-            text-shadow: 0 3px 18px rgba(0, 0, 0, 0.88);
-        }
-        html[data-theme="gotham"] #home .hero-heading-static,
-        html[data-theme="gotham"] #home .hero-heading-dynamic {
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
-            text-shadow: 0 3px 0 #000000, 0 0 16px rgba(0, 0, 0, 0.95) !important;
-        }
         #home .hero-heading-static,
         #home .hero-heading-dynamic {
             display: block;
@@ -4062,9 +3733,22 @@ Happy coding!
             max-width: 100%;
             white-space: nowrap;
         }
+
         #home .hero-heading-dynamic {
             display: flex;
+            text-shadow: 0 3px 18px rgba(0, 0, 0, 0.88);
         }
+
+        html[data-theme="offoto"] #home .hero-heading-static,
+        html[data-theme="panycandy"] #home .hero-heading-static,
+        html[data-theme="arancia"] #home .hero-heading-static,
+        html[data-theme="gotham"] #home .hero-heading-static,
+        html[data-theme="gotham"] #home .hero-heading-dynamic {
+            color: #ffffff !important;
+            -webkit-text-fill-color: #ffffff !important;
+            text-shadow: 0 3px 0 #000000, 0 0 16px rgba(0, 0, 0, 0.95) !important;
+        }
+
         @media (max-width: 768px) {
             #home .hero-heading {
                 width: min(92vw, 590px);
@@ -4074,73 +3758,6 @@ Happy coding!
             }
         }
 
-        /* Full-width cookie consent bar */
-        #cookie-consent {
-            box-sizing: border-box !important;
-            left: 0 !important;
-            right: 0 !important;
-            bottom: 0 !important;
-            width: 100% !important;
-            max-width: none !important;
-            margin: 0 !important;
-            padding: 22px clamp(22px, 5vw, 76px) !important;
-            min-height: 88px;
-            border-width: 3px 0 0 !important;
-            border-radius: 0 !important;
-            background: #000000 !important;
-            color: #ffffff !important;
-            box-shadow: 0 -10px 32px rgba(0, 0, 0, 0.45), 0 -3px 0 #ffffff !important;
-            font-size: clamp(13px, 1.15vw, 16px) !important;
-            line-height: 1.55 !important;
-        }
-        #cookie-consent p {
-            max-width: 900px;
-            font-weight: 600;
-        }
-        #cookie-consent-accept {
-            min-width: 168px;
-            min-height: 48px;
-            padding: 13px 22px !important;
-            background: #ffffff !important;
-            color: #000000 !important;
-            border: 3px solid #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: 5px 5px 0 #ffffff !important;
-            font-size: 11px !important;
-        }
-        #cookie-consent-accept:hover {
-            background: #000000 !important;
-            color: #ffffff !important;
-            box-shadow: 3px 3px 0 #ffffff !important;
-            transform: translate(2px, 2px) !important;
-        }
-        html[data-theme="panycandy"] #cookie-consent {
-            background: #ffffff !important;
-            color: #000000 !important;
-            box-shadow: 0 -10px 32px rgba(0, 0, 0, 0.2), 0 -3px 0 #000000 !important;
-        }
-        html[data-theme="panycandy"] #cookie-consent-accept {
-            background: #000000 !important;
-            color: #ffffff !important;
-            border-color: #000000 !important;
-            box-shadow: 5px 5px 0 #000000 !important;
-        }
-        @media (max-width: 600px) {
-            #cookie-consent {
-                align-items: stretch !important;
-                flex-direction: column !important;
-                gap: 14px !important;
-                padding: 18px 16px 20px !important;
-                min-height: 0;
-                font-size: 12px !important;
-            }
-            #cookie-consent-accept {
-                width: 100%;
-                min-height: 46px;
-            }
-        }
-
-        /* Hover visibility & contrast safeguards across all themes */
         html:not([data-theme]) #menu-toggle:hover .menu-line-1,
         html:not([data-theme]) #menu-toggle:hover .menu-line-2,
         html:not([data-theme]) #menu-toggle:hover .menu-line-3 {
@@ -4221,7 +3838,7 @@ Happy coding!
         html[data-theme="gotham"] .view-btn:hover,
         html[data-theme="gotham"] .zoom-btn:hover,
         html[data-theme="gotham"] #lightbox-modal button:hover,
-        html[data-theme="gotham"] footer a.group:hover > div:first-child {
+        html[data-theme="gotham"] footer a.group:hover>div:first-child {
             background: #ffffff !important;
             color: #000000 !important;
         }
@@ -4255,9 +3872,8 @@ Happy coding!
             color: #ffffff !important;
             stroke: #ffffff !important;
         }
-</style>
+    </style>
     <style id="hzp-project-transition-only">
-        /* HZP project-page transition-only patch: no other page systems are changed. */
         #preloader {
             opacity: 1;
             transition: visibility 0s linear 0.9s, opacity 0.2s ease;
@@ -4305,6 +3921,7 @@ Happy coding!
         }
 
         @media (prefers-reduced-motion: reduce) {
+
             body.hzp-project-exit .curtain-top,
             body.hzp-project-exit .curtain-bottom,
             body.hzp-project-exit .curtain-seam,
@@ -4313,7 +3930,7 @@ Happy coding!
             }
         }
     </style>
-    </head>
+</head>
 
 <body class="relative min-h-screen flex flex-col">
 
@@ -4325,7 +3942,8 @@ Happy coding!
         <div class="curtain-seam"></div>
         <div class="loader-terminal">
             <span class="bracket">[</span>
-            <span id="loading-text" data-en="System.loading()" data-mm="စနစ်စတင်နေသည်...">System.loading()</span><span class="loader-cursor"></span>
+            <span id="loading-text" data-en="System.loading()" data-mm="စနစ်စတင်နေသည်...">System.loading()</span><span
+                class="loader-cursor"></span>
             <span class="bracket">]</span>
         </div>
     </div>
@@ -4347,33 +3965,51 @@ Happy coding!
                     <span data-en="CONNECT" data-mm="ဆက်သွယ်ရန်">CONNECT</span>
                 </a>
 
-                
+
                 <div class="relative group" id="theme-dropdown-container">
-                    <button id="theme-toggle-btn" class="btn-solid-white w-11 h-11 flex items-center justify-center shadow-sm" title="Select Theme">
+                    <button id="theme-toggle-btn"
+                        class="btn-solid-white w-11 h-11 flex items-center justify-center shadow-sm"
+                        title="Select Theme">
                         <i data-lucide="palette" class="w-4 h-4"></i>
                     </button>
                     <div id="theme-hint" class="theme-hint" role="status" aria-live="polite">
-                        <span data-en="More themes to try. Click the palette button." data-mm="စမ်းသုံးနိုင်သော theme များရှိပါသည်။ palette ခလုတ်ကိုနှိပ်ပါ။">More themes to try. Click the palette button.</span>
-                        <button id="theme-hint-close" class="theme-hint-close" type="button" aria-label="Close theme hint">×</button>
+                        <span data-en="More themes to try. Click the palette button."
+                            data-mm="စမ်းသုံးနိုင်သော theme များရှိပါသည်။ palette ခလုတ်ကိုနှိပ်ပါ။">More themes to try.
+                            Click the palette button.</span>
+                        <button id="theme-hint-close" class="theme-hint-close" type="button"
+                            aria-label="Close theme hint">×</button>
                     </div>
-                    
-                    <div id="theme-dropdown" class="absolute top-full right-0 mt-3 w-48 rounded-xl bg-[#272a21] border border-[rgba(210,252,42,0.1)] shadow-2xl overflow-hidden opacity-0 pointer-events-none transform -translate-y-2 transition-all duration-300 z-[105]">
-                        <button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="gotham">
+
+                    <div id="theme-dropdown"
+                        class="absolute top-full right-0 mt-3 w-48 rounded-xl bg-[#272a21] border border-[rgba(210,252,42,0.1)] shadow-2xl overflow-hidden opacity-0 pointer-events-none transform -translate-y-2 transition-all duration-300 z-[105]">
+                        <button
+                            class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between"
+                            data-set-theme="gotham">
                             Gotham <i data-lucide="check" class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]"></i>
                         </button>
-<button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="grenomint">
+                        <button
+                            class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between"
+                            data-set-theme="grenomint">
                             Grenomint <i data-lucide="check" class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]"></i>
                         </button>
-                        <button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="panycandy">
+                        <button
+                            class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between"
+                            data-set-theme="panycandy">
                             PanyCandy <i data-lucide="check" class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]"></i>
                         </button>
-                        <button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="glassortcele">
+                        <button
+                            class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between"
+                            data-set-theme="glassortcele">
                             Glassortcele <i data-lucide="check" class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]"></i>
                         </button>
-                        <button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="offoto">
+                        <button
+                            class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between"
+                            data-set-theme="offoto">
                             Offoto <i data-lucide="check" class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]"></i>
                         </button>
-                        <button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="arancia">
+                        <button
+                            class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between"
+                            data-set-theme="arancia">
                             Arancia <i data-lucide="check" class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]"></i>
                         </button>
                     </div>
@@ -4435,35 +4071,52 @@ Happy coding!
             </div>
 
             <div class="mt-16 mb-8 w-full max-w-sm space-y-4">
-                
-                
+
+
                 <div class="relative w-full" id="mobile-theme-dropdown-container">
-                    <button id="mobile-theme-toggle-btn" class="btn-solid-white w-full py-4 rounded-xl text-xs font-black uppercase tracking-widest flex items-center justify-center gap-3 relative">
+                    <button id="mobile-theme-toggle-btn"
+                        class="btn-solid-white w-full py-4 rounded-xl text-xs font-black uppercase tracking-widest flex items-center justify-center gap-3 relative">
                         <i data-lucide="palette" class="w-4 h-4 absolute left-4"></i>
                         <span id="mobile-theme-text">THEME: GRENOMINT</span>
-                        <i data-lucide="chevron-down" class="w-4 h-4 absolute right-4 transition-transform duration-300" id="mobile-theme-chevron"></i>
+                        <i data-lucide="chevron-down" class="w-4 h-4 absolute right-4 transition-transform duration-300"
+                            id="mobile-theme-chevron"></i>
                     </button>
                     <div id="mobile-theme-hint" class="theme-hint" role="status" aria-live="polite">
-                        <span data-en="More themes to try. Open this button to choose one." data-mm="စမ်းသုံးနိုင်သော theme များရှိပါသည်။ ဤခလုတ်ကိုဖွင့်ပြီးရွေးချယ်ပါ။">More themes to try. Open this button to choose one.</span>
-                        <button id="mobile-theme-hint-close" class="theme-hint-close" type="button" aria-label="Close theme hint">×</button>
+                        <span data-en="More themes to try. Open this button to choose one."
+                            data-mm="စမ်းသုံးနိုင်သော theme များရှိပါသည်။ ဤခလုတ်ကိုဖွင့်ပြီးရွေးချယ်ပါ။">More themes to
+                            try. Open this button to choose one.</span>
+                        <button id="mobile-theme-hint-close" class="theme-hint-close" type="button"
+                            aria-label="Close theme hint">×</button>
                     </div>
                     <div id="mobile-theme-dropdown" class="hidden flex-col gap-2 mt-3 w-full">
-                        <button class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all" data-set-theme="gotham">
+                        <button
+                            class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all"
+                            data-set-theme="gotham">
                             Gotham
                         </button>
-<button class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all" data-set-theme="grenomint">
+                        <button
+                            class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all"
+                            data-set-theme="grenomint">
                             Grenomint
                         </button>
-                        <button class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all" data-set-theme="panycandy">
+                        <button
+                            class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all"
+                            data-set-theme="panycandy">
                             PanyCandy
                         </button>
-                        <button class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all" data-set-theme="glassortcele">
+                        <button
+                            class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all"
+                            data-set-theme="glassortcele">
                             Glassortcele
                         </button>
-                        <button class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all" data-set-theme="offoto">
+                        <button
+                            class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all"
+                            data-set-theme="offoto">
                             Offoto
                         </button>
-                        <button class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all" data-set-theme="arancia">
+                        <button
+                            class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all"
+                            data-set-theme="arancia">
                             Arancia
                         </button>
                     </div>
@@ -4516,12 +4169,14 @@ Happy coding!
                 class="w-full grid grid-cols-1 lg:grid-cols-[1fr_2.5fr_1fr] gap-8 h-full items-end relative z-20 mb-8 md:mb-16">
 
                 <div class="hidden lg:flex flex-col pb-12 pl-6 reveal-element reveal-right nav-left">
-                    <p class="text-[9px] text-[#888d81] font-mono tracking-[0.2em] uppercase mb-8 ml-2" data-en="Pages" data-mm="စာမျက်နှာများ">Pages</p>
+                    <p class="text-[9px] text-[#888d81] font-mono tracking-[0.2em] uppercase mb-8 ml-2" data-en="Pages"
+                        data-mm="စာမျက်နှာများ">Pages</p>
                     <nav class="flex flex-col space-y-5">
                         <a href="../" class="side-nav-link" data-en="Home" data-mm="ပင်မစာမျက်နှာ">Home</a>
                         <a href="../about/" class="side-nav-link" data-en="About" data-mm="အကြောင်းအရာ">About</a>
                         <a href="./" class="side-nav-link active" data-en="Projects" data-mm="ပရောဂျက်များ">Projects</a>
-                        <a href="../expertise/" class="side-nav-link" data-en="Expertise" data-mm="ကျွမ်းကျင်မှုများ">Expertise</a>
+                        <a href="../expertise/" class="side-nav-link" data-en="Expertise"
+                            data-mm="ကျွမ်းကျင်မှုများ">Expertise</a>
                         <a href="../connect/" class="side-nav-link" data-en="Connect" data-mm="ဆက်သွယ်ရန်">Connect</a>
                     </nav>
                 </div>
@@ -4536,7 +4191,8 @@ Happy coding!
 
                     <h1
                         class="font-black uppercase leading-[0.98] tracking-tighter reveal-element reveal-scale w-full relative z-10 mb-6 md:mb-8 hero-heading">
-                        <span class="block text-white hero-heading-static" data-en="I BUILD" data-mm="ကျွန်တော် ဖန်တီးထားပါတယ်">I BUILD</span>
+                        <span class="block text-white hero-heading-static" data-en="I BUILD"
+                            data-mm="ကျွန်တော် ဖန်တီးထားပါတယ်">I BUILD</span>
                         <span
                             class="flex justify-center items-center text-outline-accent font-serif-display font-black tracking-normal min-h-[1.15em] hero-heading-dynamic">
                             <span id="hero-typewriter">REAL PRODUCTS</span><span
@@ -4556,20 +4212,23 @@ Happy coding!
                         style="transition-delay: 0.2s;">
                         <a href="#projects-list"
                             class="btn-solid-lime px-7 py-3.5 text-[11px] sm:text-xs font-black uppercase tracking-widest flex items-center justify-center gap-2 shadow-2xl whitespace-nowrap w-max rounded-xl">
-                            <span data-en="Explore Deployments" data-mm="တည်ဆောက်ထားသည့် စနစ်များကို ကြည့်ရှုရန်">Explore Deployments</span> <i data-lucide="arrow-down" class="w-4 h-4 ml-1"></i>
+                            <span data-en="Explore Deployments"
+                                data-mm="တည်ဆောက်ထားသည့် စနစ်များကို ကြည့်ရှုရန်">Explore Deployments</span> <i
+                                data-lucide="arrow-down" class="w-4 h-4 ml-1"></i>
                         </a>
                     </div>
                 </div>
 
                 <div class="hidden lg:flex flex-col items-end pb-12 pr-6 reveal-element reveal-left nav-right">
-                    <p class="text-[9px] text-[#888d81] font-mono tracking-[0.2em] uppercase mb-8 mr-2" data-en="Follow On" data-mm="ဆက်သွယ်နိုင်သည့်လမ်းကြောင်းများ">Follow On</p>
+                    <p class="text-[9px] text-[#888d81] font-mono tracking-[0.2em] uppercase mb-8 mr-2"
+                        data-en="Follow On" data-mm="ဆက်သွယ်နိုင်သည့်လမ်းကြောင်းများ">Follow On</p>
                     <nav class="flex flex-col items-end space-y-5">
-                        <a href="https://github.com/hzp4softwareengineering" target="_blank"
-                            class="side-nav-link" data-en="GitHub" data-mm="GitHub">GitHub</a>
+                        <a href="https://github.com/hzp4softwareengineering" target="_blank" class="side-nav-link"
+                            data-en="GitHub" data-mm="GitHub">GitHub</a>
                         <a href="https://www.linkedin.com/in/htet-zaw-paing-a768533a8" target="_blank"
                             class="side-nav-link" data-en="LinkedIn" data-mm="LinkedIn">LinkedIn</a>
-                        <a href="https://discord.com/users/1110430133707341894" target="_blank"
-                            class="side-nav-link" data-en="Discord" data-mm="Discord">Discord</a>
+                        <a href="https://discord.com/users/1110430133707341894" target="_blank" class="side-nav-link"
+                            data-en="Discord" data-mm="Discord">Discord</a>
                     </nav>
                 </div>
             </div>
@@ -4577,13 +4236,15 @@ Happy coding!
             <div class="w-full flex justify-between items-center relative z-40 border-t border-[rgba(210,252,42,0.1)] pt-6 md:pt-8 px-2 md:px-6 reveal-element reveal-up"
                 style="transition-delay: 0.2s;">
                 <div class="hidden md:flex gap-6 opacity-60 font-mono text-xs uppercase tracking-widest font-bold">
-                    <span id="hero-stat-projects" data-en="SYNCING PROJECTS..." data-mm="ပရောဂျက်များ ချိတ်ဆက်နေသည်...">SYNCING PROJECTS...</span>
+                    <span id="hero-stat-projects" data-en="SYNCING PROJECTS..."
+                        data-mm="ပရောဂျက်များ ချိတ်ဆက်နေသည်...">SYNCING PROJECTS...</span>
                     <span id="hero-stat-tech" data-en="LIVE STACK" data-mm="နည်းပညာများ">LIVE STACK</span>
                 </div>
 
                 <a href="#projects-list"
                     class="hidden lg:flex btn-solid-lime px-8 py-3.5 text-[10px] tracking-widest items-center absolute left-1/2 -translate-x-1/2 shadow-xl hover:scale-110">
-                    <span data-en="Explore Deployments" data-mm="တည်ဆောက်ထားသည့် စနစ်များကို ကြည့်ရှုရန်">Explore Deployments</span> <i data-lucide="arrow-down" class="w-3.5 h-3.5 ml-2"></i>
+                    <span data-en="Explore Deployments" data-mm="တည်ဆောက်ထားသည့် စနစ်များကို ကြည့်ရှုရန်">Explore
+                        Deployments</span> <i data-lucide="arrow-down" class="w-3.5 h-3.5 ml-2"></i>
                 </a>
 
                 <div class="hidden md:flex gap-6 opacity-60 font-mono text-xs uppercase tracking-widest font-bold">
@@ -4602,19 +4263,26 @@ Happy coding!
                     <a href="../connect/" data-en="Connect" data-mm="ဆက်သွယ်ရန်">Connect</a>
                 </nav>
                 <nav class="flex flex-col space-y-3 text-xs font-black uppercase tracking-widest text-white text-right">
-                    <a href="https://github.com/hzp4softwareengineering" target="_blank" data-en="GitHub" data-mm="GitHub">GitHub</a>
-                    <a href="https://www.linkedin.com/in/htet-zaw-paing-a768533a8" target="_blank" data-en="LinkedIn" data-mm="LinkedIn">LinkedIn</a>
-                    <a href="https://discord.com/users/1110430133707341894" target="_blank" data-en="Discord" data-mm="Discord">Discord</a>
+                    <a href="https://github.com/hzp4softwareengineering" target="_blank" data-en="GitHub"
+                        data-mm="GitHub">GitHub</a>
+                    <a href="https://www.linkedin.com/in/htet-zaw-paing-a768533a8" target="_blank" data-en="LinkedIn"
+                        data-mm="LinkedIn">LinkedIn</a>
+                    <a href="https://discord.com/users/1110430133707341894" target="_blank" data-en="Discord"
+                        data-mm="Discord">Discord</a>
                 </nav>
             </div>
         </section>
 
 
         <div id="projects-list" aria-live="polite" aria-busy="true">
-            <section class="py-24 md:py-36 px-6 md:px-12 relative overflow-hidden border-t border-[rgba(210,252,42,0.05)] z-10">
+            <section
+                class="py-24 md:py-36 px-6 md:px-12 relative overflow-hidden border-t border-[rgba(210,252,42,0.05)] z-10">
                 <div class="max-w-7xl mx-auto space-y-24">
-                    <div id="projects-slow-notice" class="hidden max-w-xl mx-auto glass-card px-5 py-3 text-center font-mono text-xs text-[#888d81]">
-                        <span data-en="> Taking a bit longer than usual... still syncing with database." data-mm="> ပုံမှန်ထက် အနည်းငယ်ကြာနေပါသည်... ဒေတာဘေ့စ်နှင့် ချိတ်ဆက်နေဆဲဖြစ်ပါသည်။">&gt; Taking a bit longer than usual... still syncing with database.</span>
+                    <div id="projects-slow-notice"
+                        class="hidden max-w-xl mx-auto glass-card px-5 py-3 text-center font-mono text-xs text-[#888d81]">
+                        <span data-en="> Taking a bit longer than usual... still syncing with database."
+                            data-mm="> ပုံမှန်ထက် အနည်းငယ်ကြာနေပါသည်... ဒေတာဘေ့စ်နှင့် ချိတ်ဆက်နေဆဲဖြစ်ပါသည်။">&gt;
+                            Taking a bit longer than usual... still syncing with database.</span>
                     </div>
 
                     <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-24 items-center">
@@ -4670,8 +4338,8 @@ Happy coding!
                     <div class="space-y-6 reveal-element reveal-right">
                         <div class="flex items-center gap-4 mb-6">
                             <span class="w-8 h-[2px] bg-[#d2fc2a]"></span>
-                            <span
-                                class="text-[10px] font-mono text-[#d2fc2a] tracking-[0.2em] uppercase font-bold" data-en="Communication" data-mm="ဆက်သွယ်ရန်">Communication</span>
+                            <span class="text-[10px] font-mono text-[#d2fc2a] tracking-[0.2em] uppercase font-bold"
+                                data-en="Communication" data-mm="ဆက်သွယ်ရန်">Communication</span>
                         </div>
                         <h2
                             class="text-5xl sm:text-6xl md:text-[6rem] font-black tracking-tighter leading-[0.9] uppercase">
@@ -4696,20 +4364,21 @@ Happy coding!
                             <div>
                                 <p class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#666] mb-1.5 transition-colors group-hover:text-[#d2fc2a]"
                                     data-en="Phone" data-mm="ဖုန်းခေါ်ဆိုရန်">Phone</p>
-                                <p class="text-lg md:text-xl font-black tracking-widest text-white">+95 9 944 86 1000</p>
+                                <p class="text-lg md:text-xl font-black tracking-widest text-white">+95 9 944 86 1000
+                                </p>
                             </div>
                         </a>
 
-                        <a href="/cdn-cgi/l/email-protection#ef8c80819b8e8c9baf879b8a9b958e989f8e868188c19c869b8a" class="flex items-center gap-6 group w-max">
+                        <a href="mailto:contact@htetzawpaing.site" class="flex items-center gap-6 group w-max">
                             <div
                                 class="w-14 h-14 rounded-2xl flex items-center justify-center border border-[rgba(210,252,42,0.2)] text-[#d2fc2a] group-hover:bg-[#d2fc2a] group-hover:text-[#111] group-hover:scale-110 group-hover:-translate-y-1 transition-all duration-400 var(--ease-bounce) shadow-sm">
                                 <i data-lucide="mail" class="w-5 h-5"></i>
                             </div>
                             <div>
                                 <p class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#666] mb-1.5 transition-colors group-hover:text-[#d2fc2a]"
-                                    data-en="Email" data-mm="အီးမေးလ်ပို့ရန်">Email</p>
+                                    data-en="Email" data-mm="အီးမေးလ်">Email</p>
                                 <p class="text-lg md:text-xl font-black tracking-widest text-white break-all">
-                                    <span class="__cf_email__" data-cfemail="c9aaa6a7bda8aabd89a1bdacbdb3a8beb9a8a0a7aee7baa0bdac">[email&#160;protected]</span></p>
+                                    contact@htetzawpaing.site</p>
                             </div>
                         </a>
                     </div>
@@ -4723,14 +4392,16 @@ Happy coding!
                                     class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#d2fc2a]/70 block"
                                     data-en="Name" data-mm="အမည်">Name</label>
                                 <input type="text" id="contact-name" class="w-full input-minimal text-sm font-mono"
-                                    placeholder="John Doe" data-placeholder-en="John Doe" data-placeholder-mm="သင့်အမည်" required>
+                                    placeholder="John Doe" data-placeholder-en="John Doe" data-placeholder-mm="သင့်အမည်"
+                                    required>
                             </div>
                             <div class="space-y-3">
                                 <label
                                     class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#d2fc2a]/70 block"
                                     data-en="Email" data-mm="အီးမေးလ်">Email</label>
                                 <input type="email" id="contact-email" class="w-full input-minimal text-sm font-mono"
-                                    placeholder="john@domain.com" data-placeholder-en="john@domain.com" data-placeholder-mm="အီးမေးလ်လိပ်စာ" required>
+                                    placeholder="john@domain.com" data-placeholder-en="john@domain.com"
+                                    data-placeholder-mm="အီးမေးလ်လိပ်စာ" required>
                             </div>
                         </div>
 
@@ -4739,7 +4410,8 @@ Happy coding!
                                 class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#d2fc2a]/70 block"
                                 data-en="Subject" data-mm="အကြောင်းအရာ">Subject</label>
                             <input type="text" id="contact-subject" class="w-full input-minimal text-sm font-mono"
-                                placeholder="Project Inquiry" data-placeholder-en="Project Inquiry" data-placeholder-mm="ပရောဂျက်အကြောင်း စုံစမ်းရန်" required>
+                                placeholder="Project Inquiry" data-placeholder-en="Project Inquiry"
+                                data-placeholder-mm="ပရောဂျက်အကြောင်း စုံစမ်းရန်" required>
                         </div>
 
                         <div class="space-y-3">
@@ -4748,7 +4420,9 @@ Happy coding!
                                 data-en="Message" data-mm="စာသား">Message</label>
                             <textarea id="contact-message" rows="4"
                                 class="w-full input-minimal text-sm font-mono resize-none"
-                                placeholder="Tell me about your project..." data-placeholder-en="Tell me about your project..." data-placeholder-mm="သင့်ပရောဂျက်အကြောင်း ရေးသားပေးပါ..." required></textarea>
+                                placeholder="Tell me about your project..."
+                                data-placeholder-en="Tell me about your project..."
+                                data-placeholder-mm="သင့်ပရောဂျက်အကြောင်း ရေးသားပေးပါ..." required></textarea>
                         </div>
 
                         <button type="submit"
@@ -4764,11 +4438,13 @@ Happy coding!
 
     <div
         class="w-full px-6 md:px-12 pb-6 md:pb-8 flex justify-between items-center text-[#111] text-[9px] md:text-[10px] font-mono font-bold uppercase tracking-widest relative z-10">
-        <p>&copy; 2026 Htet Zaw Paing. <span data-en="All Rights Reserved." data-mm="မူပိုင်ခွင့်အားလုံး ထိန်းသိမ်းထားသည်။"
-                class="hidden sm:inline">All Rights Reserved.</span></p>
+        <p>&copy; 2026 Htet Zaw Paing. <span data-en="All Rights Reserved."
+                data-mm="မူပိုင်ခွင့်အားလုံး ထိန်းသိမ်းထားသည်။" class="hidden sm:inline">All Rights Reserved.</span></p>
         <div class="flex gap-4 md:gap-8">
-            <a href="#" class="hover:text-black/60 transition-colors" data-en="Privacy Policy" data-mm="ကိုယ်ရေးအချက်အလက် မူဝါဒ">Privacy Policy</a>
-            <a href="#" class="hover:text-black/60 transition-colors" data-en="Terms" data-mm="စည်းမျဉ်းစည်းကမ်းများ">Terms</a>
+            <a href="../privacy-policy/" class="hover:text-black/60 transition-colors" data-en="Privacy Policy"
+                data-mm="ကိုယ်ရေးအချက်အလက် မူဝါဒ">Privacy Policy</a>
+            <a href="../privacy-policy/" class="hover:text-black/60 transition-colors" data-en="Terms"
+                data-mm="စည်းမျဉ်းစည်းကမ်းများ">Terms</a>
         </div>
     </div>
 
@@ -4782,7 +4458,8 @@ Happy coding!
         </button>
         <div class="relative w-full h-full max-w-7xl max-h-screen p-4 md:p-12 flex items-center justify-center overflow-hidden"
             id="lightbox-img-container">
-            <img id="lightbox-img" src alt="Project View" loading="lazy" decoding="async" data-alt-en="Project View" data-alt-mm="ပရောဂျက်မြင်ကွင်း"
+            <img id="lightbox-img" src alt="Project View" loading="lazy" decoding="async" data-alt-en="Project View"
+                data-alt-mm="ပရောဂျက်မြင်ကွင်း"
                 class="max-w-full max-h-full object-contain rounded-lg shadow-2xl drop-shadow-[0_0_50px_rgba(0,0,0,0.8)]">
         </div>
         <button
@@ -5421,7 +5098,7 @@ Happy coding!
         const themeDropdownContainer = document.getElementById('theme-dropdown-container');
         const themeToggleBtn = document.getElementById('theme-toggle-btn');
         const themeDropdown = document.getElementById('theme-dropdown');
-        
+
         const mobileThemeToggleBtn = document.getElementById('mobile-theme-toggle-btn');
         const mobileThemeDropdown = document.getElementById('mobile-theme-dropdown');
         const mobileThemeChevron = document.getElementById('mobile-theme-chevron');
@@ -5429,8 +5106,8 @@ Happy coding!
         let currentLightboxImages = [];
         let currentLightboxIndex = 0;
         let zoomLevel = 1;
-        const MIN_ZOOM = 0.4; // Can minimize down to 40% of original size
-        const MAX_ZOOM = 4;   // Can zoom up to 400%
+        const MIN_ZOOM = 0.4;
+        const MAX_ZOOM = 4;
         const ZOOM_STEP = 0.25;
 
         let isDragging = false;
@@ -5438,7 +5115,6 @@ Happy coding!
         let currentTranslateX = 0;
         let currentTranslateY = 0;
 
-        // Touch gesture state (pinch, swipe, double-tap)
         let isPinching = false;
         let pinchStartDist = 0;
         let pinchStartZoom = 1;
@@ -5452,7 +5128,6 @@ Happy coding!
         const lightboxImg = document.getElementById('lightbox-img');
         const lightboxCounter = document.getElementById('lightbox-counter');
 
-        // Inject live zoom % readout into existing zoom toolbar (no HTML edit needed)
         const zoomToolbar = lightboxModal?.querySelector('.zoom-toolbar');
         let zoomLabelEl = document.getElementById('lightbox-zoom-label');
         if (zoomToolbar && !zoomLabelEl) {
@@ -5474,7 +5149,6 @@ Happy coding!
             return Math.hypot(dx, dy);
         }
 
-        // Mouse pan (when zoomed in)
         lightboxImg.addEventListener('mousedown', (e) => {
             if (zoomLevel <= 1) return;
             e.preventDefault();
@@ -5498,7 +5172,6 @@ Happy coding!
             lightboxImg.style.transition = 'transform 0.25s ease-out';
         });
 
-        // Mouse wheel zoom (desktop)
         lightboxContainer.addEventListener('wheel', (e) => {
             if (!lightboxModal.classList.contains('active')) return;
             e.preventDefault();
@@ -5512,7 +5185,6 @@ Happy coding!
             updateZoom();
         }, { passive: false });
 
-        // Touch gestures: Pinch-to-Zoom, One-Finger Pan, Swipe Left/Right, Double-Tap
         lightboxContainer.addEventListener('touchstart', (e) => {
             if (!lightboxModal.classList.contains('active')) return;
 
@@ -5529,7 +5201,6 @@ Happy coding!
                 const now = Date.now();
                 const touch = e.touches[0];
 
-                // Double-tap toggles between 1x and 2x (or resets to 1x if minimized)
                 if (now - lastTapTime < 280) {
                     e.preventDefault();
                     lastTapTime = 0;
@@ -5547,13 +5218,11 @@ Happy coding!
                 lastTapTime = now;
 
                 if (zoomLevel > 1) {
-                    // Pan zoomed image
                     isDragging = true;
                     lightboxImg.style.transition = 'none';
                     startX = touch.clientX - currentTranslateX;
                     startY = touch.clientY - currentTranslateY;
                 } else {
-                    // Track horizontal swipe for next/prev image
                     swipeStartX = touch.clientX;
                     swipeStartY = touch.clientY;
                     swipeDeltaX = 0;
@@ -5623,7 +5292,6 @@ Happy coding!
             }
         });
 
-        // Tap dark backdrop outside image to close
         lightboxContainer.addEventListener('click', (e) => {
             if (e.target === lightboxContainer && zoomLevel <= 1) {
                 closeFullscreen();
@@ -5711,7 +5379,7 @@ Happy coding!
         });
 
         const themeOptions = document.querySelectorAll('.theme-option, .mobile-theme-option');
-        if(themeToggleBtn) {
+        if (themeToggleBtn) {
             themeToggleBtn.addEventListener('click', (e) => {
                 e.stopPropagation();
                 themeDropdown.classList.toggle('opacity-0');
@@ -5741,15 +5409,15 @@ Happy coding!
                 document.documentElement.removeAttribute('data-theme');
             }
             if (theme === 'glassortcele') {
-                window.heroParticleColor = '0, 242, 254'; // Cyan
+                window.heroParticleColor = '0, 242, 254';
             } else if (theme === 'panycandy') {
-                window.heroParticleColor = '255, 183, 3'; // Yellow
+                window.heroParticleColor = '255, 183, 3';
             } else if (theme === 'offoto') {
-                window.heroParticleColor = '0, 122, 255'; // Blue
+                window.heroParticleColor = '0, 122, 255';
             } else if (theme === 'arancia' || theme === 'gotham') {
-                window.heroParticleColor = '255, 159, 67'; // Orange
+                window.heroParticleColor = '255, 159, 67';
             } else {
-                window.heroParticleColor = '210, 252, 42'; // Default Lime/Mint
+                window.heroParticleColor = '210, 252, 42';
             }
             const mobThemeText = document.getElementById('mobile-theme-text');
             if (mobThemeText) {
@@ -5785,7 +5453,7 @@ Happy coding!
                 localStorage.setItem('hzp_theme', selectedTheme);
                 updateTheme(selectedTheme);
                 triggerLanguageFeedback();
-                if(themeDropdown) {
+                if (themeDropdown) {
                     themeDropdown.classList.add('opacity-0', 'pointer-events-none', '-translate-y-2');
                 }
             });
@@ -5851,11 +5519,15 @@ Happy coding!
 
         console.log('%cresize issue prevention', __logStyle);
     </script>
-    <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8fb197fbdd534636901845ba99652497"}'></script>
+    <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js'
+        data-cf-beacon='{"token": "8fb197fbdd534636901845ba99652497"}'></script>
 
     <div id="cookie-consent" role="dialog" aria-live="polite" aria-label="Cookie notice">
-        <p data-en="This website uses cookies to enhance your browsing experience." data-mm="ဤဝဘ်ဆိုဒ်သည် သင့်အသုံးပြုမှုအတွေ့အကြုံကိုကောင်းမွန်စေရန် cookies များကိုအသုံးပြုပါသည်။">This website uses cookies to enhance your browsing experience.</p>
-        <button id="cookie-consent-accept" type="button" data-en="I understand" data-mm="နားလည်ပါပြီ">I understand</button>
+        <p data-en="This website uses cookies to enhance your browsing experience."
+            data-mm="ဤဝဘ်ဆိုဒ်သည် သင့်အသုံးပြုမှုအတွေ့အကြုံကိုကောင်းမွန်စေရန် cookies များကိုအသုံးပြုပါသည်။">This
+            website uses cookies to enhance your browsing experience.</p>
+        <button id="cookie-consent-accept" type="button" data-en="I understand" data-mm="နားလည်ပါပြီ">I
+            understand</button>
     </div>
 
     <script>
@@ -6333,8 +6005,6 @@ Happy coding!
     <script id="hzp-project-transition-only-script">
         (() => {
             'use strict';
-
-            /* HZP project-page transition-only patch: same-site links close the curtain first. */
             const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             const exitDuration = reduceMotion ? 0 : 620;
             const sameOrigin = window.location.origin;

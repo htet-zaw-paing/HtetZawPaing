@@ -23,185 +23,132 @@ Happy coding!
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 -->
-<!DOCTYPE html>
 
 <html data-theme="gotham" lang="en">
+
 <head>
-<script>
+    <script>
         const isBot = /bot|googlebot|google-inspectiontool|crawler|spider|robot|crawling/i.test(navigator.userAgent);
         if (isBot) {
             document.documentElement.classList.add('bot-mode');
         }
     </script>
-<noscript>
-<style>
+    <noscript>
+        <style>
             #preloader {
                 display: none !important;
             }
 
             #main-content-wrapper,
-            .reveal-element,
-            html body:not(.system-ready) #home .reveal-element {
+            .reveal-element {
                 opacity: 1 !important;
                 transform: none !important;
                 filter: none !important;
             }
-                .hero-reveal-card {
-        position: relative;
-        display: grid;
-        grid-template-columns: 42px minmax(0, 1fr) auto;
-        align-items: center;
-        gap: 14px;
-        width: min(100%, 540px);
-        margin: 14px auto 0;
-        padding: 12px 16px;
-        overflow: hidden;
-        border: 1px solid rgba(210, 252, 42, 0.24);
-        border-radius: 16px;
-        background: linear-gradient(110deg, rgba(210, 252, 42, 0.085), rgba(255, 255, 255, 0.025) 58%, rgba(255, 255, 255, 0.01));
-        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.055), 0 14px 36px rgba(0, 0, 0, 0.28);
-        text-align: left;
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-    }
-    .hero-reveal-card::before {
-        content: '';
-        position: absolute;
-        inset: 0 auto 0 0;
-        width: 2px;
-        background: linear-gradient(180deg, transparent, var(--accent), transparent);
-        opacity: 0.9;
-    }
-    .hero-reveal-card__index {
-        display: grid;
-        place-items: center;
-        min-height: 34px;
-        border-right: 1px solid rgba(210, 252, 42, 0.2);
-        color: var(--accent);
-        font: 700 10px/1 'JetBrains Mono', monospace;
-        letter-spacing: 0.1em;
-    }
-    .hero-reveal-card__copy { min-width: 0; }
-    .hero-reveal-card__eyebrow {
-        display: block;
-        margin-bottom: 4px;
-        color: rgba(255, 255, 255, 0.5);
-        font: 600 8px/1.35 'JetBrains Mono', monospace;
-        letter-spacing: 0.16em;
-        text-transform: uppercase;
-    }
-    .hero-reveal-card__title {
-        margin: 0;
-        color: #fff;
-        font: 600 13px/1.25 'Rajdhani', sans-serif;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
-    }
-    .hero-reveal-card__action {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        padding-left: 14px;
-        border-left: 1px solid rgba(255, 255, 255, 0.12);
-        color: var(--accent);
-        font: 700 8px/1.3 'JetBrains Mono', monospace;
-        letter-spacing: 0.12em;
-        white-space: nowrap;
-    }
-    .hero-reveal-card__dot {
-        width: 6px;
-        height: 6px;
-        flex: 0 0 auto;
-        border-radius: 50%;
-        background: var(--accent);
-        box-shadow: 0 0 10px rgba(210, 252, 42, 0.72);
-    }
-    @media (max-width: 640px) {
-        .hero-reveal-card {
-            grid-template-columns: 34px minmax(0, 1fr);
-            gap: 10px;
-            width: min(100%, 420px);
-            padding: 10px 12px;
+        </style>
+    </noscript>
+    <meta charset="utf-8" />
+    <style id="critical-css">
+        :root {
+            --bg-lime: #e8fb7a;
+            --bg-olive: #272a21;
+            --accent: #d2fc2a;
+            --text-main: #f4f4f0;
         }
-        .hero-reveal-card__action {
-            grid-column: 2;
-            padding: 0;
-            border: 0;
-        }
-        .hero-reveal-card__index { grid-row: 1 / span 2; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-        .hero-reveal-card__dot { box-shadow: none; }
-    }
 
-    
-    #home .hero-cyber-layer { will-change: auto; }
-    #home .hero-cyber-layer > img:not(.hero-cyber-body-fit) {
-        -webkit-mask-image: linear-gradient(to bottom, #fff 0%, #fff 56%, rgba(255,255,255,.5) 63%, transparent 72%, transparent 100%);
-        mask-image: linear-gradient(to bottom, #fff 0%, #fff 56%, rgba(255,255,255,.5) 63%, transparent 72%, transparent 100%);
-    }
-    #home .hero-cyber-layer > img.hero-cyber-body-fit {
-        position: absolute !important;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        transform-origin: 0 0 !important;
-        transform: translate(5.6617%, 7.667%) rotate(-0.7989deg) scale(0.87073) !important;
-        -webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 56%, rgba(255,255,255,.5) 63%, #fff 72%, #fff 100%);
-        mask-image: linear-gradient(to bottom, transparent 0%, transparent 56%, rgba(255,255,255,.5) 63%, #fff 72%, #fff 100%);
-        pointer-events: none;
-    }
-</style>
-</noscript>
-<meta charset="utf-8"/>
-<style id="critical-css">
-        :root { --bg-lime: #e8fb7a; --bg-olive: #272a21; --accent: #d2fc2a; --text-main: #f4f4f0; }
-        html { width: 100%; overflow-x: hidden; background: var(--bg-lime); }
-        body { margin: 0; width: 100%; overflow-x: hidden; background: var(--bg-lime); color: var(--text-main); font-family: 'Rajdhani', 'Noto Sans Myanmar', sans-serif; -webkit-font-smoothing: antialiased; }
-        #preloader { position: fixed; inset: 0; z-index: 999999; display: flex; align-items: center; justify-content: center; background: transparent; }
-        #home { position: relative; min-height: 100svh; overflow: hidden; }
-        #home #hero-particles { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-        #main-content-wrapper { position: relative; }
-        .reveal-element { opacity: 0; }
+        html {
+            width: 100%;
+            overflow-x: hidden;
+            background: var(--bg-lime);
+        }
+
+        body {
+            margin: 0;
+            width: 100%;
+            overflow-x: hidden;
+            background: var(--bg-lime);
+            color: var(--text-main);
+            font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        #preloader {
+            position: fixed;
+            inset: 0;
+            z-index: 999999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+        }
+
+        #home {
+            position: relative;
+            min-height: 100svh;
+            overflow: hidden;
+        }
+
+        #home #hero-particles {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        #main-content-wrapper {
+            position: relative;
+        }
+
+        .reveal-element {
+            opacity: 0;
+        }
     </style>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
-<meta content="#000000" name="theme-color"/>
-<meta content="default-src 'self'; connect-src 'self' https: wss: ws:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:; style-src 'self' 'unsafe-inline' https:; font-src 'self' https:; img-src 'self' data: blob: https:; frame-src 'self' https:;" http-equiv="Content-Security-Policy"/>
-<title data-en="Htet Zaw Paing - Software Engineer &amp; Web Developer" data-mm="ထက်ဇော်ပိုင် - ဆော့ဖ်ဝဲအင်ဂျင်နီယာနှင့် ဝဘ်ဖွံ့ဖြိုးရေး">404 — System Error | Htet Zaw Paing</title>
-<meta content="Htet Zaw Paing - Software Engineer &amp; Web Developer" name="title"/>
-<meta content="System error: the requested route was not found." name="description"/>
-<meta content="Htet Zaw Paing, Software Engineer Myanmar, Web Developer Yangon, ထက်ဇော်ပိုင်, Myanmar Developer, Full Stack Engineer, Edinburgh Napier University, Info Myanmar University, Intelligent Systems, Network Security, Zaw Paing" name="keywords"/>
-<meta content="Htet Zaw Paing" name="author"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" name="robots"/>
-<meta content="MM-06" name="geo.region"/>
-<meta content="Yangon" name="geo.placename"/>
-<meta content="5pDlHj8EE1F7eVufPw-otEg_VCJ1TA_P7OC2fVt9OgE" name="google-site-verification"/>
-<meta content="website" property="og:type"/>
-<meta content="https://www.htetzawpaing.site/" property="og:url"/>
-<meta content="Htet Zaw Paing - Software Engineer &amp; Web Developer" property="og:title"/>
-<meta content="Hello, and welcome. I am Htet Zaw Paing, a Software Engineer and Web Developer operating out of Yangon, Myanmar. Thank you for visiting my portfolio. My professional practice is dedicated to engineering intelligent systems, architecting secure web environments, and delivering robust full-stack solutions from concept to deployment." property="og:description"/>
-<meta content="https://www.htetzawpaing.site/me-favicon.png" property="og:image"/>
-<meta content="1200" property="og:image:width"/>
-<meta content="630" property="og:image:height"/>
-<meta content="Htet Zaw Paing - Software Engineer &amp; Web Developer" property="og:site_name"/>
-<meta content="en_US" property="og:locale"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="https://www.htetzawpaing.site/" name="twitter:url"/>
-<meta content="Htet Zaw Paing - Software Engineer &amp; Web Developer" name="twitter:title"/>
-<meta content="Specializing in high-performance web architecture and intelligent systems. Based in Yangon, Myanmar." name="twitter:description"/>
-<meta content="https://www.htetzawpaing.site/me-favicon.png" name="twitter:image"/>
-<link href="/me-favicon.png" rel="icon" sizes="512x512" type="image/png"/>
-<link href="/me-favicon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="https://www.htetzawpaing.site/" rel="canonical"/>
-<link href="manifest.json" rel="manifest"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://unpkg.com" rel="preconnect"/>
-<link href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<link as="image" fetchpriority="high" href="./me-favicon.png" rel="preload"/>
-<script type="application/ld+json">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="IE=edge" http-equiv="X-UA-Compatible" />
+    <meta content="#000000" name="theme-color" />
+    <meta
+        content="default-src 'self'; connect-src 'self' https: wss: ws:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:; style-src 'self' 'unsafe-inline' https:; font-src 'self' https:; img-src 'self' data: blob: https:; frame-src 'self' https:;"
+        http-equiv="Content-Security-Policy" />
+    <title data-en="Htet Zaw Paing - Software Engineer &amp; Web Developer"
+        data-mm="ထက်ဇော်ပိုင် - ဆော့ဖ်ဝဲအင်ဂျင်နီယာနှင့် ဝဘ်ဖွံ့ဖြိုးရေး">404 — System Error | Htet Zaw Paing</title>
+    <meta content="Htet Zaw Paing - Software Engineer &amp; Web Developer" name="title" />
+    <meta content="System error: the requested route was not found." name="description" />
+    <meta
+        content="Htet Zaw Paing, Software Engineer Myanmar, Web Developer Yangon, ထက်ဇော်ပိုင်, Myanmar Developer, Full Stack Engineer, Edinburgh Napier University, Info Myanmar University, Intelligent Systems, Network Security, Zaw Paing"
+        name="keywords" />
+    <meta content="Htet Zaw Paing" name="author" />
+    <meta content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" name="robots" />
+    <meta content="MM-06" name="geo.region" />
+    <meta content="Yangon" name="geo.placename" />
+    <meta content="5pDlHj8EE1F7eVufPw-otEg_VCJ1TA_P7OC2fVt9OgE" name="google-site-verification" />
+    <meta content="website" property="og:type" />
+    <meta content="https://www.htetzawpaing.site/" property="og:url" />
+    <meta content="Htet Zaw Paing - Software Engineer &amp; Web Developer" property="og:title" />
+    <meta
+        content="Hello, and welcome. I am Htet Zaw Paing, a Software Engineer and Web Developer operating out of Yangon, Myanmar. Thank you for visiting my portfolio. My professional practice is dedicated to engineering intelligent systems, architecting secure web environments, and delivering robust full-stack solutions from concept to deployment."
+        property="og:description" />
+    <meta content="https://www.htetzawpaing.site/me-favicon.png" property="og:image" />
+    <meta content="1200" property="og:image:width" />
+    <meta content="630" property="og:image:height" />
+    <meta content="Htet Zaw Paing - Software Engineer &amp; Web Developer" property="og:site_name" />
+    <meta content="en_US" property="og:locale" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="https://www.htetzawpaing.site/" name="twitter:url" />
+    <meta content="Htet Zaw Paing - Software Engineer &amp; Web Developer" name="twitter:title" />
+    <meta content="Specializing in high-performance web architecture and intelligent systems. Based in Yangon, Myanmar."
+        name="twitter:description" />
+    <meta content="https://www.htetzawpaing.site/me-favicon.png" name="twitter:image" />
+    <link href="/me-favicon.png" rel="icon" sizes="512x512" type="image/png" />
+    <link href="/me-favicon.png" rel="apple-touch-icon" sizes="180x180" />
+    <link href="https://www.htetzawpaing.site/" rel="canonical" />
+    <link href="manifest.json" rel="manifest" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://unpkg.com" rel="preconnect" />
+    <link href="https://cdn.jsdelivr.net" rel="preconnect" />
+    <link as="image" fetchpriority="high" href="./me-favicon.png" rel="preload" />
+    <script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -257,12 +204,17 @@ Happy coding!
           ]
         }
     </script>
-<link href="./tailwind.css" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&amp;family=Noto+Sans+Myanmar:wght@400;600;700&amp;family=Orbitron:wght@400;500;600;700;800;900&amp;family=Rajdhani:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<script async="" onload="if(window.hzpStartIcons)window.hzpStartIcons()" src="https://unpkg.com/lucide@latest"></script>
-<script async="" onload="if(window.hzpStartLenis)window.hzpStartLenis()" src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
-<script data-chatbot-id="bot-oirq7rylle" defer="" id="supportfast-script" src="https://cdn.supportfast.ai/chatbot.js"></script>
-<style>
+    <link href="./tailwind.css" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&amp;family=JetBrains+Mono:wght@400;700&amp;family=Noto+Sans+Myanmar:wght@400;500;600;700&amp;family=Orbitron:wght@400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <script async="" onload="if(window.hzpStartIcons)window.hzpStartIcons()"
+        src="https://unpkg.com/lucide@latest"></script>
+    <script async="" onload="if(window.hzpStartLenis)window.hzpStartLenis()"
+        src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    <script data-chatbot-id="bot-oirq7rylle" defer="" id="supportfast-script"
+        src="https://cdn.supportfast.ai/chatbot.js"></script>
+    <style>
         :root {
             --bg-lime: #e8fb7a;
             --bg-olive: #272a21;
@@ -289,7 +241,7 @@ Happy coding!
         }
 
         body {
-            font-family: 'Rajdhani', 'Noto Sans Myanmar', sans-serif;
+            font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
             background-color: var(--bg-lime);
             color: var(--text-main);
             width: 100%;
@@ -298,14 +250,25 @@ Happy coding!
             -moz-osx-font-smoothing: grayscale;
         }
 
-        h1, h2, h3, h4, h5, h6,
-        button, .btn-solid-lime, .btn-solid-white,
-        .side-nav-link, .mobile-nav-link, #nav-logo {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        button,
+        .btn-solid-lime,
+        .btn-solid-white,
+        .side-nav-link,
+        .mobile-nav-link,
+        #nav-logo,
+        .theme-option,
+        .mobile-theme-option {
             font-family: 'Orbitron', 'Noto Sans Myanmar', sans-serif;
         }
 
         .font-sans {
-            font-family: 'Rajdhani', 'Noto Sans Myanmar', sans-serif;
+            font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
         }
 
         .font-mono {
@@ -342,10 +305,13 @@ Happy coding!
         }
 
         @keyframes hero-frame-float {
-            0%, 100% {
+
+            0%,
+            100% {
                 transform: translate3d(0, 0, 0);
                 filter: drop-shadow(0 0 18px rgba(210, 252, 42, 0.18));
             }
+
             50% {
                 transform: translate3d(0, -5px, 0);
                 filter: drop-shadow(0 0 30px rgba(210, 252, 42, 0.34));
@@ -378,18 +344,23 @@ Happy coding!
             0% {
                 box-shadow: 0 0 0 rgba(210, 252, 42, 0);
             }
+
             35% {
                 box-shadow: 0 0 42px rgba(210, 252, 42, 0.18), inset 0 0 28px rgba(210, 252, 42, 0.04);
             }
+
             100% {
                 box-shadow: 0 0 0 rgba(210, 252, 42, 0);
             }
         }
 
         @keyframes language-switch-control {
-            0%, 100% {
+
+            0%,
+            100% {
                 transform: scale(1);
             }
+
             35% {
                 transform: scale(1.08);
                 box-shadow: 0 0 22px rgba(210, 252, 42, 0.36);
@@ -397,51 +368,13 @@ Happy coding!
         }
 
         @media (prefers-reduced-motion: reduce) {
+
             body.language-switching #main-content-wrapper,
             body.language-switching #lang-toggle,
             body.language-switching #theme-toggle-btn,
             body.language-switching #mobile-lang-toggle,
             body.language-switching #mobile-theme-toggle-btn {
                 animation: none;
-            }
-        }
-
-        #home .hero-heading.hero-heading-mm {
-            text-transform: none;
-            letter-spacing: 0;
-            line-height: 1.12;
-        }
-
-        #home .hero-heading-mm .hero-heading-static,
-        #home .hero-heading-mm .hero-heading-dynamic,
-
-        #home .hero-heading-mm .hero-heading-static {
-            font-size: clamp(2rem, 4.4vw, 4.2rem);
-            font-weight: 700;
-            line-height: 1.5;
-            word-spacing: 0.06em;
-            white-space: normal;
-        }
-
-        #home .hero-heading-mm .hero-heading-dynamic {
-            min-height: 1.4em;
-            font-size: clamp(2.15rem, 4.6vw, 4.5rem);
-            font-weight: 700;
-            line-height: 1.45;
-            word-spacing: 0.06em;
-            margin-block: 0.1em;
-            white-space: nowrap;
-        }
-
-        @media (max-width: 768px) {
-            #home .hero-heading-mm .hero-heading-static {
-                font-size: clamp(1.75rem, 8.5vw, 3.1rem);
-                line-height: 1.55;
-            }
-
-            #home .hero-heading-mm .hero-heading-dynamic {
-                font-size: clamp(1.8rem, 8.8vw, 3.2rem);
-                line-height: 1.5;
             }
         }
 
@@ -1225,7 +1158,7 @@ Happy coding!
             }
         }
 
-        
+
         html.lenis {
             height: auto;
         }
@@ -1263,12 +1196,13 @@ Happy coding!
         }
 
         .theme-option.active {
-            background-color: rgba(210,252,42,0.1);
+            background-color: rgba(210, 252, 42, 0.1);
             color: #d2fc2a;
         }
+
         .mobile-theme-option.active {
-            background-color: rgba(210,252,42,0.1);
-            border-color: rgba(210,252,42,0.3);
+            background-color: rgba(210, 252, 42, 0.1);
+            border-color: rgba(210, 252, 42, 0.3);
             color: #d2fc2a;
         }
 
@@ -1349,7 +1283,7 @@ Happy coding!
         html[data-theme="panycandy"] p {
             color: #000 !important;
         }
-        
+
         html[data-theme="panycandy"] .btn-solid-lime .text-white,
         html[data-theme="panycandy"] button .text-white,
         html[data-theme="panycandy"] .btn-solid-lime span,
@@ -1361,13 +1295,14 @@ Happy coding!
         html[data-theme="panycandy"] .text-outline-accent {
             color: var(--accent) !important;
         }
-        
+
         html[data-theme="panycandy"] .text-outline-accent {
             -webkit-text-stroke: 2px #000;
             text-shadow: 6px 6px 0px #000;
         }
 
-        html[data-theme="panycandy"] h1, html[data-theme="panycandy"] h2 {
+        html[data-theme="panycandy"] h1,
+        html[data-theme="panycandy"] h2 {
             text-shadow: 4px 4px 0px var(--bg-lime);
         }
 
@@ -1376,27 +1311,27 @@ Happy coding!
             border-bottom: 4px solid #000;
             border-radius: 0 !important;
         }
-        
+
         html[data-theme="panycandy"] #specialization {
             background-color: var(--accent) !important;
             border-top: 5px solid #000 !important;
             border-bottom: 5px solid #000 !important;
         }
 
-        
-        html[data-theme="panycandy"] #specialization > .max-w-7xl > div:last-child .reveal-element {
+
+        html[data-theme="panycandy"] #specialization>.max-w-7xl>div:last-child .reveal-element {
             opacity: 1 !important;
             transform: none !important;
             filter: none !important;
             visibility: visible !important;
         }
 
-        html[data-theme="panycandy"] #specialization > .max-w-7xl > div:last-child .text-white,
-        html[data-theme="panycandy"] #specialization > .max-w-7xl > div:last-child .text-\[\#d2fc2a\] {
+        html[data-theme="panycandy"] #specialization>.max-w-7xl>div:last-child .text-white,
+        html[data-theme="panycandy"] #specialization>.max-w-7xl>div:last-child .text-\[\#d2fc2a\] {
             color: #000 !important;
         }
 
-        html[data-theme="panycandy"] #specialization > .max-w-7xl > div:last-child .bg-\[\#ffffff\] {
+        html[data-theme="panycandy"] #specialization>.max-w-7xl>div:last-child .bg-\[\#ffffff\] {
             background-color: #fff !important;
             border: 3px solid #000 !important;
             border-radius: 0 !important;
@@ -1405,7 +1340,7 @@ Happy coding!
             box-shadow: 4px 4px 0 #000 !important;
         }
 
-        html[data-theme="panycandy"] #specialization > .max-w-7xl > div:last-child .bg-\[\#d2fc2a\] {
+        html[data-theme="panycandy"] #specialization>.max-w-7xl>div:last-child .bg-\[\#d2fc2a\] {
             background-color: #000 !important;
             border-right: 3px solid #000 !important;
             border-radius: 0 !important;
@@ -1415,7 +1350,7 @@ Happy coding!
             bottom: -3px !important;
             box-sizing: content-box !important;
         }
-        
+
         html[data-theme="panycandy"] section {
             border-color: #000 !important;
         }
@@ -1427,7 +1362,7 @@ Happy coding!
             color: #000 !important;
             box-shadow: 6px 6px 0px #000 !important;
         }
-        
+
         html[data-theme="panycandy"] .input-minimal:focus {
             box-shadow: 2px 2px 0px #000 !important;
             transform: translate(4px, 4px) !important;
@@ -1461,7 +1396,7 @@ Happy coding!
             background-color: var(--bg-lime) !important;
             border-left: 5px solid #000 !important;
         }
-        
+
         html[data-theme="panycandy"] .mobile-nav-link {
             color: #000 !important;
             text-shadow: 3px 3px 0px #fff;
@@ -1472,7 +1407,7 @@ Happy coding!
             background-color: var(--accent) !important;
             background-image: none !important;
         }
-        
+
         html[data-theme="panycandy"] .loader-terminal {
             color: #fff !important;
             background: #000;
@@ -1492,7 +1427,7 @@ Happy coding!
             background: #000 !important;
             width: 4px !important;
         }
-        
+
         html[data-theme="panycandy"] .w-8.h-\[2px\].bg-\[\#d2fc2a\],
         html[data-theme="panycandy"] .w-8.h-\[2px\].bg-\[\#888d81\] {
             background-color: #000 !important;
@@ -1516,13 +1451,16 @@ Happy coding!
             box-shadow: 6px 6px 0px #000 !important;
             border-radius: 0 !important;
         }
+
         html[data-theme="panycandy"] .theme-option {
             color: #000 !important;
             border-bottom: 2px solid #000;
         }
+
         html[data-theme="panycandy"] .theme-option:last-child {
             border-bottom: none;
         }
+
         html[data-theme="panycandy"] .theme-option:hover,
         html[data-theme="panycandy"] .theme-option.active {
             background-color: var(--accent) !important;
@@ -1536,6 +1474,7 @@ Happy coding!
             border-radius: 0 !important;
             box-shadow: 4px 4px 0px #000 !important;
         }
+
         html[data-theme="panycandy"] .mobile-theme-option:hover,
         html[data-theme="panycandy"] .mobile-theme-option.active {
             background: var(--accent) !important;
@@ -1543,7 +1482,7 @@ Happy coding!
             transform: translate(2px, 2px) !important;
             box-shadow: 2px 2px 0px #000 !important;
         }
-        
+
         html[data-theme="panycandy"] .menu-line-1,
         html[data-theme="panycandy"] .menu-line-2,
         html[data-theme="panycandy"] .menu-line-3 {
@@ -1554,6 +1493,7 @@ Happy coding!
             color: #000 !important;
             font-weight: 900 !important;
         }
+
         html[data-theme="panycandy"] .group:hover .group-hover\:text-\[\#d2fc2a\] {
             color: var(--accent) !important;
         }
@@ -1566,32 +1506,35 @@ Happy coding!
             overflow: visible !important;
             box-shadow: 4px 4px 0px #000 !important;
         }
+
         html[data-theme="panycandy"] .bg-\[\#d2fc2a\] {
             background-color: var(--accent) !important;
             border-right: 3px solid #000 !important;
             border-radius: 0 !important;
             height: 100% !important;
-            top: -3px !important; 
+            top: -3px !important;
             left: -3px !important;
             bottom: -3px !important;
             box-sizing: content-box !important;
         }
 
         html[data-theme="glassortcele"] {
-            --bg-lime: #0f172a; 
+            --bg-lime: #0f172a;
             --bg-olive: rgba(255, 255, 255, 0.03);
-            --accent: #00f2fe; 
+            --accent: #00f2fe;
             --text-main: #f8fafc;
             --text-muted: #94a3b8;
             --logo-color: #f8fafc;
         }
+
         html[data-theme="glassortcele"] body {
             background: radial-gradient(circle at 15% 50%, rgba(76, 29, 149, 0.25), transparent 40%),
-                        radial-gradient(circle at 85% 30%, rgba(6, 182, 212, 0.3), transparent 40%),
-                        radial-gradient(circle at 50% 80%, rgba(14, 165, 233, 0.25), transparent 40%),
-                        #0f172a !important;
+                radial-gradient(circle at 85% 30%, rgba(6, 182, 212, 0.3), transparent 40%),
+                radial-gradient(circle at 50% 80%, rgba(14, 165, 233, 0.25), transparent 40%),
+                #0f172a !important;
             background-attachment: fixed !important;
         }
+
         html[data-theme="glassortcele"] #main-content-wrapper {
             background: rgba(255, 255, 255, 0.02) !important;
             backdrop-filter: blur(40px) saturate(150%) !important;
@@ -1599,7 +1542,7 @@ Happy coding!
             border: 1px solid rgba(255, 255, 255, 0.08) !important;
             box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
         }
-        
+
         html[data-theme="glassortcele"] #main-nav.scrolled-nav #nav-inner {
             background: rgba(20, 20, 25, 0.45) !important;
             backdrop-filter: blur(30px) saturate(200%) !important;
@@ -1607,6 +1550,7 @@ Happy coding!
             border: 1px solid rgba(255, 255, 255, 0.1) !important;
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
         }
+
         html[data-theme="glassortcele"] #main-nav.scrolled-nav #nav-logo span {
             color: #fff !important;
         }
@@ -1621,6 +1565,7 @@ Happy coding!
             border-radius: 28px !important;
             overflow: hidden !important;
         }
+
         html[data-theme="glassortcele"] .glass-card:hover,
         html[data-theme="glassortcele"] .news-card:hover {
             background: rgba(255, 255, 255, 0.06) !important;
@@ -1628,7 +1573,7 @@ Happy coding!
             transform: translateY(-6px) scale(1.02) !important;
             box-shadow: 0 15px 40px 0 rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.15) !important;
         }
-        
+
         html[data-theme="glassortcele"] .btn-solid-lime,
         html[data-theme="glassortcele"] .btn-solid-white,
         html[data-theme="glassortcele"] button:not(.theme-option):not(.mobile-theme-option) {
@@ -1638,9 +1583,10 @@ Happy coding!
             border: 1px solid rgba(255, 255, 255, 0.1) !important;
             color: #fff !important;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
-            border-radius: 999px !important; 
+            border-radius: 999px !important;
             transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
         }
+
         html[data-theme="glassortcele"] .btn-solid-lime {
             background: rgba(0, 242, 254, 0.1) !important;
             border-color: rgba(0, 242, 254, 0.3) !important;
@@ -1648,6 +1594,7 @@ Happy coding!
             box-shadow: 0 4px 15px rgba(0, 242, 254, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
             text-shadow: 0 0 8px rgba(0, 242, 254, 0.5) !important;
         }
+
         html[data-theme="glassortcele"] .btn-solid-lime:hover,
         html[data-theme="glassortcele"] .btn-solid-white:hover,
         html[data-theme="glassortcele"] button:not(.theme-option):not(.mobile-theme-option):hover {
@@ -1662,59 +1609,67 @@ Happy coding!
             border: 1px solid rgba(255, 255, 255, 0.08) !important;
             backdrop-filter: blur(12px) !important;
             border-radius: 16px !important;
-            box-shadow: inset 0 2px 5px rgba(0,0,0,0.2) !important;
+            box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2) !important;
         }
+
         html[data-theme="glassortcele"] .input-minimal:focus {
             background: rgba(0, 0, 0, 0.25) !important;
             border-color: rgba(0, 242, 254, 0.4) !important;
-            box-shadow: inset 0 2px 5px rgba(0,0,0,0.2), 0 0 15px rgba(0, 242, 254, 0.15) !important;
+            box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2), 0 0 15px rgba(0, 242, 254, 0.15) !important;
         }
 
         html[data-theme="glassortcele"] .bg-\[\#111\] {
-            background: rgba(0,0,0,0.4) !important;
+            background: rgba(0, 0, 0, 0.4) !important;
         }
-        
+
         html[data-theme="glassortcele"] .text-\[\#d2fc2a\],
         html[data-theme="glassortcele"] .text-outline-accent {
             color: var(--accent) !important;
             text-shadow: 0 0 15px rgba(0, 242, 254, 0.4) !important;
         }
+
         html[data-theme="glassortcele"] .text-outline-accent {
             -webkit-text-stroke: 1.5px var(--accent);
             color: transparent !important;
         }
-        
+
         html[data-theme="glassortcele"] .scroll-bg {
             opacity: 0.15 !important;
             filter: hue-rotate(110deg) !important;
         }
+
         html[data-theme="glassortcele"] .wrapper-svg-container {
             display: none !important;
         }
+
         html[data-theme="glassortcele"] .w-8.h-\[2px\].bg-\[\#d2fc2a\],
         html[data-theme="glassortcele"] .w-8.h-\[2px\].bg-\[\#888d81\] {
             background-color: var(--accent) !important;
             box-shadow: 0 0 8px var(--accent) !important;
         }
+
         html[data-theme="glassortcele"] .shadow-\[0_0_20px_rgba\(210\,252\,42\,0\.8\)\] {
             box-shadow: 0 0 20px rgba(0, 242, 254, 0.6) !important;
         }
+
         html[data-theme="glassortcele"] .shadow-\[0_0_15px_rgba\(210\,252\,42\,0\.9\)\] {
             box-shadow: 0 0 15px rgba(0, 242, 254, 0.6) !important;
         }
+
         html[data-theme="glassortcele"] .text-\[\#d2fc2a\]\/70 {
             color: rgba(0, 242, 254, 0.8) !important;
         }
-        
+
         html[data-theme="glassortcele"] #theme-dropdown {
             background: rgba(20, 20, 25, 0.5) !important;
             backdrop-filter: blur(20px) saturate(150%) !important;
             -webkit-backdrop-filter: blur(20px) saturate(150%) !important;
-            border: 1px solid rgba(255,255,255,0.1) !important;
+            border: 1px solid rgba(255, 255, 255, 0.1) !important;
             border-radius: 20px !important;
             padding: 8px !important;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.1) !important;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
         }
+
         html[data-theme="glassortcele"] .theme-option {
             background: transparent !important;
             border: none !important;
@@ -1727,10 +1682,12 @@ Happy coding!
             padding: 10px 16px !important;
             margin-bottom: 4px !important;
         }
+
         html[data-theme="glassortcele"] .theme-option:last-child {
             border-bottom: none !important;
             margin-bottom: 0 !important;
         }
+
         html[data-theme="glassortcele"] .theme-option:hover,
         html[data-theme="glassortcele"] .theme-option.active {
             background-color: rgba(255, 255, 255, 0.1) !important;
@@ -1738,34 +1695,40 @@ Happy coding!
             transform: none !important;
             box-shadow: none !important;
         }
+
         html[data-theme="glassortcele"] #mobile-menu {
             background: rgba(15, 23, 42, 0.85) !important;
             backdrop-filter: blur(40px) saturate(200%) !important;
             -webkit-backdrop-filter: blur(40px) saturate(200%) !important;
         }
+
         html[data-theme="glassortcele"] .mobile-nav-link {
             text-shadow: 0 0 15px rgba(0, 242, 254, 0.3) !important;
         }
+
         html[data-theme="glassortcele"] .mobile-theme-option {
-            background: rgba(255,255,255,0.03) !important;
-            border: 1px solid rgba(255,255,255,0.08) !important;
+            background: rgba(255, 255, 255, 0.03) !important;
+            border: 1px solid rgba(255, 255, 255, 0.08) !important;
             border-radius: 16px !important;
         }
+
         html[data-theme="glassortcele"] .mobile-theme-option.active,
         html[data-theme="glassortcele"] .mobile-theme-option:hover {
             background: rgba(255, 255, 255, 0.1) !important;
-            border-color: rgba(255,255,255,0.2) !important;
+            border-color: rgba(255, 255, 255, 0.2) !important;
             color: var(--accent) !important;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2) !important;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
         }
+
         html[data-theme="glassortcele"] .text-\[\#111\] {
             color: #fff !important;
         }
+
         html[data-theme="glassortcele"] .menu-line-1,
         html[data-theme="glassortcele"] .menu-line-2,
         html[data-theme="glassortcele"] .menu-line-3 {
             background-color: #fff !important;
-            box-shadow: 0 0 5px rgba(0,0,0,0.5) !important;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.5) !important;
         }
 
         html[data-theme="glassortcele"] .bg-\[\#d2fc2a\] {
@@ -1775,20 +1738,23 @@ Happy coding!
         html[data-theme="offoto"] {
             --bg-lime: #e0e5ec;
             --bg-olive: #e0e5ec;
-            --accent: #007aff; 
+            --accent: #007aff;
             --text-main: #333333;
             --text-muted: #666666;
             --logo-color: #333333;
         }
+
         html[data-theme="offoto"] body,
         html[data-theme="offoto"] #main-content-wrapper {
             background-color: var(--bg-lime) !important;
             color: var(--text-main) !important;
             box-shadow: none !important;
         }
+
         html[data-theme="offoto"] #main-content-wrapper {
             border: none !important;
         }
+
         html[data-theme="offoto"] .text-white,
         html[data-theme="offoto"] h1,
         html[data-theme="offoto"] h2,
@@ -1797,32 +1763,37 @@ Happy coding!
         html[data-theme="offoto"] span {
             color: var(--text-main) !important;
         }
+
         html[data-theme="offoto"] .text-\[\#888d81\] {
             color: var(--text-muted) !important;
         }
+
         html[data-theme="offoto"] .text-\[\#d2fc2a\] {
             color: var(--accent) !important;
         }
+
         html[data-theme="offoto"] .text-outline-accent {
             -webkit-text-stroke: 1.5px var(--accent);
             color: transparent !important;
         }
+
         html[data-theme="offoto"] .glass-card,
         html[data-theme="offoto"] .news-card {
             background-color: var(--bg-lime) !important;
             border: none !important;
             border-radius: 32px !important;
-            box-shadow: 12px 12px 24px rgb(163,177,198,0.6), -12px -12px 24px rgba(255,255,255, 0.8) !important;
+            box-shadow: 12px 12px 24px rgb(163, 177, 198, 0.6), -12px -12px 24px rgba(255, 255, 255, 0.8) !important;
             backdrop-filter: none !important;
             transition: box-shadow 0.3s ease, transform 0.3s ease !important;
             overflow: hidden !important;
         }
+
         html[data-theme="offoto"] .glass-card:hover,
         html[data-theme="offoto"] .news-card:hover {
             transform: translateY(-4px) !important;
-            box-shadow: 16px 16px 32px rgb(163,177,198,0.7), -16px -16px 32px rgba(255,255,255, 0.9) !important;
+            box-shadow: 16px 16px 32px rgb(163, 177, 198, 0.7), -16px -16px 32px rgba(255, 255, 255, 0.9) !important;
         }
-        
+
         html[data-theme="offoto"] .overflow-hidden:has(#projects-track),
         html[data-theme="offoto"] .overflow-hidden:has(#news-track) {
             width: calc(100% + 80px) !important;
@@ -1845,122 +1816,146 @@ Happy coding!
             background-color: var(--bg-lime) !important;
             color: var(--accent) !important;
             border: none !important;
-            box-shadow: 5px 5px 10px rgb(163,177,198,0.6), -5px -5px 10px rgba(255,255,255, 0.8) !important;
+            box-shadow: 5px 5px 10px rgb(163, 177, 198, 0.6), -5px -5px 10px rgba(255, 255, 255, 0.8) !important;
             border-radius: 12px !important;
             transition: box-shadow 0.2s ease, transform 0.2s ease !important;
         }
+
         html[data-theme="offoto"] .btn-solid-lime:hover,
         html[data-theme="offoto"] .btn-solid-white:hover,
         html[data-theme="offoto"] button.w-14:hover {
-            box-shadow: inset 4px 4px 8px rgb(163,177,198,0.6), inset -4px -4px 8px rgba(255,255,255, 0.8) !important;
+            box-shadow: inset 4px 4px 8px rgb(163, 177, 198, 0.6), inset -4px -4px 8px rgba(255, 255, 255, 0.8) !important;
             transform: scale(0.98) !important;
         }
+
         html[data-theme="offoto"] .input-minimal {
             background-color: var(--bg-lime) !important;
             border: none !important;
-            box-shadow: inset 4px 4px 8px rgb(163,177,198,0.6), inset -4px -4px 8px rgba(255,255,255, 0.8) !important;
+            box-shadow: inset 4px 4px 8px rgb(163, 177, 198, 0.6), inset -4px -4px 8px rgba(255, 255, 255, 0.8) !important;
             color: var(--text-main) !important;
         }
+
         html[data-theme="offoto"] .input-minimal:focus {
-            box-shadow: inset 6px 6px 12px rgb(163,177,198,0.7), inset -6px -6px 12px rgba(255,255,255, 0.9) !important;
+            box-shadow: inset 6px 6px 12px rgb(163, 177, 198, 0.7), inset -6px -6px 12px rgba(255, 255, 255, 0.9) !important;
         }
+
         html[data-theme="offoto"] #main-nav.scrolled-nav #nav-inner {
             background-color: var(--bg-lime) !important;
-            box-shadow: 9px 9px 16px rgb(163,177,198,0.6), -9px -9px 16px rgba(255,255,255, 0.8) !important;
+            box-shadow: 9px 9px 16px rgb(163, 177, 198, 0.6), -9px -9px 16px rgba(255, 255, 255, 0.8) !important;
             border: none !important;
         }
+
         html[data-theme="offoto"] .bg-\[\#111\]:not(.menu-line-1):not(.menu-line-2):not(.menu-line-3) {
             background-color: var(--bg-lime) !important;
-            box-shadow: inset 6px 6px 12px rgb(163,177,198,0.6), inset -6px -6px 12px rgba(255,255,255, 0.8) !important;
+            box-shadow: inset 6px 6px 12px rgb(163, 177, 198, 0.6), inset -6px -6px 12px rgba(255, 255, 255, 0.8) !important;
             border-radius: 24px !important;
             padding: 8px !important;
         }
+
         html[data-theme="offoto"] .glass-card img {
             border-radius: 18px !important;
         }
+
         html[data-theme="offoto"] #mobile-menu {
             background-color: var(--bg-lime) !important;
         }
+
         html[data-theme="offoto"] .curtain {
             background-color: var(--bg-lime) !important;
             background-image: none !important;
         }
+
         html[data-theme="offoto"] .loader-terminal {
             color: var(--text-main) !important;
         }
+
         html[data-theme="offoto"] .scroll-bg,
         html[data-theme="offoto"] #cursor-glow,
         html[data-theme="offoto"] .wrapper-svg-container,
         html[data-theme="offoto"] #hero-particles {
             display: none !important;
         }
+
         html[data-theme="offoto"] .border-\[rgba\(210\,252\,42\,0\.05\)\],
         html[data-theme="offoto"] .border-\[rgba\(210\,252\,42\,0\.1\)\] {
-            border-color: rgba(163,177,198,0.3) !important;
+            border-color: rgba(163, 177, 198, 0.3) !important;
         }
+
         html[data-theme="offoto"] .w-8.h-\[2px\].bg-\[\#d2fc2a\],
         html[data-theme="offoto"] .w-8.h-\[2px\].bg-\[\#888d81\] {
             background-color: var(--accent) !important;
         }
+
         html[data-theme="offoto"] .code-symbol {
-            color: rgba(163,177,198,0.8) !important;
+            color: rgba(163, 177, 198, 0.8) !important;
             mix-blend-mode: normal !important;
         }
+
         html[data-theme="offoto"] .timeline-line::before {
-            background: rgb(163,177,198,0.4) !important;
+            background: rgb(163, 177, 198, 0.4) !important;
         }
+
         html[data-theme="offoto"] #theme-dropdown {
             background-color: var(--bg-lime) !important;
             border: none !important;
-            box-shadow: 9px 9px 16px rgb(163,177,198,0.6), -9px -9px 16px rgba(255,255,255, 0.8) !important;
+            box-shadow: 9px 9px 16px rgb(163, 177, 198, 0.6), -9px -9px 16px rgba(255, 255, 255, 0.8) !important;
         }
+
         html[data-theme="offoto"] .theme-option {
             color: var(--text-main) !important;
         }
+
         html[data-theme="offoto"] .theme-option:hover,
         html[data-theme="offoto"] .theme-option.active {
-            background-color: rgba(163,177,198,0.2) !important;
+            background-color: rgba(163, 177, 198, 0.2) !important;
             color: var(--accent) !important;
         }
+
         html[data-theme="offoto"] .mobile-nav-link {
             color: var(--text-main) !important;
             text-shadow: none !important;
         }
+
         html[data-theme="offoto"] .mobile-theme-option {
             background-color: var(--bg-lime) !important;
             border: none !important;
-            box-shadow: 5px 5px 10px rgb(163,177,198,0.6), -5px -5px 10px rgba(255,255,255, 0.8) !important;
+            box-shadow: 5px 5px 10px rgb(163, 177, 198, 0.6), -5px -5px 10px rgba(255, 255, 255, 0.8) !important;
             color: var(--text-main) !important;
         }
+
         html[data-theme="offoto"] .mobile-theme-option.active,
         html[data-theme="offoto"] .mobile-theme-option:hover {
-            box-shadow: inset 4px 4px 8px rgb(163,177,198,0.6), inset -4px -4px 8px rgba(255,255,255, 0.8) !important;
+            box-shadow: inset 4px 4px 8px rgb(163, 177, 198, 0.6), inset -4px -4px 8px rgba(255, 255, 255, 0.8) !important;
             color: var(--accent) !important;
             transform: scale(0.98) !important;
         }
+
         html[data-theme="offoto"] .text-\[\#111\] {
             color: var(--text-main) !important;
         }
+
         html[data-theme="offoto"] .menu-line-1,
         html[data-theme="offoto"] .menu-line-2,
         html[data-theme="offoto"] .menu-line-3 {
             background-color: var(--text-main) !important;
         }
-        
+
         html[data-theme="offoto"] .text-\[\#d2fc2a\]\/70 {
             color: var(--text-muted) !important;
             font-weight: 800 !important;
         }
+
         html[data-theme="offoto"] .group:hover .group-hover\:text-\[\#d2fc2a\] {
             color: var(--accent) !important;
         }
 
         html[data-theme="offoto"] .bg-\[rgba\(255\,255\,255\,0\.05\)\] {
             background-color: var(--bg-lime) !important;
-            box-shadow: inset 4px 4px 8px rgb(163,177,198,0.6), inset -4px -4px 8px rgba(255,255,255, 0.8) !important;
+            box-shadow: inset 4px 4px 8px rgb(163, 177, 198, 0.6), inset -4px -4px 8px rgba(255, 255, 255, 0.8) !important;
             border-radius: 10px !important;
             height: 10px !important;
         }
+
         html[data-theme="offoto"] .bg-\[\#d2fc2a\] {
             background-color: var(--accent) !important;
             border-radius: 10px !important;
@@ -1968,22 +1963,25 @@ Happy coding!
         }
 
         html[data-theme="arancia"] {
-            --bg-lime: #f0f4f8; 
+            --bg-lime: #f0f4f8;
             --bg-olive: #ffffff;
-            --accent: #ff9f43; 
+            --accent: #ff9f43;
             --text-main: #2d3436;
             --text-muted: #636e72;
             --logo-color: #2d3436;
         }
+
         html[data-theme="arancia"] body,
         html[data-theme="arancia"] #main-content-wrapper {
             background-color: var(--bg-lime) !important;
             color: var(--text-main) !important;
             box-shadow: none !important;
         }
+
         html[data-theme="arancia"] #main-content-wrapper {
             border: none !important;
         }
+
         html[data-theme="arancia"] .text-white,
         html[data-theme="arancia"] h1,
         html[data-theme="arancia"] h2,
@@ -1992,37 +1990,42 @@ Happy coding!
         html[data-theme="arancia"] span {
             color: var(--text-main) !important;
         }
+
         html[data-theme="arancia"] .text-\[\#888d81\] {
             color: var(--text-muted) !important;
         }
+
         html[data-theme="arancia"] .text-\[\#d2fc2a\] {
             color: var(--accent) !important;
         }
+
         html[data-theme="arancia"] .text-outline-accent {
             -webkit-text-stroke: 1.5px var(--accent);
             color: transparent !important;
         }
+
         html[data-theme="arancia"] .glass-card,
         html[data-theme="arancia"] .news-card {
             background-color: #f0f4f8 !important;
             border: none !important;
-            border-radius: 36px !important; 
-            box-shadow: 10px 10px 20px rgba(166, 180, 200, 0.4), 
-                        -10px -10px 20px rgba(255, 255, 255, 0.9), 
-                        inset 4px 4px 10px rgba(255, 255, 255, 0.9), 
-                        inset -4px -4px 10px rgba(166, 180, 200, 0.2) !important;
+            border-radius: 36px !important;
+            box-shadow: 10px 10px 20px rgba(166, 180, 200, 0.4),
+                -10px -10px 20px rgba(255, 255, 255, 0.9),
+                inset 4px 4px 10px rgba(255, 255, 255, 0.9),
+                inset -4px -4px 10px rgba(166, 180, 200, 0.2) !important;
             backdrop-filter: none !important;
             transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease !important;
         }
+
         html[data-theme="arancia"] .glass-card:hover,
         html[data-theme="arancia"] .news-card:hover {
             transform: translateY(-8px) scale(1.02) !important;
-            box-shadow: 15px 15px 30px rgba(166, 180, 200, 0.3), 
-                        -15px -15px 30px rgba(255, 255, 255, 0.9), 
-                        inset 6px 6px 15px rgba(255, 255, 255, 0.9), 
-                        inset -6px -6px 15px rgba(166, 180, 200, 0.2) !important;
+            box-shadow: 15px 15px 30px rgba(166, 180, 200, 0.3),
+                -15px -15px 30px rgba(255, 255, 255, 0.9),
+                inset 6px 6px 15px rgba(255, 255, 255, 0.9),
+                inset -6px -6px 15px rgba(166, 180, 200, 0.2) !important;
         }
-        
+
         html[data-theme="arancia"] .overflow-hidden:has(#projects-track),
         html[data-theme="arancia"] .overflow-hidden:has(#news-track) {
             width: calc(100% + 80px) !important;
@@ -2046,112 +2049,131 @@ Happy coding!
             color: #fff !important;
             border: none !important;
             border-radius: 999px !important;
-            box-shadow: 6px 6px 12px rgba(255, 159, 67, 0.4), 
-                        -6px -6px 12px rgba(255, 255, 255, 0.8), 
-                        inset 3px 3px 6px rgba(255, 255, 255, 0.4), 
-                        inset -3px -3px 6px rgba(0, 0, 0, 0.1) !important;
+            box-shadow: 6px 6px 12px rgba(255, 159, 67, 0.4),
+                -6px -6px 12px rgba(255, 255, 255, 0.8),
+                inset 3px 3px 6px rgba(255, 255, 255, 0.4),
+                inset -3px -3px 6px rgba(0, 0, 0, 0.1) !important;
             transition: all 0.2s ease !important;
         }
+
         html[data-theme="arancia"] .btn-solid-lime:hover,
         html[data-theme="arancia"] .btn-solid-white:hover,
         html[data-theme="arancia"] button.w-14:hover {
             transform: translateY(2px) scale(0.97) !important;
-            box-shadow: 2px 2px 5px rgba(255, 159, 67, 0.4), 
-                        -2px -2px 5px rgba(255, 255, 255, 0.8), 
-                        inset 4px 4px 8px rgba(0, 0, 0, 0.1), 
-                        inset -4px -4px 8px rgba(255, 255, 255, 0.4) !important; 
+            box-shadow: 2px 2px 5px rgba(255, 159, 67, 0.4),
+                -2px -2px 5px rgba(255, 255, 255, 0.8),
+                inset 4px 4px 8px rgba(0, 0, 0, 0.1),
+                inset -4px -4px 8px rgba(255, 255, 255, 0.4) !important;
         }
+
         html[data-theme="arancia"] .input-minimal {
             background-color: #f0f4f8 !important;
             border: none !important;
             border-radius: 20px !important;
-            box-shadow: inset 6px 6px 12px rgba(166, 180, 200, 0.4), 
-                        inset -6px -6px 12px rgba(255, 255, 255, 0.9) !important;
+            box-shadow: inset 6px 6px 12px rgba(166, 180, 200, 0.4),
+                inset -6px -6px 12px rgba(255, 255, 255, 0.9) !important;
             color: var(--text-main) !important;
         }
+
         html[data-theme="arancia"] .input-minimal:focus {
-            box-shadow: inset 8px 8px 16px rgba(166, 180, 200, 0.5), 
-                        inset -8px -8px 16px rgba(255, 255, 255, 1),
-                        0 0 0 4px rgba(255, 159, 67, 0.3) !important;
+            box-shadow: inset 8px 8px 16px rgba(166, 180, 200, 0.5),
+                inset -8px -8px 16px rgba(255, 255, 255, 1),
+                0 0 0 4px rgba(255, 159, 67, 0.3) !important;
         }
+
         html[data-theme="arancia"] #main-nav.scrolled-nav #nav-inner {
             background-color: #f0f4f8 !important;
-            box-shadow: 10px 10px 20px rgba(166, 180, 200, 0.4), 
-                        -10px -10px 20px rgba(255, 255, 255, 0.9),
-                        inset 4px 4px 10px rgba(255, 255, 255, 0.9), 
-                        inset -4px -4px 10px rgba(166, 180, 200, 0.2) !important;
+            box-shadow: 10px 10px 20px rgba(166, 180, 200, 0.4),
+                -10px -10px 20px rgba(255, 255, 255, 0.9),
+                inset 4px 4px 10px rgba(255, 255, 255, 0.9),
+                inset -4px -4px 10px rgba(166, 180, 200, 0.2) !important;
             border: none !important;
             backdrop-filter: none !important;
         }
+
         html[data-theme="arancia"] .bg-\[\#111\]:not(.menu-line-1):not(.menu-line-2):not(.menu-line-3) {
             background-color: #e2e8f0 !important;
             box-shadow: inset 4px 4px 8px rgba(166, 180, 200, 0.4), inset -4px -4px 8px rgba(255, 255, 255, 0.9) !important;
             border-radius: 24px !important;
             padding: 10px !important;
         }
+
         html[data-theme="arancia"] .glass-card img {
             border-radius: 16px !important;
         }
+
         html[data-theme="arancia"] #mobile-menu {
             background-color: var(--bg-lime) !important;
         }
+
         html[data-theme="arancia"] .curtain {
             background-color: var(--bg-lime) !important;
             background-image: none !important;
         }
+
         html[data-theme="arancia"] .loader-terminal {
             color: var(--text-main) !important;
         }
+
         html[data-theme="arancia"] .scroll-bg,
         html[data-theme="arancia"] #cursor-glow,
         html[data-theme="arancia"] .wrapper-svg-container,
         html[data-theme="arancia"] #hero-particles {
             display: none !important;
         }
+
         html[data-theme="arancia"] .border-\[rgba\(210\,252\,42\,0\.05\)\],
         html[data-theme="arancia"] .border-\[rgba\(210\,252\,42\,0\.1\)\] {
             border-color: rgba(166, 180, 200, 0.3) !important;
         }
+
         html[data-theme="arancia"] .w-8.h-\[2px\].bg-\[\#d2fc2a\],
         html[data-theme="arancia"] .w-8.h-\[2px\].bg-\[\#888d81\] {
             background-color: var(--accent) !important;
             height: 4px !important;
             border-radius: 4px !important;
         }
+
         html[data-theme="arancia"] .code-symbol {
             color: rgba(166, 180, 200, 0.6) !important;
             mix-blend-mode: normal !important;
         }
+
         html[data-theme="arancia"] .timeline-line::before {
             background: rgba(166, 180, 200, 0.4) !important;
             width: 4px !important;
             border-radius: 4px !important;
         }
+
         html[data-theme="arancia"] #theme-dropdown {
             background-color: #f0f4f8 !important;
             border: none !important;
             border-radius: 24px !important;
-            box-shadow: 10px 10px 20px rgba(166, 180, 200, 0.4), 
-                        -10px -10px 20px rgba(255, 255, 255, 0.9),
-                        inset 2px 2px 5px rgba(255, 255, 255, 0.9), 
-                        inset -2px -2px 5px rgba(166, 180, 200, 0.2) !important;
+            box-shadow: 10px 10px 20px rgba(166, 180, 200, 0.4),
+                -10px -10px 20px rgba(255, 255, 255, 0.9),
+                inset 2px 2px 5px rgba(255, 255, 255, 0.9),
+                inset -2px -2px 5px rgba(166, 180, 200, 0.2) !important;
             padding: 10px !important;
         }
+
         html[data-theme="arancia"] .theme-option {
             color: var(--text-main) !important;
             border: none !important;
             border-radius: 16px !important;
         }
+
         html[data-theme="arancia"] .theme-option:hover,
         html[data-theme="arancia"] .theme-option.active {
             background-color: var(--accent) !important;
             color: #fff !important;
             box-shadow: inset 2px 2px 5px rgba(255, 255, 255, 0.4), inset -2px -2px 5px rgba(0, 0, 0, 0.1) !important;
         }
+
         html[data-theme="arancia"] .mobile-nav-link {
             color: var(--text-main) !important;
             text-shadow: none !important;
         }
+
         html[data-theme="arancia"] .mobile-theme-option {
             background: #f0f4f8 !important;
             border: none !important;
@@ -2160,25 +2182,29 @@ Happy coding!
             color: var(--text-main) !important;
             margin-bottom: 8px !important;
         }
+
         html[data-theme="arancia"] .mobile-theme-option.active,
         html[data-theme="arancia"] .mobile-theme-option:hover {
             background: var(--accent) !important;
             color: #fff !important;
             box-shadow: inset 4px 4px 8px rgba(0, 0, 0, 0.1), inset -4px -4px 8px rgba(255, 255, 255, 0.4) !important;
         }
+
         html[data-theme="arancia"] .text-\[\#111\] {
             color: var(--text-main) !important;
         }
+
         html[data-theme="arancia"] .menu-line-1,
         html[data-theme="arancia"] .menu-line-2,
         html[data-theme="arancia"] .menu-line-3 {
             background-color: var(--text-main) !important;
         }
-        
+
         html[data-theme="arancia"] .text-\[\#d2fc2a\]\/70 {
             color: var(--text-muted) !important;
             font-weight: 800 !important;
         }
+
         html[data-theme="arancia"] .group:hover .group-hover\:text-\[\#d2fc2a\] {
             color: var(--accent) !important;
         }
@@ -2189,6 +2215,7 @@ Happy coding!
             border-radius: 999px !important;
             height: 16px !important;
         }
+
         html[data-theme="arancia"] .bg-\[\#d2fc2a\] {
             background-color: var(--accent) !important;
             border-radius: 999px !important;
@@ -2223,8 +2250,8 @@ Happy coding!
             margin-top: 4rem !important;
         }
 
-        html[data-theme="offoto"] #news > .news-content,
-        html[data-theme="arancia"] #news > .news-content {
+        html[data-theme="offoto"] #news>.news-content,
+        html[data-theme="arancia"] #news>.news-content {
             padding-top: 4rem !important;
         }
 
@@ -2238,9 +2265,11 @@ Happy coding!
         }
 
         html[data-theme="gotham"],
-        html[data-theme="gotham"] body {
+        html[data-theme="gotham"] body,
+        html[data-theme="gotham"] #main-content-wrapper {
             background: #000000 !important;
             color: #ffffff !important;
+            border-radius: 0 !important;
         }
 
         html[data-theme="gotham"] ::selection {
@@ -2248,26 +2277,16 @@ Happy coding!
             color: #000000;
         }
 
-        html[data-theme="gotham"] #main-content-wrapper {
-            background: #000000 !important;
-            color: #ffffff !important;
-            border: 4px solid #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: 12px 12px 0 #ffffff !important;
+        html[data-theme="gotham"] * {
+            border-color: transparent !important;
+            box-shadow: none !important;
         }
 
-        html[data-theme="gotham"] #nav-inner,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner {
-            background: #000000 !important;
-            border: 3px solid #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: 8px 8px 0 #ffffff !important;
-            backdrop-filter: none !important;
-            -webkit-backdrop-filter: none !important;
+        html[data-theme="gotham"] [class~="border"],
+        html[data-theme="gotham"] [class*="border-"] {
+            border: none !important;
         }
 
-        html[data-theme="gotham"] #nav-logo,
-        html[data-theme="gotham"] #nav-logo span,
         html[data-theme="gotham"] h1,
         html[data-theme="gotham"] h2,
         html[data-theme="gotham"] h3,
@@ -2276,12 +2295,16 @@ Happy coding!
         html[data-theme="gotham"] h6,
         html[data-theme="gotham"] p,
         html[data-theme="gotham"] label,
+        html[data-theme="gotham"] a,
+        html[data-theme="gotham"] .side-nav-link,
+        html[data-theme="gotham"] .mobile-nav-link,
         html[data-theme="gotham"] .text-white,
         html[data-theme="gotham"] .text-\[\#111\],
         html[data-theme="gotham"] .text-\[\#888d81\],
         html[data-theme="gotham"] .text-\[\#d2fc2a\],
         html[data-theme="gotham"] .text-\[\#e8fb7a\] {
             color: #ffffff !important;
+            text-shadow: none !important;
         }
 
         html[data-theme="gotham"] .text-outline-accent {
@@ -2291,19 +2314,27 @@ Happy coding!
         }
 
         html[data-theme="gotham"] .glass-card,
-        html[data-theme="gotham"] .news-card {
+        html[data-theme="gotham"] #mobile-menu,
+        html[data-theme="gotham"] #theme-dropdown,
+        html[data-theme="gotham"] #mobile-theme-dropdown,
+        html[data-theme="gotham"] .theme-option,
+        html[data-theme="gotham"] .mobile-theme-option,
+        html[data-theme="gotham"] .input-minimal,
+        html[data-theme="gotham"] input,
+        html[data-theme="gotham"] textarea,
+        html[data-theme="gotham"] select,
+        html[data-theme="gotham"] .curtain,
+        html[data-theme="gotham"] .bg-\[\#111\],
+        html[data-theme="gotham"] .bg-\[\#272a21\],
+        html[data-theme="gotham"] [class*="bg-pattern-"] {
             background: #000000 !important;
-            border: 3px solid #ffffff !important;
+            background-image: none !important;
             border-radius: 0 !important;
-            box-shadow: 8px 8px 0 #ffffff !important;
             backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
         }
 
-        html[data-theme="gotham"] .glass-card:hover,
-        html[data-theme="gotham"] .news-card:hover {
-            background: #000000 !important;
-            border-color: #ffffff !important;
-            box-shadow: 4px 4px 0 #ffffff !important;
+        html[data-theme="gotham"] .glass-card:hover {
             transform: translate(4px, 4px) !important;
         }
 
@@ -2315,56 +2346,28 @@ Happy coding!
         html[data-theme="gotham"] #menu-toggle-desktop,
         html[data-theme="gotham"] #menu-close,
         html[data-theme="gotham"] #mobile-theme-toggle-btn,
-        html[data-theme="gotham"] #mobile-lang-toggle,
-        html[data-theme="gotham"] #projects-prev,
-        html[data-theme="gotham"] #projects-next,
-        html[data-theme="gotham"] #news-prev,
-        html[data-theme="gotham"] #news-next {
+        html[data-theme="gotham"] #mobile-lang-toggle {
             background: #ffffff !important;
             color: #000000 !important;
-            border: 3px solid #ffffff !important;
             border-radius: 0 !important;
-            box-shadow: 6px 6px 0 #ffffff !important;
             text-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] .btn-solid-lime:hover,
-        html[data-theme="gotham"] .btn-solid-white:hover,
-        html[data-theme="gotham"] #theme-toggle-btn:hover,
-        html[data-theme="gotham"] #lang-toggle:hover,
-        html[data-theme="gotham"] #menu-toggle:hover,
-        html[data-theme="gotham"] #menu-toggle-desktop:hover,
-        html[data-theme="gotham"] #menu-close:hover,
-        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover,
-        html[data-theme="gotham"] #mobile-lang-toggle:hover,
-        html[data-theme="gotham"] #projects-prev:hover,
-        html[data-theme="gotham"] #projects-next:hover,
-        html[data-theme="gotham"] #news-prev:hover,
-        html[data-theme="gotham"] #news-next:hover {
-            background: #000000 !important;
-            color: #ffffff !important;
-            border-color: #ffffff !important;
-            box-shadow: 3px 3px 0 #ffffff !important;
-            transform: translate(3px, 3px) !important;
         }
 
         html[data-theme="gotham"] .btn-solid-lime span,
         html[data-theme="gotham"] .btn-solid-lime i,
+        html[data-theme="gotham"] .btn-solid-lime svg,
         html[data-theme="gotham"] .btn-solid-white span,
         html[data-theme="gotham"] .btn-solid-white i,
+        html[data-theme="gotham"] .btn-solid-white svg,
         html[data-theme="gotham"] #theme-toggle-btn svg,
         html[data-theme="gotham"] #lang-toggle svg,
         html[data-theme="gotham"] #menu-toggle svg,
         html[data-theme="gotham"] #menu-toggle-desktop svg,
         html[data-theme="gotham"] #menu-close svg,
         html[data-theme="gotham"] #mobile-theme-toggle-btn svg,
-        html[data-theme="gotham"] #mobile-lang-toggle svg,
-        html[data-theme="gotham"] #projects-prev svg,
-        html[data-theme="gotham"] #projects-next svg,
-        html[data-theme="gotham"] #news-prev svg,
-        html[data-theme="gotham"] #news-next svg {
-            color: inherit !important;
-            stroke: currentColor !important;
+        html[data-theme="gotham"] #mobile-lang-toggle svg {
+            color: #000000 !important;
+            stroke: #000000 !important;
         }
 
         html[data-theme="gotham"] .menu-line-1,
@@ -2374,56 +2377,9 @@ Happy coding!
             box-shadow: none !important;
         }
 
-        html[data-theme="gotham"] #menu-toggle:hover .menu-line-1,
-        html[data-theme="gotham"] #menu-toggle:hover .menu-line-2,
-        html[data-theme="gotham"] #menu-toggle:hover .menu-line-3,
-        html[data-theme="gotham"] #menu-toggle-desktop:hover .menu-line-1,
-        html[data-theme="gotham"] #menu-toggle-desktop:hover .menu-line-2,
-        html[data-theme="gotham"] #menu-toggle-desktop:hover .menu-line-3 {
-            background-color: #ffffff !important;
-        }
-
-        html[data-theme="gotham"] .side-nav-link,
-        html[data-theme="gotham"] .mobile-nav-link,
-        html[data-theme="gotham"] a {
-            color: #ffffff !important;
-            text-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] .side-nav-link::before {
-            background-color: #ffffff !important;
-        }
-
-        html[data-theme="gotham"] #mobile-menu {
-            background: #000000 !important;
-            background-image: none !important;
-            border-left: 4px solid #ffffff !important;
-        }
-
-        html[data-theme="gotham"] #theme-dropdown,
-        html[data-theme="gotham"] #mobile-theme-dropdown {
-            background: #000000 !important;
-            border: 3px solid #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: 6px 6px 0 #ffffff !important;
-        }
-
         html[data-theme="gotham"] .theme-option,
         html[data-theme="gotham"] .mobile-theme-option {
-            background: #000000 !important;
             color: #ffffff !important;
-            border-color: #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] .theme-option:hover,
-        html[data-theme="gotham"] .theme-option.active,
-        html[data-theme="gotham"] .mobile-theme-option:hover,
-        html[data-theme="gotham"] .mobile-theme-option.active {
-            background: #ffffff !important;
-            color: #000000 !important;
-            border-color: #ffffff !important;
         }
 
         html[data-theme="gotham"] .theme-option svg,
@@ -2432,48 +2388,30 @@ Happy coding!
             stroke: currentColor !important;
         }
 
-        html[data-theme="gotham"] .input-minimal {
-            background: #000000 !important;
-            color: #ffffff !important;
-            border: 3px solid #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] .input-minimal::placeholder {
+        html[data-theme="gotham"] .input-minimal,
+        html[data-theme="gotham"] input,
+        html[data-theme="gotham"] textarea,
+        html[data-theme="gotham"] select,
+        html[data-theme="gotham"] .input-minimal::placeholder,
+        html[data-theme="gotham"] input::placeholder,
+        html[data-theme="gotham"] textarea::placeholder {
             color: #ffffff !important;
             opacity: 1 !important;
         }
 
-        html[data-theme="gotham"] .timeline-line::before {
-            background: #ffffff !important;
-            width: 3px !important;
+        html[data-theme="gotham"] .bg-\[\#d2fc2a\],
+        html[data-theme="gotham"] .bg-\[rgba\(255\,255\,255\,0\.05\)\] {
+            background-color: #ffffff !important;
+            color: #000000 !important;
         }
 
-        html[data-theme="gotham"] .bg-pattern-wave,
-        html[data-theme="gotham"] .bg-pattern-dots,
-        html[data-theme="gotham"] .bg-pattern-grid,
-        html[data-theme="gotham"] .bg-pattern-topo,
-        html[data-theme="gotham"] .scroll-bg {
-            background-image: none !important;
-        }
-
-        html[data-theme="gotham"] .code-symbol,
+        html[data-theme="gotham"] .scroll-bg,
         html[data-theme="gotham"] .wrapper-svg-container {
+            background-image: none !important;
             color: #ffffff !important;
         }
 
-        html[data-theme="gotham"] .curtain {
-            background: #000000 !important;
-            background-image: none !important;
-            border-color: #ffffff !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] .curtain-seam {
-            background: #ffffff !important;
-        }
-
+        html[data-theme="gotham"] .code-symbol,
         html[data-theme="gotham"] .loader-terminal,
         html[data-theme="gotham"] #loading-text,
         html[data-theme="gotham"] .loader-cursor,
@@ -2483,27 +2421,14 @@ Happy coding!
             text-shadow: none !important;
         }
 
-        html[data-theme="gotham"] .bg-\[\#111\],
-        html[data-theme="gotham"] .bg-\[\#272a21\],
-        html[data-theme="gotham"] [class*="bg-pattern-"] {
-            background-color: #000000 !important;
-            background-image: none !important;
-        }
-
-        html[data-theme="gotham"] .bg-\[\#d2fc2a\],
-        html[data-theme="gotham"] .bg-\[rgba\(255\,255\,255\,0\.05\)\] {
-            background-color: #ffffff !important;
-        }
-
-        html[data-theme="gotham"] .border-\[rgba\(210\,252\,42\,0\.05\)\],
-        html[data-theme="gotham"] .border-\[rgba\(210\,252\,42\,0\.1\)\] {
-            border-color: #ffffff !important;
-        }
-
-        html[data-theme="gotham"] #cursor-glow {
+        html[data-theme="gotham"] #cursor-glow,
+        html[data-theme="gotham"] .timeline-line::before,
+        html[data-theme="gotham"] .curtain-seam,
+        html[data-theme="gotham"] .side-nav-link::before,
+        html[data-theme="gotham"] .w-8.h-\[2px\].bg-\[\#d2fc2a\],
+        html[data-theme="gotham"] .w-8.h-\[2px\].bg-\[\#888d81\] {
             display: none !important;
             background: none !important;
-            mix-blend-mode: normal !important;
         }
 
         html[data-theme="gotham"] img,
@@ -2531,180 +2456,7 @@ Happy coding!
             border-radius: 0;
         }
 
-        html[data-theme="gotham"] #main-content-wrapper {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.22) !important;
-            box-shadow: 10px 10px 0 rgba(255, 255, 255, 0.12) !important;
-        }
-
-        html[data-theme="gotham"] #nav-inner,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.26) !important;
-            box-shadow: 6px 6px 0 rgba(255, 255, 255, 0.12) !important;
-        }
-
-        html[data-theme="gotham"] .glass-card,
-        html[data-theme="gotham"] .news-card {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.22) !important;
-            box-shadow: 6px 6px 0 rgba(255, 255, 255, 0.13) !important;
-        }
-
-        html[data-theme="gotham"] .glass-card:hover,
-        html[data-theme="gotham"] .news-card:hover {
-            border-color: rgba(255, 255, 255, 0.34) !important;
-            box-shadow: 3px 3px 0 rgba(255, 255, 255, 0.18) !important;
-        }
-
-        html[data-theme="gotham"] .btn-solid-lime,
-        html[data-theme="gotham"] .btn-solid-white,
-        html[data-theme="gotham"] #theme-toggle-btn,
-        html[data-theme="gotham"] #lang-toggle,
-        html[data-theme="gotham"] #menu-toggle,
-        html[data-theme="gotham"] #menu-toggle-desktop,
-        html[data-theme="gotham"] #menu-close,
-        html[data-theme="gotham"] #mobile-theme-toggle-btn,
-        html[data-theme="gotham"] #mobile-lang-toggle,
-        html[data-theme="gotham"] #projects-prev,
-        html[data-theme="gotham"] #projects-next,
-        html[data-theme="gotham"] #news-prev,
-        html[data-theme="gotham"] #news-next {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.2) !important;
-            box-shadow: 5px 5px 0 rgba(255, 255, 255, 0.12) !important;
-        }
-
-        html[data-theme="gotham"] .btn-solid-lime:hover,
-        html[data-theme="gotham"] .btn-solid-white:hover,
-        html[data-theme="gotham"] #theme-toggle-btn:hover,
-        html[data-theme="gotham"] #lang-toggle:hover,
-        html[data-theme="gotham"] #menu-toggle:hover,
-        html[data-theme="gotham"] #menu-toggle-desktop:hover,
-        html[data-theme="gotham"] #menu-close:hover,
-        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover,
-        html[data-theme="gotham"] #mobile-lang-toggle:hover,
-        html[data-theme="gotham"] #projects-prev:hover,
-        html[data-theme="gotham"] #projects-next:hover,
-        html[data-theme="gotham"] #news-prev:hover,
-        html[data-theme="gotham"] #news-next:hover {
-            border-color: rgba(255, 255, 255, 0.34) !important;
-            box-shadow: 2px 2px 0 rgba(255, 255, 255, 0.16) !important;
-        }
-
-        html[data-theme="gotham"] #mobile-menu {
-            border-left-width: 1px !important;
-            border-left-color: rgba(255, 255, 255, 0.2) !important;
-        }
-
-        html[data-theme="gotham"] #theme-dropdown,
-        html[data-theme="gotham"] #mobile-theme-dropdown {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.22) !important;
-            box-shadow: 4px 4px 0 rgba(255, 255, 255, 0.14) !important;
-        }
-
-        html[data-theme="gotham"] .theme-option,
-        html[data-theme="gotham"] .mobile-theme-option {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.18) !important;
-        }
-
-        html[data-theme="gotham"] .input-minimal {
-            border-width: 1px !important;
-            border-color: rgba(255, 255, 255, 0.24) !important;
-        }
-
-        html[data-theme="gotham"] .side-nav-link::before {
-            background-color: rgba(255, 255, 255, 0.28) !important;
-        }
-
-        html[data-theme="gotham"] .timeline-line::before {
-            background: rgba(255, 255, 255, 0.24) !important;
-            width: 1px !important;
-        }
-
-        html[data-theme="gotham"] .curtain {
-            border-color: rgba(255, 255, 255, 0.2) !important;
-        }
-
-        html[data-theme="gotham"] .curtain-seam {
-            opacity: 0.45 !important;
-        }
-
-        html[data-theme="gotham"] * {
-            border-color: transparent !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] [class~="border"],
-        html[data-theme="gotham"] [class*="border-"] {
-            border: none !important;
-        }
-
-        html[data-theme="gotham"] #main-content-wrapper,
-        html[data-theme="gotham"] #nav-inner,
-        html[data-theme="gotham"] .glass-card,
-        html[data-theme="gotham"] .news-card,
-        html[data-theme="gotham"] #theme-dropdown,
-        html[data-theme="gotham"] #mobile-theme-dropdown,
-        html[data-theme="gotham"] .input-minimal,
-        html[data-theme="gotham"] .btn-solid-lime,
-        html[data-theme="gotham"] .btn-solid-white,
-        html[data-theme="gotham"] #theme-toggle-btn,
-        html[data-theme="gotham"] #lang-toggle,
-        html[data-theme="gotham"] #menu-toggle,
-        html[data-theme="gotham"] #menu-toggle-desktop,
-        html[data-theme="gotham"] #menu-close,
-        html[data-theme="gotham"] #mobile-theme-toggle-btn,
-        html[data-theme="gotham"] #mobile-lang-toggle,
-        html[data-theme="gotham"] #projects-prev,
-        html[data-theme="gotham"] #projects-next,
-        html[data-theme="gotham"] #news-prev,
-        html[data-theme="gotham"] #news-next {
-            border: none !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] .timeline-line::before,
-        html[data-theme="gotham"] .curtain-seam,
-        html[data-theme="gotham"] .side-nav-link::before,
-        html[data-theme="gotham"] .w-8.h-\[2px\].bg-\[\#d2fc2a\],
-        html[data-theme="gotham"] .w-8.h-\[2px\].bg-\[\#888d81\] {
-            display: none !important;
-            background: none !important;
-        }
-
-        html[data-theme="gotham"] .bg-\[\#d2fc2a\],
-        html[data-theme="gotham"] .bg-\[rgba\(255\,255\,255\,0\.05\)\] {
-            color: #000000 !important;
-        }
-
-        html[data-theme="gotham"] .timeline-date-tag,
-        html[data-theme="gotham"] .btn-solid-lime,
-        html[data-theme="gotham"] .btn-solid-white,
-        html[data-theme="gotham"] #theme-toggle-btn,
-        html[data-theme="gotham"] #lang-toggle,
-        html[data-theme="gotham"] #menu-toggle,
-        html[data-theme="gotham"] #menu-toggle-desktop,
-        html[data-theme="gotham"] #menu-close,
-        html[data-theme="gotham"] #mobile-theme-toggle-btn,
-        html[data-theme="gotham"] #mobile-lang-toggle,
-        html[data-theme="gotham"] #projects-prev,
-        html[data-theme="gotham"] #projects-next,
-        html[data-theme="gotham"] #news-prev,
-        html[data-theme="gotham"] #news-next {
-            color: #000000 !important;
-        }
-
-        html[data-theme="gotham"] .timeline-date-tag span,
-        html[data-theme="gotham"] .btn-solid-lime span,
-        html[data-theme="gotham"] .btn-solid-lime i,
-        html[data-theme="gotham"] .btn-solid-white span,
-        html[data-theme="gotham"] .btn-solid-white i {
-            color: #000000 !important;
-        }
-
+        /* Gotham Navbar & Scrolled Pill (1:1 with Projects) */
         html[data-theme="gotham"] #main-nav,
         html[data-theme="gotham"] #nav-inner {
             background: #ffffff !important;
@@ -2717,97 +2469,6 @@ Happy coding!
             color: #000000 !important;
         }
 
-        html[data-theme="gotham"] #nav-inner .btn-solid-lime,
-        html[data-theme="gotham"] #nav-inner .btn-solid-white,
-        html[data-theme="gotham"] #nav-inner #theme-toggle-btn,
-        html[data-theme="gotham"] #nav-inner #lang-toggle,
-        html[data-theme="gotham"] #nav-inner #menu-toggle,
-        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop {
-            background: #ffffff !important;
-            color: #000000 !important;
-            border: none !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] #nav-inner .btn-solid-lime span,
-        html[data-theme="gotham"] #nav-inner .btn-solid-lime i,
-        html[data-theme="gotham"] #nav-inner .btn-solid-white span,
-        html[data-theme="gotham"] #nav-inner .btn-solid-white i,
-        html[data-theme="gotham"] #nav-inner #theme-toggle-btn svg,
-        html[data-theme="gotham"] #nav-inner #lang-toggle svg,
-        html[data-theme="gotham"] #nav-inner #menu-toggle svg,
-        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop svg {
-            color: #000000 !important;
-            stroke: #000000 !important;
-        }
-
-        html[data-theme="gotham"] #nav-inner .menu-line-1,
-        html[data-theme="gotham"] #nav-inner .menu-line-2,
-        html[data-theme="gotham"] #nav-inner .menu-line-3,
-        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-1,
-        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-2,
-        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-3,
-        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-1,
-        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-2,
-        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-3 {
-            background-color: #000000 !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav {
-            background: #ffffff !important;
-            color: #000000 !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner {
-            width: 100% !important;
-            max-width: none !important;
-            background: #ffffff !important;
-            color: #000000 !important;
-            border: none !important;
-            box-shadow: none !important;
-            backdrop-filter: none !important;
-            -webkit-backdrop-filter: none !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo span {
-            display: inline-block !important;
-            visibility: visible !important;
-            opacity: 1 !important;
-            color: #000000 !important;
-            animation: none !important;
-            text-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo span::before,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo span::after {
-            display: none !important;
-            content: none !important;
-            opacity: 0 !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #theme-toggle-btn,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #lang-toggle,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop {
-            background: #ffffff !important;
-            color: #000000 !important;
-            border: none !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner svg,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner i,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .menu-line-1,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .menu-line-2,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .menu-line-3 {
-            color: #000000 !important;
-            stroke: #000000 !important;
-            background-color: #000000 !important;
-        }
-
         html[data-theme="gotham"] #main-nav.scrolled-nav {
             background: transparent !important;
         }
@@ -2817,13 +2478,25 @@ Happy coding!
             max-width: 800px !important;
             margin-left: auto !important;
             margin-right: auto !important;
-            box-sizing: border-box !important;
             padding: 12px 32px !important;
             background: #ffffff !important;
             color: #000000 !important;
             border-radius: 999px !important;
-            border: none !important;
-            box-shadow: none !important;
+        }
+
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo span {
+            display: inline-block !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            color: #000000 !important;
+            animation: none !important;
+        }
+
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo span::before,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-logo span::after {
+            display: none !important;
+            content: none !important;
         }
 
         html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner svg,
@@ -2832,12 +2505,6 @@ Happy coding!
             color: #000000 !important;
             stroke: #000000 !important;
             fill: none !important;
-        }
-
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .menu-line-1,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .menu-line-2,
-        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .menu-line-3 {
-            background-color: #000000 !important;
         }
 
         @media (max-width: 768px) {
@@ -2849,74 +2516,7 @@ Happy coding!
             }
         }
 
-        #home {
-            min-height: calc(100svh - 6rem);
-        }
-
-        #home .hero-portrait {
-            position: relative;
-            width: clamp(320px, 40vw, 590px);
-            aspect-ratio: 1;
-            flex: 0 0 auto;
-            padding: 7px;
-            margin: 0 auto;
-            border: 1px solid var(--accent);
-            border-radius: 2.25rem;
-            background: rgba(255, 255, 255, 0.04);
-            overflow: hidden;
-            box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 26px 84px rgba(0, 0, 0, 0.38);
-        }
-
-        #home .hero-portrait::after {
-            content: '';
-            position: absolute;
-            inset: 6px;
-            z-index: 1;
-            border-radius: 1.65rem;
-            background: linear-gradient(180deg, rgba(0, 0, 0, 0.04) 12%, rgba(0, 0, 0, 0.46) 100%);
-            pointer-events: none;
-        }
-
-        #home .hero-portrait img {
-            display: block;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: 50% 50%;
-            border-radius: 1.65rem;
-        }
-
-        #home .hero-heading {
-            position: relative;
-            z-index: 2;
-            width: clamp(320px, 40vw, 590px);
-            max-width: 100%;
-            margin-top: clamp(-12rem, -13vw, -7rem) !important;
-            padding: 0;
-            font-size: clamp(1rem, 1.75vw, 1.85rem);
-            line-height: 0.96;
-            letter-spacing: -0.045em;
-            text-shadow: 0 4px 22px rgba(0, 0, 0, 0.84), 0 1px 3px rgba(0, 0, 0, 0.98);
-        }
-
-        #home .hero-heading.hero-heading-mm {
-            width: clamp(320px, 40vw, 590px);
-            font-size: clamp(0.95rem, 1.45vw, 1.65rem);
-        }
-
-        #home .hero-heading-dynamic {
-            text-shadow: 0 3px 18px rgba(0, 0, 0, 0.88);
-        }
-
-        html[data-theme="offoto"] #home .hero-heading-static,
-        html[data-theme="panycandy"] #home .hero-heading-static,
-        html[data-theme="arancia"] #home .hero-heading-static,
-        html[data-theme="gotham"] #home .hero-heading-static {
-            color: #ffffff !important;
-            -webkit-text-fill-color: #ffffff !important;
-            text-shadow: 0 3px 0 #000000, 0 0 16px rgba(0, 0, 0, 0.95) !important;
-        }
-
+        /* Theme Hint */
         .theme-hint {
             position: absolute;
             top: calc(100% + 12px);
@@ -2942,11 +2542,13 @@ Happy coding!
             transition: opacity 0.3s ease, transform 0.3s ease;
             z-index: 120;
         }
+
         .theme-hint.is-visible {
             opacity: 1;
             pointer-events: auto;
             transform: translateY(0);
         }
+
         .theme-hint-close {
             flex: 0 0 auto;
             width: 20px;
@@ -2956,22 +2558,26 @@ Happy coding!
             font: 700 18px/18px sans-serif;
             opacity: 0.8;
         }
+
         .theme-hint-close:hover {
             color: var(--accent);
             opacity: 1;
         }
+
         html[data-theme="panycandy"] .theme-hint {
             color: #000000;
             background: #ffffff;
             border-color: #000000;
             box-shadow: 6px 6px 0 #000000;
         }
+
         html[data-theme="offoto"] .theme-hint,
         html[data-theme="arancia"] .theme-hint {
             color: #ffffff;
             background: #111111;
             border-color: var(--accent);
         }
+
         @media (max-width: 767px) {
             .theme-hint {
                 position: relative;
@@ -2982,43 +2588,7 @@ Happy coding!
             }
         }
 
-        #home .hero-heading + div {
-            bottom: clamp(-6.5rem, -22vw, -5.5rem) !important;
-        }
-
-        @media (max-width: 1023px) {
-            #home .hero-heading + div {
-                position: relative !important;
-                inset: auto !important;
-                width: 100%;
-                margin-top: clamp(2rem, 6vw, 3rem);
-                flex: 0 0 auto;
-            }
-        }
-
-        #home .hero-heading-static,
-        #home .hero-heading-dynamic {
-            display: block;
-            width: 100%;
-            max-width: 100%;
-            white-space: nowrap;
-        }
-
-        #home .hero-heading-dynamic {
-            display: flex;
-        }
-
-        #home .hero-heading.hero-heading-mm .hero-heading-static,
-        #home .hero-heading.hero-heading-mm .hero-heading-dynamic {
-            font-size: inherit;
-        }
-
-        @media (max-width: 1100px) {
-            #news .news-card h3 {
-                font-size: 1.2rem;
-            }
-        }
-
+        /* Responsive Footer Heading */
         @media (min-width: 768px) and (max-width: 1023px) {
             #contact-form h2 {
                 font-size: min(6rem, 11.6vw);
@@ -3026,531 +2596,218 @@ Happy coding!
         }
 
         @media (min-width: 1024px) {
-            #specialization h2 {
-                font-size: clamp(2.8rem, 4.3vw, 4.5rem);
-            }
-
             #contact-form h2 {
                 font-size: clamp(3rem, calc(7.3vw - 20px), 6rem);
             }
         }
 
-        @media (min-width: 1024px) and (max-width: 1279px) {
-            #person h2 {
-                font-size: 4rem;
-            }
-        }
-
-        @media (max-width: 1023px) {
-            #home .hero-heading {
-                font-size: clamp(1rem, 2.7vw, 2.05rem);
-            }
-        }
-
         @media (max-width: 480px) {
-            #home {
-                min-height: calc(100svh - 5rem);
-            }
-
-            #home .hero-portrait {
-                width: clamp(240px, 76vw, 335px);
-            }
-
-            #home .hero-heading {
-                width: clamp(240px, 76vw, 335px);
-                margin-top: clamp(-7.5rem, -22vw, -4.5rem) !important;
-                font-size: clamp(0.95rem, 2.7vw, 1.35rem);
-                line-height: 0.98;
-            }
-
-            #home .hero-heading.hero-heading-mm {
-                width: clamp(240px, 76vw, 335px);
-                font-size: clamp(0.85rem, 2.2vw, 1.15rem);
-            }
-
-            #person h2,
-            #projects h2,
-            #specialization h2 {
-                font-size: clamp(1.6rem, 8vw, 2.25rem);
-            }
-
             #contact-form h2 {
                 font-size: clamp(2rem, 10vw, 3rem);
             }
         }
-    
-        #theme-dropdown .theme-option,
-        #mobile-theme-dropdown .mobile-theme-option {
-            font-family: 'Orbitron', 'Noto Sans Myanmar', sans-serif !important;
-        }
 
+        /* Cookie Consent Bar */
         #cookie-consent {
             position: fixed;
-            left: 20px;
-            right: 20px;
-            bottom: 20px;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            min-height: 88px;
             z-index: 10000;
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 18px;
-            max-width: 760px;
-            margin: 0 auto;
-            padding: 14px 16px 14px 18px;
+            padding: 22px clamp(22px, 5vw, 76px);
             color: #ffffff;
-            background: rgba(39, 42, 33, 0.97);
-            border: 1px solid rgba(210, 252, 42, 0.55);
-            border-radius: 14px;
-            box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35);
+            background: #000000;
+            border-top: 3px solid #ffffff;
+            box-shadow: 0 -10px 32px rgba(0, 0, 0, 0.45), 0 -3px 0 #ffffff;
             font-family: 'Inter', 'Noto Sans Myanmar', sans-serif;
-            font-size: 12px;
-            line-height: 1.45;
+            font-size: clamp(13px, 1.15vw, 16px);
+            line-height: 1.55;
             opacity: 0;
             pointer-events: none;
             transform: translateY(18px);
             transition: opacity 0.35s ease, transform 0.35s ease;
         }
+
         #cookie-consent.is-visible {
             opacity: 1;
             pointer-events: auto;
             transform: translateY(0);
         }
+
         #cookie-consent p {
             margin: 0;
+            max-width: 900px;
+            font-weight: 600;
         }
+
         #cookie-consent-accept {
             flex: 0 0 auto;
-            padding: 10px 16px;
-            color: #111111;
-            background: var(--accent, #d2fc2a);
-            border: 0;
-            border-radius: 9px;
+            min-width: 168px;
+            min-height: 48px;
+            padding: 13px 22px;
+            color: #000000;
+            background: #ffffff;
+            border: 3px solid #ffffff;
+            box-shadow: 5px 5px 0 #ffffff;
             font-family: 'Orbitron', 'Noto Sans Myanmar', sans-serif;
-            font-size: 10px;
+            font-size: 11px;
             font-weight: 800;
             letter-spacing: 0.06em;
             text-transform: uppercase;
             white-space: nowrap;
         }
+
         #cookie-consent-accept:hover {
-            background: #ffffff;
+            background: #000000;
+            color: #ffffff;
+            box-shadow: 3px 3px 0 #ffffff;
+            transform: translate(2px, 2px);
         }
+
         html[data-theme="panycandy"] #cookie-consent {
             color: #000000;
             background: #ffffff;
-            border-color: #000000;
-            box-shadow: 7px 7px 0 #000000;
-        }
-        html[data-theme="offoto"] #cookie-consent,
-        html[data-theme="arancia"] #cookie-consent {
-            color: #ffffff;
-            background: #111111;
-            border-color: var(--accent);
-        }
-        @media (max-width: 600px) {
-            #cookie-consent {
-                left: 12px;
-                right: 12px;
-                bottom: 12px;
-                align-items: stretch;
-                flex-direction: column;
-                gap: 10px;
-                padding: 14px;
-                font-size: 11px;
-            }
-            #cookie-consent-accept {
-                width: 100%;
-            }
+            border-top-color: #000000;
+            box-shadow: 0 -10px 32px rgba(0, 0, 0, 0.2), 0 -3px 0 #000000;
         }
 
-        
-        #cookie-consent {
-            box-sizing: border-box !important;
-            left: 0 !important;
-            right: 0 !important;
-            bottom: 0 !important;
-            width: 100% !important;
-            max-width: none !important;
-            margin: 0 !important;
-            padding: 22px clamp(22px, 5vw, 76px) !important;
-            min-height: 88px;
-            border-width: 3px 0 0 !important;
-            border-radius: 0 !important;
-            background: #000000 !important;
-            color: #ffffff !important;
-            box-shadow: 0 -10px 32px rgba(0, 0, 0, 0.45), 0 -3px 0 #ffffff !important;
-            font-size: clamp(13px, 1.15vw, 16px) !important;
-            line-height: 1.55 !important;
-        }
-        #cookie-consent p {
-            max-width: 900px;
-            font-weight: 600;
-        }
-        #cookie-consent-accept {
-            min-width: 168px;
-            min-height: 48px;
-            padding: 13px 22px !important;
-            background: #ffffff !important;
-            color: #000000 !important;
-            border: 3px solid #ffffff !important;
-            border-radius: 0 !important;
-            box-shadow: 5px 5px 0 #ffffff !important;
-            font-size: 11px !important;
-        }
-        #cookie-consent-accept:hover {
-            background: #000000 !important;
-            color: #ffffff !important;
-            box-shadow: 3px 3px 0 #ffffff !important;
-            transform: translate(2px, 2px) !important;
-        }
-        html[data-theme="panycandy"] #cookie-consent {
-            background: #ffffff !important;
-            color: #000000 !important;
-            box-shadow: 0 -10px 32px rgba(0, 0, 0, 0.2), 0 -3px 0 #000000 !important;
-        }
         html[data-theme="panycandy"] #cookie-consent-accept {
-            background: #000000 !important;
-            color: #ffffff !important;
-            border-color: #000000 !important;
-            box-shadow: 5px 5px 0 #000000 !important;
+            background: #000000;
+            color: #ffffff;
+            border-color: #000000;
+            box-shadow: 5px 5px 0 #000000;
         }
+
         @media (max-width: 600px) {
             #cookie-consent {
-                align-items: stretch !important;
-                flex-direction: column !important;
-                gap: 14px !important;
-                padding: 18px 16px 20px !important;
+                align-items: stretch;
+                flex-direction: column;
+                gap: 14px;
+                padding: 18px 16px 20px;
                 min-height: 0;
-                font-size: 12px !important;
+                font-size: 12px;
             }
+
             #cookie-consent-accept {
                 width: 100%;
                 min-height: 46px;
             }
         }
 
-        #home .hero-portrait {
-            width: clamp(340px, 44vw, 650px) !important;
-            margin: clamp(-4rem, -5vw, -1.5rem) auto 0 !important;
-            padding: 0 !important;
-            border-radius: 0 !important;
-            border-width: 2px !important;
-            overflow: hidden !important;
-        }
-        #home .hero-portrait::after {
-            inset: 0 !important;
-            border-radius: 0 !important;
-        }
-        #home .hero-portrait img {
-            border-radius: 0 !important;
-        }
-        #home .hero-heading {
-            width: clamp(340px, 44vw, 650px) !important;
-            margin-top: clamp(-13rem, -14vw, -8rem) !important;
-        }
-        #home .hero-heading + div {
-            width: 100% !important;
-            bottom: clamp(-0.35rem, -0.8vw, -0.1rem) !important;
-        }
-        #home .hero-heading + div a {
-            width: clamp(340px, 44vw, 650px) !important;
-            max-width: calc(100vw - 2rem) !important;
-            min-height: 52px;
-            margin: 0 auto !important;
-            border-radius: 0 !important;
-            border: 2px solid currentColor !important;
-            box-shadow: none !important;
-        }
-        @media (max-width: 1023px) {
-            #home .hero-portrait {
-                margin-top: clamp(-3rem, -8vw, -1rem) !important;
-            }
-            #home .hero-heading {
-                width: clamp(280px, 82vw, 520px) !important;
-                margin-top: clamp(-9rem, -20vw, -4rem) !important;
-            }
-            #home .hero-heading + div a {
-                width: clamp(340px, 44vw, 650px) !important;
-            }
-        }
-        @media (max-width: 480px) {
-            #home .hero-portrait {
-                width: clamp(270px, 84vw, 370px) !important;
-                margin-top: -1.5rem !important;
-            }
-            #home .hero-heading {
-                width: clamp(270px, 84vw, 370px) !important;
-                margin-top: clamp(-6rem, -18vw, -3.5rem) !important;
-            }
-            #home .hero-heading + div a {
-                width: clamp(270px, 84vw, 370px) !important;
-                max-width: calc(100vw - 1.5rem) !important;
-            }
+        /* Header sizing & hover visibility/contrast safeguards (1:1 with Projects) */
+        #nav-inner {
+            box-sizing: border-box;
+            max-width: 100vw;
         }
 
-        #home .hero-portrait,
-        #home .hero-heading + div a {
-            box-sizing: border-box !important;
-        }
-        #home .hero-portrait {
-            border-bottom-width: 0 !important;
-        }
-        #home .hero-heading + div {
-            bottom: 0 !important;
-        }
-        #home .hero-heading + div a {
-            border-top-width: 0 !important;
-            margin-top: -1px !important;
+        html:not([data-theme]) #menu-toggle:hover .menu-line-1,
+        html:not([data-theme]) #menu-toggle:hover .menu-line-2,
+        html:not([data-theme]) #menu-toggle:hover .menu-line-3 {
+            background-color: #111111 !important;
         }
 
-        #home .hero-portrait,
-        #home a.btn-solid-lime[href="./connect/"] {
-            box-sizing: border-box !important;
-            width: clamp(340px, 44vw, 650px) !important;
+        html[data-theme="gotham"] .btn-solid-lime:hover,
+        html[data-theme="gotham"] .btn-solid-white:hover,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white:hover,
+        html[data-theme="gotham"] #nav-inner #theme-toggle-btn:hover,
+        html[data-theme="gotham"] #nav-inner #lang-toggle:hover,
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #theme-toggle-btn:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #lang-toggle:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover,
+        html[data-theme="gotham"] #menu-close:hover,
+        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover,
+        html[data-theme="gotham"] #mobile-lang-toggle:hover {
+            background: #000000 !important;
+            color: #ffffff !important;
+            border: 1px solid #ffffff !important;
+            transform: translate(3px, 3px) !important;
         }
-        #home a.btn-solid-lime[href="./connect/"] {
-            max-width: calc(100vw - 2rem) !important;
-            border-radius: 0 !important;
+
+        html[data-theme="gotham"] .btn-solid-lime:hover span,
+        html[data-theme="gotham"] .btn-solid-lime:hover i,
+        html[data-theme="gotham"] .btn-solid-lime:hover svg,
+        html[data-theme="gotham"] .btn-solid-white:hover span,
+        html[data-theme="gotham"] .btn-solid-white:hover i,
+        html[data-theme="gotham"] .btn-solid-white:hover svg,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover span,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover i,
+        html[data-theme="gotham"] #nav-inner .btn-solid-lime:hover svg,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover span,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover i,
+        html[data-theme="gotham"] #nav-inner .btn-solid-white:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime:hover span,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-lime:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white:hover span,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner .btn-solid-white:hover svg,
+        html[data-theme="gotham"] #nav-inner #theme-toggle-btn:hover svg,
+        html[data-theme="gotham"] #nav-inner #lang-toggle:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #theme-toggle-btn:hover svg,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #lang-toggle:hover svg,
+        html[data-theme="gotham"] #menu-close:hover svg,
+        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover span,
+        html[data-theme="gotham"] #mobile-theme-toggle-btn:hover svg,
+        html[data-theme="gotham"] #mobile-lang-toggle:hover span,
+        html[data-theme="gotham"] #mobile-lang-toggle:hover svg {
+            color: #ffffff !important;
+            stroke: #ffffff !important;
         }
-        @media (max-width: 1023px) {
-            #home a.btn-solid-lime[href="./connect/"] {
-                width: clamp(340px, 44vw, 650px) !important;
-            }
+
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-1,
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-2,
+        html[data-theme="gotham"] #nav-inner #menu-toggle:hover .menu-line-3,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-1,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-2,
+        html[data-theme="gotham"] #nav-inner #menu-toggle-desktop:hover .menu-line-3,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover .menu-line-1,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover .menu-line-2,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle:hover .menu-line-3,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover .menu-line-1,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover .menu-line-2,
+        html[data-theme="gotham"] #main-nav.scrolled-nav #nav-inner #menu-toggle-desktop:hover .menu-line-3 {
+            background-color: #ffffff !important;
         }
-        @media (max-width: 480px) {
-            #home .hero-portrait,
-            #home a.btn-solid-lime[href="./connect/"] {
-                width: clamp(270px, 84vw, 370px) !important;
-            }
-            #home a.btn-solid-lime[href="./connect/"] {
-                max-width: calc(100vw - 1.5rem) !important;
-            }
+
+        html[data-theme="gotham"] .theme-option:hover,
+        html[data-theme="gotham"] .theme-option.active,
+        html[data-theme="gotham"] .mobile-theme-option:hover,
+        html[data-theme="gotham"] .mobile-theme-option.active,
+        html[data-theme="gotham"] footer a.group:hover>div:first-child {
+            background: #ffffff !important;
+            color: #000000 !important;
         }
 
-        #home .hero-center-stack {
-            transform: translateY(clamp(-4.5rem, -6vh, -2rem));
+        html[data-theme="panycandy"] .btn-solid-lime:hover,
+        html[data-theme="panycandy"] .btn-solid-white:hover {
+            color: #000000 !important;
         }
-        @media (max-width: 1023px) {
-            #home .hero-center-stack {
-                transform: translateY(clamp(-3rem, -5vh, -1.25rem));
-            }
+
+        html[data-theme="panycandy"] .btn-solid-lime:hover *,
+        html[data-theme="panycandy"] .btn-solid-white:hover * {
+            color: #000000 !important;
+            stroke: #000000 !important;
         }
-        @media (max-width: 480px) {
-            #home .hero-center-stack {
-                transform: translateY(clamp(-2rem, -4vh, -0.75rem));
-            }
+
+        html[data-theme="arancia"] .btn-solid-lime:hover span,
+        html[data-theme="arancia"] .btn-solid-white:hover span,
+        html[data-theme="arancia"] .btn-solid-lime:hover svg,
+        html[data-theme="arancia"] .btn-solid-white:hover svg {
+            color: #ffffff !important;
+            stroke: #ffffff !important;
         }
-</style>
-<style id="hero-cyber-reveal">
-    #home .hero-portrait { isolation: isolate; }
-
-    #home .hero-cyber-layer {
-        position: absolute;
-        inset: 0;
-        z-index: 2;
-        overflow: hidden;
-        pointer-events: none;
-        filter: drop-shadow(0 0 8px rgba(176, 202, 240, 0.18));
-        -webkit-mask-image: linear-gradient(rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0.025));
-        mask-image: linear-gradient(rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0.025));
-        -webkit-mask-size: 100% 100%;
-        mask-size: 100% 100%;
-        -webkit-mask-composite: source-over;
-        mask-composite: add;
-        will-change: mask-image;
-    }
-
-    #home .hero-cyber-layer img {
-        filter: grayscale(0.18) contrast(1.18) saturate(0.78) brightness(0.96);
-        transform-origin: 0 0;
-        transform: translate(-8.20%, -1.72%) rotate(-2.60deg) scale(1.11166);
-        backface-visibility: hidden;
-        mix-blend-mode: normal;
-    }
-
-    #home .hero-cyber-layer::before,
-    #home .hero-cyber-layer::after {
-        content: '';
-        position: absolute;
-        inset: 0;
-        pointer-events: none;
-    }
-
-    #home .hero-cyber-layer::before {
-        background:
-            radial-gradient(ellipse at 52% 8%, rgba(211, 226, 255, 0.22), transparent 62%),
-            linear-gradient(150deg, rgba(14, 20, 34, 0.08), transparent 52%, rgba(100, 123, 165, 0.18));
-        mix-blend-mode: screen;
-    }
-
-    #home .hero-cyber-layer::after {
-        border: 1px solid rgba(218, 228, 246, 0.42);
-        box-shadow: inset 0 0 32px rgba(139, 160, 199, 0.18), inset 0 0 28px rgba(221, 230, 246, 0.1);
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-        #home .hero-cyber-layer { will-change: auto; }
-    }
-</style>
-<style id="portfolio-refinement-css">
-    .hero-reveal-card {
-        position: relative;
-        display: grid;
-        grid-template-columns: minmax(0, 1fr);
-        align-items: center;
-        gap: 0;
-        width: min(100%, 540px);
-        margin: 14px auto 0;
-        padding: 12px 16px;
-        overflow: hidden;
-        border: 1px solid rgba(210, 252, 42, 0.24);
-        border-radius: 16px;
-        background: linear-gradient(110deg, rgba(210, 252, 42, 0.085), rgba(255, 255, 255, 0.025) 58%, rgba(255, 255, 255, 0.01));
-        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.055), 0 14px 36px rgba(0, 0, 0, 0.28);
-        text-align: left;
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-    }
-    .hero-reveal-card::before {
-        content: '';
-        position: absolute;
-        inset: 0 auto 0 0;
-        width: 2px;
-        background: linear-gradient(180deg, transparent, var(--accent), transparent);
-        opacity: 0.9;
-    }
-    .hero-reveal-card__index {
-        display: grid;
-        place-items: center;
-        min-height: 34px;
-        border-right: 1px solid rgba(210, 252, 42, 0.2);
-        color: var(--accent);
-        font: 700 10px/1 'JetBrains Mono', monospace;
-        letter-spacing: 0.1em;
-    }
-    .hero-reveal-card__copy { min-width: 0; }
-    .hero-reveal-card__eyebrow {
-        display: block;
-        margin-bottom: 4px;
-        color: rgba(255, 255, 255, 0.5);
-        font: 600 8px/1.35 'JetBrains Mono', monospace;
-        letter-spacing: 0.16em;
-        text-transform: uppercase;
-    }
-    .hero-reveal-card__title {
-        margin: 0;
-        color: #fff;
-        font: 600 13px/1.25 'Rajdhani', sans-serif;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
-    }
-    .hero-reveal-card__action {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        padding-left: 14px;
-        border-left: 1px solid rgba(255, 255, 255, 0.12);
-        color: var(--accent);
-        font: 700 8px/1.3 'JetBrains Mono', monospace;
-        letter-spacing: 0.12em;
-        white-space: nowrap;
-    }
-    .hero-reveal-card__dot {
-        width: 6px;
-        height: 6px;
-        flex: 0 0 auto;
-        border-radius: 50%;
-        background: var(--accent);
-        box-shadow: 0 0 10px rgba(210, 252, 42, 0.72);
-    }
-    @media (max-width: 640px) {
-        .hero-reveal-card {
-            grid-template-columns: minmax(0, 1fr);
-            gap: 10px;
-            width: min(100%, 420px);
-            padding: 10px 12px;
-        }
-        .hero-reveal-card__action {
-            grid-column: 2;
-            padding: 0;
-            border: 0;
-        }
-        .hero-reveal-card__index { grid-row: 1 / span 2; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-        .hero-reveal-card__dot { box-shadow: none; }
-    }
-
-    #home .hero-gotham-extension {
-        position: absolute;
-        inset: 12% 0 0;
-        z-index: 1;
-        overflow: hidden;
-        pointer-events: none;
-        background:
-            radial-gradient(ellipse 38% 32% at 50% 28%, rgba(143, 166, 205, 0.11), transparent 100%),
-            radial-gradient(ellipse 62% 42% at 50% 92%, rgba(99, 119, 154, 0.1), transparent 100%),
-            linear-gradient(180deg, transparent 14%, rgba(6, 10, 17, 0.12) 52%, rgba(6, 10, 17, 0.72) 100%);
-    }
-    #home .hero-gotham-extension::before {
-        content: '';
-        position: absolute;
-        inset: 10% 0 0;
-        clip-path: polygon(0 100%, 0 49%, 5% 49%, 5% 34%, 10% 34%, 10% 20%, 16% 20%, 16% 43%, 23% 43%, 23% 29%, 29% 29%, 29% 12%, 35% 12%, 35% 52%, 43% 52%, 43% 37%, 50% 37%, 50% 23%, 56% 23%, 56% 48%, 63% 48%, 63% 31%, 69% 31%, 69% 16%, 76% 16%, 76% 43%, 84% 43%, 84% 30%, 91% 30%, 91% 48%, 100% 48%, 100% 100%);
-        background: linear-gradient(180deg, rgba(54, 68, 91, 0.22), rgba(7, 11, 18, 0.96));
-        opacity: 0.52;
-    }
-    #home .hero-gotham-extension::after {
-        content: '';
-        position: absolute;
-        inset: 10% 0 0;
-        clip-path: polygon(0 100%, 0 49%, 5% 49%, 5% 34%, 10% 34%, 10% 20%, 16% 20%, 16% 43%, 23% 43%, 23% 29%, 29% 29%, 29% 12%, 35% 12%, 35% 52%, 43% 52%, 43% 37%, 50% 37%, 50% 23%, 56% 23%, 56% 48%, 63% 48%, 63% 31%, 69% 31%, 69% 16%, 76% 16%, 76% 43%, 84% 43%, 84% 30%, 91% 30%, 91% 48%, 100% 48%, 100% 100%);
-        background:
-            repeating-linear-gradient(90deg, transparent 0 30px, rgba(192, 210, 239, 0.1) 30px 31px),
-            repeating-linear-gradient(0deg, transparent 0 25px, rgba(192, 210, 239, 0.07) 25px 26px);
-        opacity: 0.28;
-    }
-    #home .hero-gotham-extension__body {
-        position: absolute;
-        top: 29%;
-        left: 50%;
-        width: min(68vw, 880px);
-        height: 78%;
-        transform: translateX(-50%);
-        clip-path: polygon(41% 0, 59% 0, 64% 9%, 76% 18%, 88% 24%, 97% 53%, 100% 100%, 0 100%, 3% 53%, 12% 24%, 24% 18%, 36% 9%);
-        background: linear-gradient(90deg, rgba(13, 20, 31, 0.04), rgba(113, 133, 169, 0.13) 36%, rgba(28, 39, 56, 0.22) 50%, rgba(113, 133, 169, 0.13) 64%, rgba(13, 20, 31, 0.04));
-        filter: blur(12px);
-        opacity: 0.44;
-    }
-    @media (max-width: 768px) {
-        #home .hero-gotham-extension { inset: 20% -18% 0; }
-        #home .hero-gotham-extension__body { width: 96vw; top: 32%; opacity: 0.3; }
-        #home .hero-gotham-extension::before,
-        #home .hero-gotham-extension::after { opacity: 0.18; }
-    }
-
-    
-    #home .hero-cyber-layer { will-change: auto; }
-    #home .hero-cyber-layer > img:not(.hero-cyber-body-fit) {
-        -webkit-mask-image: linear-gradient(to bottom, #fff 0%, #fff 56%, rgba(255,255,255,.5) 63%, transparent 72%, transparent 100%);
-        mask-image: linear-gradient(to bottom, #fff 0%, #fff 56%, rgba(255,255,255,.5) 63%, transparent 72%, transparent 100%);
-    }
-    #home .hero-cyber-layer > img.hero-cyber-body-fit {
-        position: absolute !important;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        transform-origin: 0 0 !important;
-        transform: translate(5.6617%, 7.667%) rotate(-0.7989deg) scale(0.87073) !important;
-        -webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 56%, rgba(255,255,255,.5) 63%, #fff 72%, #fff 100%);
-        mask-image: linear-gradient(to bottom, transparent 0%, transparent 56%, rgba(255,255,255,.5) 63%, #fff 72%, #fff 100%);
-        pointer-events: none;
-    }
-
-</style>
-<style>
-        
+    </style>
+    <style>
         #preloader {
             opacity: 1;
             transition: visibility 0s linear 0.9s, opacity 0.2s ease;
@@ -3568,13 +2825,13 @@ Happy coding!
         body.page-exit.system-ready .curtain-top,
         body.page-exit .curtain-top {
             transform: translateY(0) !important;
-            transition: transform 0.52s cubic-bezier(0.76, 0, 0.24, 1) !important;
+            transition: transform 0.58s cubic-bezier(0.76, 0, 0.24, 1) !important;
         }
 
         body.page-exit.system-ready .curtain-bottom,
         body.page-exit .curtain-bottom {
             transform: translateY(0) !important;
-            transition: transform 0.52s cubic-bezier(0.76, 0, 0.24, 1) !important;
+            transition: transform 0.58s cubic-bezier(0.76, 0, 0.24, 1) !important;
         }
 
         body.page-exit .curtain-seam {
@@ -3599,17 +2856,16 @@ Happy coding!
         }
 
         @media (prefers-reduced-motion: reduce) {
+
             body.page-exit .curtain-top,
             body.page-exit .curtain-bottom,
             body.page-exit .curtain-seam {
                 transition-duration: 0.01ms !important;
             }
         }
-
     </style>
-<style id="404-visual-css">
-
-.broken-text {
+    <style id="404-visual-css">
+        .broken-text {
             position: relative;
             display: inline-block;
             font-family: 'JetBrains Mono', Courier, monospace;
@@ -3631,14 +2887,14 @@ Happy coding!
             clip-path: polygon(0 0, 100% 0, 100% 48%, 0 48%);
             animation: broken-top 4s infinite cubic-bezier(0.16, 1, 0.3, 1);
             text-shadow: 3px 0 color-mix(in srgb, var(--accent) 70%, transparent);
-            
+
         }
 
         .broken-text::after {
             clip-path: polygon(0 48%, 100% 48%, 100% 100%, 0 100%);
             animation: broken-bottom 4s infinite cubic-bezier(0.16, 1, 0.3, 1);
             text-shadow: -3px 0 rgba(255, 255, 255, 0.5);
-            
+
         }
 
         @keyframes broken-top {
@@ -3729,264 +2985,365 @@ Happy coding!
                 transform: translateX(0%);
             }
         }
-</style></head>
+    </style>
+</head>
+
 <body class="relative min-h-screen flex flex-col">
-<div id="cursor-glow"></div>
-<div id="preloader">
-<div class="curtain curtain-top"></div>
-<div class="curtain curtain-bottom"></div>
-<div class="curtain-seam"></div>
-<div class="loader-terminal">
-<span class="bracket">[</span>
-<span data-en="System.loading()" data-mm="စနစ်စတင်နေပါသည်။" id="loading-text">System.loading()</span><span class="loader-cursor"></span>
-<span class="bracket">]</span>
-</div>
-</div>
-<nav class="fixed top-0 w-full z-[100] bg-transparent pointer-events-none flex justify-center" id="main-nav">
-<div class="flex justify-between items-center pointer-events-auto" id="nav-inner">
-<a class="flex flex-col text-[#111] leading-none z-20 hover:scale-105 transition-all duration-400 origin-left" href="./" id="nav-logo">
-<span class="font-serif-display font-black text-xl md:text-3xl tracking-tighter uppercase transition-all duration-400 logo-glitch-anim" data-text="HTET ZAW PAING">HTET ZAW Paing</span>
-</a>
-<div class="hidden md:flex items-center gap-3 z-20">
-<a class="btn-solid-lime px-6 py-3 text-[11px] tracking-widest flex items-center gap-2 shadow-sm" href="./connect/">
-<i class="w-3.5 h-3.5" data-lucide="link"></i>
-<span data-en="CONNECT" data-mm="ဆက်သွယ်ရန်">CONNECT</span>
-</a>
-<div class="relative group" id="theme-dropdown-container">
-<button class="btn-solid-white w-11 h-11 flex items-center justify-center shadow-sm" id="theme-toggle-btn" title="Select Theme">
-<i class="w-4 h-4" data-lucide="palette"></i>
-</button>
-<div aria-live="polite" class="theme-hint" id="theme-hint" role="status">
-<span data-en="More themes to try. Click the palette button." data-mm="စမ်းသုံးနိုင်သော theme များရှိပါသည်။ palette ခလုတ်ကိုနှိပ်ပါ။">More themes to try. Click the palette button.</span>
-<button aria-label="Close theme hint" class="theme-hint-close" id="theme-hint-close" type="button">×</button>
-</div>
-<div class="absolute top-full right-0 mt-3 w-48 rounded-xl bg-[#272a21] border border-[rgba(210,252,42,0.1)] shadow-2xl overflow-hidden opacity-0 pointer-events-none transform -translate-y-2 transition-all duration-300 z-[105]" id="theme-dropdown">
-<button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="gotham">
+    <div id="cursor-glow"></div>
+    <div id="preloader">
+        <div class="curtain curtain-top"></div>
+        <div class="curtain curtain-bottom"></div>
+        <div class="curtain-seam"></div>
+        <div class="loader-terminal">
+            <span class="bracket">[</span>
+            <span data-en="System.loading()" data-mm="စနစ်စတင်နေပါသည်။" id="loading-text">System.loading()</span><span
+                class="loader-cursor"></span>
+            <span class="bracket">]</span>
+        </div>
+    </div>
+    <nav class="fixed top-0 w-full z-[100] bg-transparent pointer-events-none flex justify-center" id="main-nav">
+        <div class="flex justify-between items-center pointer-events-auto" id="nav-inner">
+            <a class="flex flex-col text-[#111] leading-none z-20 hover:scale-105 transition-all duration-400 origin-left"
+                href="./" id="nav-logo">
+                <span
+                    class="font-serif-display font-black text-xl md:text-3xl tracking-tighter uppercase transition-all duration-400 logo-glitch-anim"
+                    data-text="HTET ZAW PAING">HTET ZAW Paing</span>
+            </a>
+            <div class="hidden md:flex items-center gap-3 z-20">
+                <a class="btn-solid-lime px-6 py-3 text-[11px] tracking-widest flex items-center gap-2 shadow-sm"
+                    href="./connect/">
+                    <i class="w-3.5 h-3.5" data-lucide="link"></i>
+                    <span data-en="CONNECT" data-mm="ဆက်သွယ်ရန်">CONNECT</span>
+                </a>
+                <div class="relative group" id="theme-dropdown-container">
+                    <button class="btn-solid-white w-11 h-11 flex items-center justify-center shadow-sm"
+                        id="theme-toggle-btn" title="Select Theme">
+                        <i class="w-4 h-4" data-lucide="palette"></i>
+                    </button>
+                    <div aria-live="polite" class="theme-hint" id="theme-hint" role="status">
+                        <span data-en="More themes to try. Click the palette button."
+                            data-mm="စမ်းသုံးနိုင်သော theme များရှိပါသည်။ palette ခလုတ်ကိုနှိပ်ပါ။">More themes to try.
+                            Click the palette button.</span>
+                        <button aria-label="Close theme hint" class="theme-hint-close" id="theme-hint-close"
+                            type="button">×</button>
+                    </div>
+                    <div class="absolute top-full right-0 mt-3 w-48 rounded-xl bg-[#272a21] border border-[rgba(210,252,42,0.1)] shadow-2xl overflow-hidden opacity-0 pointer-events-none transform -translate-y-2 transition-all duration-300 z-[105]"
+                        id="theme-dropdown">
+                        <button
+                            class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between"
+                            data-set-theme="gotham">
                             Gotham <i class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]" data-lucide="check"></i>
-</button>
-<button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="grenomint">
+                        </button>
+                        <button
+                            class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between"
+                            data-set-theme="grenomint">
                             Grenomint <i class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]" data-lucide="check"></i>
-</button>
-<button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="panycandy">
+                        </button>
+                        <button
+                            class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between"
+                            data-set-theme="panycandy">
                             PanyCandy <i class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]" data-lucide="check"></i>
-</button>
-<button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="glassortcele">
+                        </button>
+                        <button
+                            class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between"
+                            data-set-theme="glassortcele">
                             Glassortcele <i class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]" data-lucide="check"></i>
-</button>
-<button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="offoto">
+                        </button>
+                        <button
+                            class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between"
+                            data-set-theme="offoto">
                             Offoto <i class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]" data-lucide="check"></i>
-</button>
-<button class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between" data-set-theme="arancia">
+                        </button>
+                        <button
+                            class="theme-option w-full text-left px-4 py-3 text-sm font-mono text-white hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] transition-colors flex items-center justify-between"
+                            data-set-theme="arancia">
                             Arancia <i class="w-4 h-4 check-icon opacity-0 text-[#d2fc2a]" data-lucide="check"></i>
-</button>
-</div>
-</div>
-<button class="btn-solid-white w-11 h-11 flex items-center justify-center shadow-sm" id="lang-toggle">
-<i class="w-4 h-4" data-lucide="globe"></i>
-</button>
-<button class="btn-solid-white w-11 h-11 flex items-center justify-center shadow-sm group" id="menu-toggle-desktop">
-<div class="relative w-[18px] h-3 flex flex-col justify-between overflow-hidden">
-<span class="menu-line-1 w-full h-[2px] bg-[#111] rounded-full group-hover:bg-[#111]"></span>
-<span class="menu-line-2 w-[80%] h-[2px] bg-[#111] rounded-full group-hover:bg-[#111]"></span>
-<span class="menu-line-3 w-full h-[2px] bg-[#111] rounded-full group-hover:bg-[#111]"></span>
-</div>
-</button>
-</div>
-<button class="md:hidden z-50 btn-solid-white w-12 h-12 flex items-center justify-center shadow-sm group" id="menu-toggle">
-<div class="relative w-5 h-[14px] flex flex-col justify-between overflow-hidden">
-<span class="menu-line-1 w-full h-[2.5px] bg-[#111] rounded-full group-hover:bg-[#d2fc2a]"></span>
-<span class="menu-line-2 w-[80%] h-[2.5px] bg-[#111] rounded-full group-hover:bg-[#d2fc2a]"></span>
-<span class="menu-line-3 w-full h-[2.5px] bg-[#111] rounded-full group-hover:bg-[#d2fc2a]"></span>
-</div>
-</button>
-</div>
-</nav>
-<div class="fixed inset-0 z-[9999] bg-[#272a21] transform translate-x-full opacity-0 overflow-y-auto w-full h-[100svh] bg-pattern-grid flex flex-col" id="mobile-menu">
-<button class="absolute top-8 right-8 btn-solid-lime w-12 h-12 flex items-center justify-center z-[10000] group" id="menu-close">
-<i class="w-5 h-5 transition-transform duration-500 group-hover:rotate-180 ease-[cubic-bezier(0.34,1.56,0.64,1)]" data-lucide="x"></i>
-</button>
-<div class="flex flex-col items-center justify-center w-full flex-grow px-8 relative z-10">
-<div class="flex flex-col items-center gap-6 text-[clamp(2.5rem,10vw,4.5rem)] font-black tracking-tighter uppercase leading-[0.9]">
-<a class="mobile-nav-link text-[#d2fc2a] relative group py-2" data-en="HOME" data-mm="ပင်မစာမျက်နှာ" href="./">
+                        </button>
+                    </div>
+                </div>
+                <button class="btn-solid-white w-11 h-11 flex items-center justify-center shadow-sm" id="lang-toggle">
+                    <i class="w-4 h-4" data-lucide="globe"></i>
+                </button>
+                <button class="btn-solid-white w-11 h-11 flex items-center justify-center shadow-sm group"
+                    id="menu-toggle-desktop">
+                    <div class="relative w-[18px] h-3 flex flex-col justify-between overflow-hidden">
+                        <span class="menu-line-1 w-full h-[2px] bg-[#111] rounded-full group-hover:bg-[#111]"></span>
+                        <span class="menu-line-2 w-[80%] h-[2px] bg-[#111] rounded-full group-hover:bg-[#111]"></span>
+                        <span class="menu-line-3 w-full h-[2px] bg-[#111] rounded-full group-hover:bg-[#111]"></span>
+                    </div>
+                </button>
+            </div>
+            <button class="md:hidden z-50 btn-solid-white w-12 h-12 flex items-center justify-center shadow-sm group"
+                id="menu-toggle">
+                <div class="relative w-5 h-[14px] flex flex-col justify-between overflow-hidden">
+                    <span class="menu-line-1 w-full h-[2.5px] bg-[#111] rounded-full group-hover:bg-[#d2fc2a]"></span>
+                    <span class="menu-line-2 w-[80%] h-[2.5px] bg-[#111] rounded-full group-hover:bg-[#d2fc2a]"></span>
+                    <span class="menu-line-3 w-full h-[2.5px] bg-[#111] rounded-full group-hover:bg-[#d2fc2a]"></span>
+                </div>
+            </button>
+        </div>
+    </nav>
+    <div class="fixed inset-0 z-[9999] bg-[#272a21] transform translate-x-full opacity-0 overflow-y-auto w-full h-[100svh] bg-pattern-grid flex flex-col"
+        id="mobile-menu">
+        <button class="absolute top-8 right-8 btn-solid-lime w-12 h-12 flex items-center justify-center z-[10000] group"
+            id="menu-close">
+            <i class="w-5 h-5 transition-transform duration-500 group-hover:rotate-180 ease-[cubic-bezier(0.34,1.56,0.64,1)]"
+                data-lucide="x"></i>
+        </button>
+        <div class="flex flex-col items-center justify-center w-full flex-grow px-8 relative z-10">
+            <div
+                class="flex flex-col items-center gap-6 text-[clamp(2.5rem,10vw,4.5rem)] font-black tracking-tighter uppercase leading-[0.9]">
+                <a class="mobile-nav-link text-[#d2fc2a] relative group py-2" data-en="HOME" data-mm="ပင်မစာမျက်နှာ"
+                    href="./">
                     HOME
-                    <svg class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[110%] h-4 text-[#d2fc2a] pointer-events-none" preserveaspectratio="none" viewbox="0 0 100 20">
-<path d="M0,10 Q12.5,0 25,10 T50,10 T75,10 T100,10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"></path>
-</svg>
-</a>
-<a class="mobile-nav-link text-white hover:text-[#d2fc2a] transition-colors py-2" data-en="ABOUT" data-mm="မိတ်ဆက်" href="./about/">ABOUT</a>
-<a class="mobile-nav-link text-white hover:text-[#d2fc2a] transition-colors py-2" data-en="PROJECTS" data-mm="စီမံကိန်းများ" href="./projects/">PROJECTS</a>
-<a class="mobile-nav-link text-white hover:text-[#d2fc2a] transition-colors py-2" data-en="EXPERTISE" data-mm="ကျွမ်းကျင်မှုများ" href="./expertise/">EXPERTISE</a>
-<a class="mobile-nav-link text-white hover:text-[#d2fc2a] transition-colors py-2" data-en="CONNECT" data-mm="ဆက်သွယ်ရန်" href="./connect/">CONNECT</a>
-</div>
-<div class="mt-16 mb-8 w-full max-w-sm space-y-4">
-<div class="relative w-full" id="mobile-theme-dropdown-container">
-<button class="btn-solid-white w-full py-4 rounded-xl text-xs font-black uppercase tracking-widest flex items-center justify-center gap-3 relative" id="mobile-theme-toggle-btn">
-<i class="w-4 h-4 absolute left-4" data-lucide="palette"></i>
-<span id="mobile-theme-text">THEME: GRENOMINT</span>
-<i class="w-4 h-4 absolute right-4 transition-transform duration-300" data-lucide="chevron-down" id="mobile-theme-chevron"></i>
-</button>
-<div aria-live="polite" class="theme-hint" id="mobile-theme-hint" role="status">
-<span data-en="More themes to try. Open this button to choose one." data-mm="စမ်းသုံးနိုင်သော theme များရှိပါသည်။ ဤခလုတ်ကိုဖွင့်ပြီးရွေးချယ်ပါ။">More themes to try. Open this button to choose one.</span>
-<button aria-label="Close theme hint" class="theme-hint-close" id="mobile-theme-hint-close" type="button">×</button>
-</div>
-<div class="hidden flex-col gap-2 mt-3 w-full" id="mobile-theme-dropdown">
-<button class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all" data-set-theme="gotham">
+                    <svg class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[110%] h-4 text-[#d2fc2a] pointer-events-none"
+                        preserveaspectratio="none" viewbox="0 0 100 20">
+                        <path d="M0,10 Q12.5,0 25,10 T50,10 T75,10 T100,10" fill="none" stroke="currentColor"
+                            stroke-linecap="round" stroke-width="3"></path>
+                    </svg>
+                </a>
+                <a class="mobile-nav-link text-white hover:text-[#d2fc2a] transition-colors py-2" data-en="ABOUT"
+                    data-mm="မိတ်ဆက်" href="./about/">ABOUT</a>
+                <a class="mobile-nav-link text-white hover:text-[#d2fc2a] transition-colors py-2" data-en="PROJECTS"
+                    data-mm="စီမံကိန်းများ" href="./projects/">PROJECTS</a>
+                <a class="mobile-nav-link text-white hover:text-[#d2fc2a] transition-colors py-2" data-en="EXPERTISE"
+                    data-mm="ကျွမ်းကျင်မှုများ" href="./expertise/">EXPERTISE</a>
+                <a class="mobile-nav-link text-white hover:text-[#d2fc2a] transition-colors py-2" data-en="CONNECT"
+                    data-mm="ဆက်သွယ်ရန်" href="./connect/">CONNECT</a>
+            </div>
+            <div class="mt-16 mb-8 w-full max-w-sm space-y-4">
+                <div class="relative w-full" id="mobile-theme-dropdown-container">
+                    <button
+                        class="btn-solid-white w-full py-4 rounded-xl text-xs font-black uppercase tracking-widest flex items-center justify-center gap-3 relative"
+                        id="mobile-theme-toggle-btn">
+                        <i class="w-4 h-4 absolute left-4" data-lucide="palette"></i>
+                        <span id="mobile-theme-text">THEME: GRENOMINT</span>
+                        <i class="w-4 h-4 absolute right-4 transition-transform duration-300" data-lucide="chevron-down"
+                            id="mobile-theme-chevron"></i>
+                    </button>
+                    <div aria-live="polite" class="theme-hint" id="mobile-theme-hint" role="status">
+                        <span data-en="More themes to try. Open this button to choose one."
+                            data-mm="စမ်းသုံးနိုင်သော theme များရှိပါသည်။ ဤခလုတ်ကိုဖွင့်ပြီးရွေးချယ်ပါ။">More themes to
+                            try. Open this button to choose one.</span>
+                        <button aria-label="Close theme hint" class="theme-hint-close" id="mobile-theme-hint-close"
+                            type="button">×</button>
+                    </div>
+                    <div class="hidden flex-col gap-2 mt-3 w-full" id="mobile-theme-dropdown">
+                        <button
+                            class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all"
+                            data-set-theme="gotham">
                             Gotham
                         </button>
-<button class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all" data-set-theme="grenomint">
+                        <button
+                            class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all"
+                            data-set-theme="grenomint">
                             Grenomint
                         </button>
-<button class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all" data-set-theme="panycandy">
+                        <button
+                            class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all"
+                            data-set-theme="panycandy">
                             PanyCandy
                         </button>
-<button class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all" data-set-theme="glassortcele">
+                        <button
+                            class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all"
+                            data-set-theme="glassortcele">
                             Glassortcele
                         </button>
-<button class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all" data-set-theme="offoto">
+                        <button
+                            class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all"
+                            data-set-theme="offoto">
                             Offoto
                         </button>
-<button class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all" data-set-theme="arancia">
+                        <button
+                            class="mobile-theme-option w-full py-3 rounded-xl border border-[rgba(255,255,255,0.1)] text-xs font-mono font-bold text-white uppercase tracking-widest bg-black/20 hover:bg-[rgba(210,252,42,0.1)] hover:text-[#d2fc2a] hover:border-[rgba(210,252,42,0.3)] transition-all"
+                            data-set-theme="arancia">
                             Arancia
                         </button>
-</div>
-</div>
-<button class="btn-solid-white w-full py-4 rounded-xl text-xs font-black uppercase tracking-widest flex items-center justify-center gap-3" id="mobile-lang-toggle">
-<i class="w-4 h-4" data-lucide="globe"></i>
-<span id="mobile-lang-text">ENGLISH</span>
-</button>
-</div>
-</div>
-</div>
-<div class="mx-3 md:mx-6 mb-3 md:mb-6 mt-20 md:mt-24 rounded-[2.5rem] md:rounded-[3rem] bg-[#272a21] relative z-10 overflow-clip shadow-2xl flex-grow flex flex-col" id="main-content-wrapper">
-<div class="wrapper-svg-container absolute top-[-1px] left-1/2 -translate-x-1/2 w-[260px] md:w-[340px] z-20 text-[#e8fb7a]" id="top-curve">
-<svg class="w-full drop-shadow-sm" fill="currentColor" viewbox="0 0 340 45" xmlns="http://www.w3.org/2000/svg">
-<path d="M0,0 C35,0 50,45 90,45 L250,45 C290,45 305,0 340,0 Z"></path>
-</svg>
-</div>
-<section class="relative min-h-[calc(100svh-8rem)] flex flex-col justify-center pt-24 pb-8 md:pb-12 px-4 md:px-12 z-10" id="error-404">
-<div class="absolute inset-0 scroll-bg bg-pattern-wave opacity-60 pointer-events-none" data-speed="0.4">
-</div>
-<div class="bg-text-container">
-<div class="bg-text-row left">404 NOT FOUND 404 NOT FOUND 404 NOT FOUND 404 NOT FOUND 404 NOT FOUND 404
+                    </div>
+                </div>
+                <button
+                    class="btn-solid-white w-full py-4 rounded-xl text-xs font-black uppercase tracking-widest flex items-center justify-center gap-3"
+                    id="mobile-lang-toggle">
+                    <i class="w-4 h-4" data-lucide="globe"></i>
+                    <span id="mobile-lang-text">ENGLISH</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="mx-3 md:mx-6 mb-3 md:mb-6 mt-20 md:mt-24 rounded-[2.5rem] md:rounded-[3rem] bg-[#272a21] relative z-10 overflow-clip shadow-2xl flex-grow flex flex-col"
+        id="main-content-wrapper">
+        <div class="wrapper-svg-container absolute top-[-1px] left-1/2 -translate-x-1/2 w-[260px] md:w-[340px] z-20 text-[#e8fb7a]"
+            id="top-curve">
+            <svg class="w-full drop-shadow-sm" fill="currentColor" viewbox="0 0 340 45"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,0 C35,0 50,45 90,45 L250,45 C290,45 305,0 340,0 Z"></path>
+            </svg>
+        </div>
+        <section
+            class="relative min-h-[calc(100svh-8rem)] flex flex-col justify-center pt-24 pb-8 md:pb-12 px-4 md:px-12 z-10"
+            id="error-404">
+            <div class="absolute inset-0 scroll-bg bg-pattern-wave opacity-60 pointer-events-none" data-speed="0.4">
+            </div>
+            <div class="bg-text-container">
+                <div class="bg-text-row left">404 NOT FOUND 404 NOT FOUND 404 NOT FOUND 404 NOT FOUND 404 NOT FOUND 404
                     NOT FOUND</div>
-<div class="bg-text-row right">SYSTEM ERROR SYSTEM ERROR SYSTEM ERROR SYSTEM ERROR SYSTEM ERROR SYSTEM
+                <div class="bg-text-row right">SYSTEM ERROR SYSTEM ERROR SYSTEM ERROR SYSTEM ERROR SYSTEM ERROR SYSTEM
                     ERROR SYSTEM ERROR</div>
-<div class="bg-text-row left">404 NOT FOUND 404 NOT FOUND 404 NOT FOUND 404 NOT FOUND 404 NOT FOUND 404
+                <div class="bg-text-row left">404 NOT FOUND 404 NOT FOUND 404 NOT FOUND 404 NOT FOUND 404 NOT FOUND 404
                     NOT FOUND</div>
-</div>
-<div class="w-full max-w-2xl space-y-6 relative z-30 text-center mx-auto flex flex-col items-center">
-<div class="reveal-element reveal-scale" style="transition-delay: 0.1s;">
-<h1 class="text-[clamp(6rem,20vw,12rem)] font-black tracking-tighter leading-none broken-text" data-text="404">
+            </div>
+            <div class="w-full max-w-2xl space-y-6 relative z-30 text-center mx-auto flex flex-col items-center">
+                <div class="reveal-element reveal-scale" style="transition-delay: 0.1s;">
+                    <h1 class="text-[clamp(6rem,20vw,12rem)] font-black tracking-tighter leading-none broken-text"
+                        data-text="404">
                         404
                     </h1>
-</div>
-<div class="inline-flex px-6 py-2 border border-[rgba(210,252,42,0.2)] rounded-full mb-4 reveal-element reveal-up bg-[rgba(210,252,42,0.05)] backdrop-blur-md" style="transition-delay: 0.2s;">
-<p class="text-[#d2fc2a] text-[10px] font-mono font-bold tracking-[0.2em] uppercase" data-en="System Error • Route Not Found" data-mm="စနစ်ချို့ယွင်းမှု • လမ်းကြောင်း မတွေ့ပါ">
+                </div>
+                <div class="inline-flex px-6 py-2 border border-[rgba(210,252,42,0.2)] rounded-full mb-4 reveal-element reveal-up bg-[rgba(210,252,42,0.05)] backdrop-blur-md"
+                    style="transition-delay: 0.2s;">
+                    <p class="text-[#d2fc2a] text-[10px] font-mono font-bold tracking-[0.2em] uppercase"
+                        data-en="System Error • Route Not Found" data-mm="စနစ်ချို့ယွင်းမှု • လမ်းကြောင်း မတွေ့ပါ">
                         System Error • Route Not Found
                     </p>
-</div>
-<p class="text-[#888d81] text-sm md:text-base leading-relaxed max-w-md mx-auto font-mono reveal-element reveal-up" data-en="The architecture you are looking for has either been moved, deleted, or never existed in this matrix." data-mm="သင်ရှာဖွေနေသော စာမျက်နှာသည် ရွှေ့ပြောင်းခံရခြင်း၊ ဖျက်ပစ်ခံရခြင်း သို့မဟုတ် ဤစနစ်တွင် လုံးဝမရှိခြင်း ဖြစ်နိုင်ပါသည်။" style="transition-delay: 0.3s;">
+                </div>
+                <p class="text-[#888d81] text-sm md:text-base leading-relaxed max-w-md mx-auto font-mono reveal-element reveal-up"
+                    data-en="The architecture you are looking for has either been moved, deleted, or never existed in this matrix."
+                    data-mm="သင်ရှာဖွေနေသော စာမျက်နှာသည် ရွှေ့ပြောင်းခံရခြင်း၊ ဖျက်ပစ်ခံရခြင်း သို့မဟုတ် ဤစနစ်တွင် လုံးဝမရှိခြင်း ဖြစ်နိုင်ပါသည်။"
+                    style="transition-delay: 0.3s;">
                     The architecture you are looking for has either been moved, deleted, or never existed in this
                     matrix.
                 </p>
-<div class="pt-10 reveal-element reveal-up" style="transition-delay: 0.4s;">
-<a class="btn-solid-lime px-8 py-4 rounded-xl font-black text-xs uppercase tracking-[0.2em] flex justify-center items-center gap-3 shadow-xl hover:scale-110" href="/">
-<i class="w-4 h-4" data-lucide="arrow-left"></i>
-<span data-en="Return to Home" data-mm="ပင်မစာမျက်နှာသို့ ပြန်သွားရန်">Return to Home</span>
-</a>
-</div>
-</div>
-</section>
-<footer class="cv-auto relative pt-32 pb-16 px-6 md:px-12 z-10 border-t border-[rgba(210,252,42,0.05)]" id="contact-form">
-<div class="absolute inset-0 scroll-bg bg-pattern-wave opacity-50 pointer-events-none" data-speed="-0.3">
-</div>
-<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-32 mb-20 relative z-10">
-<div class="space-y-16">
-<div class="space-y-6 reveal-element reveal-right">
-<div class="flex items-center gap-4 mb-6">
-<span class="w-8 h-[2px] bg-[#d2fc2a]"></span>
-<span class="text-[10px] font-mono text-[#d2fc2a] tracking-[0.2em] uppercase font-bold">Communication</span>
-</div>
-<h2 class="text-5xl sm:text-6xl md:text-[6rem] font-black tracking-tighter leading-[0.9] uppercase">
-<span class="block text-white" data-en="Let's Work" data-mm="အတူတကွ">Let's Work</span>
-<span class="text-[#d2fc2a] block font-serif-display italic tracking-normal" data-en="Together." data-mm="ပူးပေါင်းဆောင်ရွက်ကြပါစို့။">Together.</span>
-</h2>
-<p class="text-[#888d81] text-sm md:text-base font-mono leading-relaxed mt-8 max-w-md" data-en="Have an innovative idea or a project in mind? Send me a message directly and let's build the future together." data-mm="သင့်ထံတွင် ဆန်းသစ်သော စိတ်ကူး သို့မဟုတ် လုပ်ငန်းစဉ်များ ရှိပါသလား။ ကျွန်ုပ်ထံ တိုက်ရိုက် စာပို့ဆက်သွယ်ပြီး အနာဂတ်ကို အတူတကွ တည်ဆောက်ကြပါစို့။">
+                <div class="pt-10 reveal-element reveal-up" style="transition-delay: 0.4s;">
+                    <a class="btn-solid-lime px-8 py-4 rounded-xl font-black text-xs uppercase tracking-[0.2em] flex justify-center items-center gap-3 shadow-xl hover:scale-110"
+                        href="/">
+                        <i class="w-4 h-4" data-lucide="arrow-left"></i>
+                        <span data-en="Return to Home" data-mm="ပင်မစာမျက်နှာသို့ ပြန်သွားရန်">Return to Home</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <footer class="cv-auto relative pt-32 pb-16 px-6 md:px-12 z-10 border-t border-[rgba(210,252,42,0.05)]"
+            id="contact-form">
+            <div class="absolute inset-0 scroll-bg bg-pattern-wave opacity-50 pointer-events-none" data-speed="-0.3">
+            </div>
+            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-32 mb-20 relative z-10">
+                <div class="space-y-16">
+                    <div class="space-y-6 reveal-element reveal-right">
+                        <div class="flex items-center gap-4 mb-6">
+                            <span class="w-8 h-[2px] bg-[#d2fc2a]"></span>
+                            <span
+                                class="text-[10px] font-mono text-[#d2fc2a] tracking-[0.2em] uppercase font-bold">Communication</span>
+                        </div>
+                        <h2
+                            class="text-5xl sm:text-6xl md:text-[6rem] font-black tracking-tighter leading-[0.9] uppercase">
+                            <span class="block text-white" data-en="Let's Work" data-mm="အတူတကွ">Let's Work</span>
+                            <span class="text-[#d2fc2a] block font-serif-display italic tracking-normal"
+                                data-en="Together." data-mm="ပူးပေါင်းဆောင်ရွက်ကြပါစို့။">Together.</span>
+                        </h2>
+                        <p class="text-[#888d81] text-sm md:text-base font-mono leading-relaxed mt-8 max-w-md"
+                            data-en="Have an innovative idea or a project in mind? Send me a message directly and let's build the future together."
+                            data-mm="သင့်ထံတွင် ဆန်းသစ်သော စိတ်ကူး သို့မဟုတ် လုပ်ငန်းစဉ်များ ရှိပါသလား။ ကျွန်ုပ်ထံ တိုက်ရိုက် စာပို့ဆက်သွယ်ပြီး အနာဂတ်ကို အတူတကွ တည်ဆောက်ကြပါစို့။">
                             Have an innovative idea or a project in mind? Send me a message directly and let's build the
                             future together.
                         </p>
-</div>
-<div class="space-y-8 reveal-element reveal-up" style="transition-delay: 0.1s;">
-<a class="flex items-center gap-6 group w-max" href="tel:+959456751882">
-<div class="w-14 h-14 rounded-2xl flex items-center justify-center border border-[rgba(210,252,42,0.2)] text-[#d2fc2a] group-hover:bg-[#d2fc2a] group-hover:text-[#111] group-hover:scale-110 group-hover:-translate-y-1 transition-all duration-400 var(--ease-bounce) shadow-sm">
-<i class="w-5 h-5" data-lucide="phone"></i>
-</div>
-<div>
-<p class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#666] mb-1.5 transition-colors group-hover:text-[#d2fc2a]" data-en="Phone" data-mm="ဖုန်းခေါ်ဆိုရန်">Phone</p>
-<p class="text-lg md:text-xl font-black tracking-widest text-white">+95 9456751882</p>
-</div>
-</a>
-<a class="flex items-center gap-6 group w-max" href="/cdn-cgi/l/email-protection#ceada1a0baafadba8ea6baabbab4afb9beafa7a0a9e0bda7baab">
-<div class="w-14 h-14 rounded-2xl flex items-center justify-center border border-[rgba(210,252,42,0.2)] text-[#d2fc2a] group-hover:bg-[#d2fc2a] group-hover:text-[#111] group-hover:scale-110 group-hover:-translate-y-1 transition-all duration-400 var(--ease-bounce) shadow-sm">
-<i class="w-5 h-5" data-lucide="mail"></i>
-</div>
-<div>
-<p class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#666] mb-1.5 transition-colors group-hover:text-[#d2fc2a]" data-en="Email" data-mm="အီးမေးလ်ပို့ရန်">Email</p>
-<p class="text-lg md:text-xl font-black tracking-widest text-white break-all">
-<span class="__cf_email__" data-cfemail="3754585943565443775f4352434d564047565e595019445e4352">[email protected]</span></p>
-</div>
-</a>
-</div>
-</div>
-<div class="relative reveal-element reveal-left" style="transition-delay: 0.2s;">
-<form class="space-y-8 relative z-10 p-8 md:p-10 glass-card" id="direct-email-form">
-<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-<div class="space-y-3">
-<label class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#d2fc2a]/70 block" data-en="Name" data-mm="အမည်">Name</label>
-<input class="w-full input-minimal text-sm font-mono" id="contact-name" placeholder="John Doe" required="" type="text"/>
-</div>
-<div class="space-y-3">
-<label class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#d2fc2a]/70 block" data-en="Email" data-mm="အီးမေးလ်">Email</label>
-<input class="w-full input-minimal text-sm font-mono" id="contact-email" placeholder="john@domain.com" required="" type="email"/>
-</div>
-</div>
-<div class="space-y-3">
-<label class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#d2fc2a]/70 block" data-en="Subject" data-mm="အကြောင်းအရာ">Subject</label>
-<input class="w-full input-minimal text-sm font-mono" id="contact-subject" placeholder="Project Inquiry" required="" type="text"/>
-</div>
-<div class="space-y-3">
-<label class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#d2fc2a]/70 block" data-en="Message" data-mm="စာသား">Message</label>
-<textarea class="w-full input-minimal text-sm font-mono resize-none" id="contact-message" placeholder="Tell me about your project..." required="" rows="4"></textarea>
-</div>
-<button class="btn-solid-lime w-full py-5 rounded-xl font-black text-xs uppercase tracking-[0.3em] flex justify-center items-center gap-4 mt-6" type="submit">
-<span data-en="Send Message" data-mm="စာပို့မည်">Send Message</span> <i class="w-4 h-4" data-lucide="send"></i>
-</button>
-</form>
-</div>
-</div>
-</footer>
-</div>
-<div class="w-full px-6 md:px-12 pb-6 md:pb-8 flex justify-between items-center text-[#111] text-[9px] md:text-[10px] font-mono font-bold uppercase tracking-widest relative z-10">
-<p>© 2026 Htet Zaw Paing. <span class="hidden sm:inline" data-en="All Rights Reserved." data-mm="မူပိုင်ခွင့်များ ရယူထားပြီး။">All Rights Reserved.</span></p>
-<div class="flex gap-4 md:gap-8">
-<a class="hover:text-black/60 transition-colors" data-en="Privacy Policy" data-mm="ကိုယ်ရေးအချက်အလက် မူဝါဒ" href="#">Privacy Policy</a>
-<a class="hover:text-black/60 transition-colors" data-en="Terms" data-mm="စည်းမျဉ်းစည်းကမ်းများ" href="#">Terms</a>
-</div>
-</div>
-<script>
-        let lenis = { raf() {} };
+                    </div>
+                    <div class="space-y-8 reveal-element reveal-up" style="transition-delay: 0.1s;">
+                        <a class="flex items-center gap-6 group w-max" href="tel:+959456751882">
+                            <div
+                                class="w-14 h-14 rounded-2xl flex items-center justify-center border border-[rgba(210,252,42,0.2)] text-[#d2fc2a] group-hover:bg-[#d2fc2a] group-hover:text-[#111] group-hover:scale-110 group-hover:-translate-y-1 transition-all duration-400 var(--ease-bounce) shadow-sm">
+                                <i class="w-5 h-5" data-lucide="phone"></i>
+                            </div>
+                            <div>
+                                <p class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#666] mb-1.5 transition-colors group-hover:text-[#d2fc2a]"
+                                    data-en="Phone" data-mm="ဖုန်းခေါ်ဆိုရန်">Phone</p>
+                                <p class="text-lg md:text-xl font-black tracking-widest text-white">+95 9456751882</p>
+                            </div>
+                        </a>
+                        <a class="flex items-center gap-6 group w-max"
+                            href="/cdn-cgi/l/email-protection#ceada1a0baafadba8ea6baabbab4afb9beafa7a0a9e0bda7baab">
+                            <div
+                                class="w-14 h-14 rounded-2xl flex items-center justify-center border border-[rgba(210,252,42,0.2)] text-[#d2fc2a] group-hover:bg-[#d2fc2a] group-hover:text-[#111] group-hover:scale-110 group-hover:-translate-y-1 transition-all duration-400 var(--ease-bounce) shadow-sm">
+                                <i class="w-5 h-5" data-lucide="mail"></i>
+                            </div>
+                            <div>
+                                <p class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#666] mb-1.5 transition-colors group-hover:text-[#d2fc2a]"
+                                    data-en="Email" data-mm="အီးမေးလ်ပို့ရန်">Email</p>
+                                <p class="text-lg md:text-xl font-black tracking-widest text-white break-all">
+                                    <span class="__cf_email__"
+                                        data-cfemail="3754585943565443775f4352434d564047565e595019445e4352">[email protected]</span>
+                                </p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="relative reveal-element reveal-left" style="transition-delay: 0.2s;">
+                    <form class="space-y-8 relative z-10 p-8 md:p-10 glass-card" id="direct-email-form">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div class="space-y-3">
+                                <label
+                                    class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#d2fc2a]/70 block"
+                                    data-en="Name" data-mm="အမည်">Name</label>
+                                <input class="w-full input-minimal text-sm font-mono" id="contact-name"
+                                    placeholder="John Doe" required="" type="text" />
+                            </div>
+                            <div class="space-y-3">
+                                <label
+                                    class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#d2fc2a]/70 block"
+                                    data-en="Email" data-mm="အီးမေးလ်">Email</label>
+                                <input class="w-full input-minimal text-sm font-mono" id="contact-email"
+                                    placeholder="john@domain.com" required="" type="email" />
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <label
+                                class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#d2fc2a]/70 block"
+                                data-en="Subject" data-mm="အကြောင်းအရာ">Subject</label>
+                            <input class="w-full input-minimal text-sm font-mono" id="contact-subject"
+                                placeholder="Project Inquiry" required="" type="text" />
+                        </div>
+                        <div class="space-y-3">
+                            <label
+                                class="text-[9px] font-mono font-bold uppercase tracking-[0.2em] text-[#d2fc2a]/70 block"
+                                data-en="Message" data-mm="စာသား">Message</label>
+                            <textarea class="w-full input-minimal text-sm font-mono resize-none" id="contact-message"
+                                placeholder="Tell me about your project..." required="" rows="4"></textarea>
+                        </div>
+                        <button
+                            class="btn-solid-lime w-full py-5 rounded-xl font-black text-xs uppercase tracking-[0.3em] flex justify-center items-center gap-4 mt-6"
+                            type="submit">
+                            <span data-en="Send Message" data-mm="စာပို့မည်">Send Message</span> <i class="w-4 h-4"
+                                data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <div
+        class="w-full px-6 md:px-12 pb-6 md:pb-8 flex justify-between items-center text-[#111] text-[9px] md:text-[10px] font-mono font-bold uppercase tracking-widest relative z-10">
+        <p>© 2026 Htet Zaw Paing. <span class="hidden sm:inline" data-en="All Rights Reserved."
+                data-mm="မူပိုင်ခွင့်များ ရယူထားပြီး။">All Rights Reserved.</span></p>
+        <div class="flex gap-4 md:gap-8">
+            <a class="hover:text-black/60 transition-colors" data-en="Privacy Policy" data-mm="ကိုယ်ရေးအချက်အလက် မူဝါဒ"
+                href="./privacy-policy/">Privacy Policy</a>
+            <a class="hover:text-black/60 transition-colors" data-en="Terms" data-mm="စည်းမျဉ်းစည်းကမ်းများ"
+                href="./privacy-policy/">Terms</a>
+        </div>
+    </div>
+    <script>
+        let lenis = { raf() { } };
         window.hzpStartLenis = () => {
             if (typeof Lenis === 'undefined') return;
             lenis = new Lenis({
-            duration: 1.0,
-            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-            direction: 'vertical',
-            gestureDirection: 'vertical',
-            smooth: true,
-            mouseMultiplier: 1.2,
-            smoothTouch: false,
-            touchMultiplier: 2.5,
-            infinite: false,
+                duration: 1.0,
+                easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+                direction: 'vertical',
+                gestureDirection: 'vertical',
+                smooth: true,
+                mouseMultiplier: 1.2,
+                smoothTouch: false,
+                touchMultiplier: 2.5,
+                infinite: false,
             });
         };
         window.hzpStartLenis();
@@ -4591,14 +3948,14 @@ Happy coding!
         const themeDropdownContainer = document.getElementById('theme-dropdown-container');
         const themeToggleBtn = document.getElementById('theme-toggle-btn');
         const themeDropdown = document.getElementById('theme-dropdown');
-        
+
         const mobileThemeToggleBtn = document.getElementById('mobile-theme-toggle-btn');
         const mobileThemeDropdown = document.getElementById('mobile-theme-dropdown');
         const mobileThemeChevron = document.getElementById('mobile-theme-chevron');
-        
+
         const themeOptions = document.querySelectorAll('.theme-option, .mobile-theme-option');
 
-        if(themeToggleBtn) {
+        if (themeToggleBtn) {
             themeToggleBtn.addEventListener('click', (e) => {
                 e.stopPropagation();
                 themeDropdown.classList.toggle('opacity-0');
@@ -4629,35 +3986,37 @@ Happy coding!
             } else {
                 document.documentElement.removeAttribute('data-theme');
             }
-            
+
             if (theme === 'glassortcele') {
-                window.heroParticleColor = '0, 242, 254'; 
+                window.heroParticleColor = '0, 242, 254';
             } else if (theme === 'panycandy') {
-                window.heroParticleColor = '255, 183, 3'; 
+                window.heroParticleColor = '255, 183, 3';
             } else if (theme === 'offoto') {
-                window.heroParticleColor = '0, 122, 255'; 
+                window.heroParticleColor = '0, 122, 255';
             } else if (theme === 'arancia') {
-                window.heroParticleColor = '255, 159, 67'; 
+                window.heroParticleColor = '255, 159, 67';
             } else if (theme === 'gotham') {
-                window.heroParticleColor = '255, 255, 255'; 
+                window.heroParticleColor = '255, 255, 255';
             } else {
-                window.heroParticleColor = '210, 252, 42'; 
+                window.heroParticleColor = '210, 252, 42';
             }
 
             const mobThemeText = document.getElementById('mobile-theme-text');
             if (mobThemeText) {
-                let themeName = 'GOTHAM';
-                if (theme === 'panycandy') themeName = 'PANYCANDY';
-                if (theme === 'glassortcele') themeName = 'GLASSORTCELE';
-                if (theme === 'offoto') themeName = 'OFFOTO';
-                if (theme === 'arancia') themeName = 'ARANCIA';
-                if (theme === 'gotham') themeName = 'GOTHAM';
-                mobThemeText.innerText = `THEME: ${themeName}`;
+                const themeNames = {
+                    gotham: 'GOTHAM',
+                    grenomint: 'GRENOMINT',
+                    panycandy: 'PANYCANDY',
+                    glassortcele: 'GLASSORTCELE',
+                    offoto: 'OFFOTO',
+                    arancia: 'ARANCIA'
+                };
+                mobThemeText.innerText = `THEME: ${themeNames[theme] || 'GOTHAM'}`;
             }
 
             themeOptions.forEach(opt => {
                 const isMatch = opt.getAttribute('data-set-theme') === theme;
-                
+
                 const checkIcon = opt.querySelector('.check-icon');
                 if (checkIcon) {
                     if (isMatch) checkIcon.classList.remove('opacity-0');
@@ -4679,8 +4038,8 @@ Happy coding!
                 localStorage.setItem('hzp_theme', selectedTheme);
                 updateTheme(selectedTheme);
                 triggerLanguageFeedback();
-                
-                if(themeDropdown) {
+
+                if (themeDropdown) {
                     themeDropdown.classList.add('opacity-0', 'pointer-events-none', '-translate-y-2');
                 }
             });
@@ -4703,7 +4062,7 @@ Happy coding!
             rememberThemeHint();
         }, 6000);
     </script>
-<script>
+    <script>
         if ("serviceWorker" in navigator) {
             navigator.serviceWorker.register("sw.js").then(() => console.log("SW Registered"));
         }
@@ -4746,12 +4105,16 @@ Happy coding!
 
         console.log('%cresize issue prevention', __logStyle);
     </script>
-<script data-cf-beacon='{"token": "8fb197fbdd534636901845ba99652497"}' src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script>
-<div aria-label="Cookie notice" aria-live="polite" id="cookie-consent" role="dialog">
-<p data-en="This website uses cookies to enhance your browsing experience." data-mm="ဤဝဘ်ဆိုဒ်သည် သင့်အသုံးပြုမှုအတွေ့အကြုံကိုကောင်းမွန်စေရန် cookies များကိုအသုံးပြုပါသည်။">This website uses cookies to enhance your browsing experience.</p>
-<button data-en="I understand" data-mm="နားလည်ပါပြီ" id="cookie-consent-accept" type="button">I understand</button>
-</div>
-<script>
+    <script data-cf-beacon='{"token": "8fb197fbdd534636901845ba99652497"}'
+        src="https://static.cloudflareinsights.com/beacon.min.js" type="module"></script>
+    <div aria-label="Cookie notice" aria-live="polite" id="cookie-consent" role="dialog">
+        <p data-en="This website uses cookies to enhance your browsing experience."
+            data-mm="ဤဝဘ်ဆိုဒ်သည် သင့်အသုံးပြုမှုအတွေ့အကြုံကိုကောင်းမွန်စေရန် cookies များကိုအသုံးပြုပါသည်။">This
+            website uses cookies to enhance your browsing experience.</p>
+        <button data-en="I understand" data-mm="နားလည်ပါပြီ" id="cookie-consent-accept" type="button">I
+            understand</button>
+    </div>
+    <script>
         const cookieConsent = document.getElementById('cookie-consent');
         const cookieConsentKey = 'hzp_cookie_consent=1; max-age=31536000; path=/; SameSite=Lax';
         const hasCookieConsent = () => document.cookie.split('; ').some(cookie => cookie.startsWith('hzp_cookie_consent='));
@@ -4764,7 +4127,7 @@ Happy coding!
             document.getElementById('cookie-consent-accept')?.addEventListener('click', acceptCookieConsent);
         }
     </script>
-<script id="hero-cyber-cursor">
+    <script id="hero-cyber-cursor">
         (() => {
             const portrait = document.querySelector('#home .hero-portrait');
             const layer = portrait?.querySelector('.hero-cyber-layer');
@@ -4983,8 +4346,8 @@ Happy coding!
             if (!reduceMotion) schedule();
         })();
     </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65dbe560a00b444',t:'MTc5NjU4NTgyOA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65dbe560a00b444',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
-<script>
+    <script>(function () { function c() { var b = a.contentDocument || (a.contentWindow && a.contentWindow.document); if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'a65dbe560a00b444',t:'MTc5NjU4NTgyOA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65dbe560a00b444',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
+    <script>
         (() => {
             'use strict';
 
@@ -5070,6 +4433,7 @@ Happy coding!
         })();
     </script>
 </body>
+
 </html>
 <!--
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
